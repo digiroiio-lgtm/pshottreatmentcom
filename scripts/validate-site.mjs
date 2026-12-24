@@ -129,7 +129,7 @@ for (const [from, html] of pageHtml) {
   }
 }
 for (const [to, sources] of inbound) {
-  if (["/", "/privacy", "/editorial-policy", "/evidence-methodology"].includes(to)) continue;
+  if (["/", "/privacy", "/editorial-policy", "/evidence-methodology", "/terms", "/kvkk", "/medical-disclaimer"].includes(to)) continue;
   if (sources.size < 3) fail(`${to} has only ${sources.size} inbound internal links from page content (want 3 or more)`);
 }
 
@@ -256,5 +256,8 @@ if ((await post({ ...consentBase, consentHealth: true, consentTransfer: false })
 if ((await post({ ...consentBase, consentHealth: false, consentTransfer: true })).status !== 400) fail("/api/assessment accepted a missing health-data consent");
 
 if (!process.exitCode) {
+  // Legal details still missing from src/lib/clinic.ts (LEGAL). Not a failure, but do not publish legal pages with them.
+  const unfilled = [...pageHtml].filter(([, html]) => html.includes("[TO FILL:")).map(([p]) => p);
+  if (unfilled.length) console.warn(`WARN legal placeholders still shown on: ${unfilled.join(", ")}`);
   console.log(`PASS ${paths.length} sitemap routes, ${linkedPaths.size} internal links, canonical/H1/main/title/meta/OG/JSON-LD/FAQ/CTA/WhatsApp/redirect/API/robots/llms checks`);
 }

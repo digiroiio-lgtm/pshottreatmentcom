@@ -1,5 +1,6 @@
 import { ASSESS_STEPS, DATE, EAU_PRP, NO_GUARANTEE } from "../shared";
 import type { PageDef } from "../types";
+import { legalValue } from "@/lib/clinic";
 import { listText, packageText, PRICE_NOTE, priceText } from "../prices";
 
 const TRUST = { name: "About", path: "/about" };
@@ -459,7 +460,7 @@ export const clinicPages: PageDef[] = [
       { q: "Does the fee cover flights and hotel?", a: "Travel and accommodation are arranged separately. Your written plan confirms what the treatment fee includes." },
       { q: "Can I get a quote before travelling?", a: "Yes. Send your case and the coordinator explains the plan once the doctor has reviewed your information." },
     ],
-    related: ["/p-shot", "/p-shot-turkey", "/international-patients", "/erectile-dysfunction-assessment", "/side-effects"],
+    related: ["/terms", "/p-shot", "/p-shot-turkey", "/international-patients", "/erectile-dysfunction-assessment", "/side-effects"],
   },
   {
     path: "/side-effects",
@@ -637,7 +638,7 @@ export const clinicPages: PageDef[] = [
       { q: "Who writes the medical content on this site?", a: "The content is prepared for UZ Clinic Antalya and shows the date of its latest update. Pages are described as medically reviewed only when Dr. Niyazi Umut Özdemir has reviewed them." },
       { q: "How are experimental treatments described?", a: "Treatments are labelled as established, emerging or experimental, with their evidence status and limits stated next to the treatment, not hidden below it." },
     ],
-    related: ["/press", "/evidence-methodology", "/about", "/dr-niyazi-umut-ozdemir", "/ed-evidence-tracker"],
+    related: ["/medical-disclaimer", "/press", "/evidence-methodology", "/about", "/dr-niyazi-umut-ozdemir", "/ed-evidence-tracker"],
   },
   {
     path: "/evidence-methodology",
@@ -681,7 +682,280 @@ export const clinicPages: PageDef[] = [
       { q: "Which sources carry the most weight?", a: "Clinical guidelines and regulators come first, followed by systematic reviews and randomised controlled trials. Clinic observations and patient anecdotes cannot establish safety or effectiveness." },
       { q: "What happens when sources disagree?", a: "We report the disagreement and prioritise the current guideline position. For PRP and ED, positive trials exist alongside a negative placebo-controlled trial, so PRP is described as experimental." },
     ],
-    related: ["/editorial-policy", "/about", "/ed-evidence-tracker"],
+    related: ["/medical-disclaimer", "/editorial-policy", "/about", "/ed-evidence-tracker"],
+  },
+  {
+    path: "/terms",
+    metaTitle: "Terms of Use | UZ Clinic Antalya",
+    description:
+      "Terms for using pshottreatment.com: medical information, enquiries, published prices, medical travel, liability and the law that applies.",
+    h1: "Terms of Use",
+    eyebrow: "Legal",
+    kind: "legal",
+    medical: false,
+    answer: {
+      q: "What do these terms cover?",
+      a: `These terms apply to your use of pshottreatment.com, the website of ${legalValue("companyName", "company legal name")} trading as UZ Clinic Antalya. The site gives general information and lets you send an enquiry. It does not replace a consultation, and no doctor-patient relationship starts until you are assessed by the clinic.`,
+    },
+    ctaLabel: "Ask the Urologist",
+    modified: DATE,
+    priority: 0.2,
+    blocks: [
+      {
+        type: "text",
+        heading: "Who we are",
+        id: "who",
+        bullets: [
+          `Operator: ${legalValue("companyName", "company legal name")}, trading as UZ Clinic Antalya.`,
+          "Address: Fener Mah., Bülent Ecevit Blv., Kanyon Plaza No:23, Kat:4, Daire:7, 07160 Muratpaşa / Antalya, Türkiye.",
+          `Tax office and number: ${legalValue("taxOffice", "tax office")}, ${legalValue("taxNumber", "tax number")}.`,
+          `Health tourism authorisation certificate: ${legalValue("healthTourismCertificateNo", "certificate number")}.`,
+          "Contact: penilerehab@gmail.com, +90 535 399 8999 (phone and WhatsApp).",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Medical information on this site",
+        id: "medical",
+        paragraphs: [
+          "Content is general information about erectile dysfunction and related conditions. It is not a diagnosis, a treatment recommendation or a substitute for an individual assessment. Read the medical disclaimer for how evidence is labelled and what the site cannot do.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Enquiries and the assessment form",
+        id: "enquiries",
+        bullets: [
+          "Sending the form or a WhatsApp message is an enquiry, not a booking and not a contract for treatment.",
+          "The clinic may ask for more information and may decide that a treatment is not suitable for you.",
+          "Give accurate information. Do not use the form, WhatsApp or email for emergencies.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Prices and payment",
+        id: "prices",
+        bullets: [
+          "Published prices are cash prices for the treatments listed. Amounts in other currencies use fixed reference exchange rates shown on the price page and may differ from your bank's rate.",
+          "Your written treatment plan confirms what is included and the total before you book or pay. Prices may change; the price in your written plan applies.",
+          "Payment methods, any deposit and cancellation terms are agreed in writing before treatment.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Travelling for treatment",
+        id: "travel",
+        paragraphs: [
+          "If you travel to Türkiye, you are responsible for your travel, accommodation, visa and travel insurance unless your written plan says otherwise. Follow the aftercare instructions you receive and seek local medical help for urgent problems after you return home.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Website content and links",
+        id: "content",
+        bullets: [
+          "Text, photos and design on this site belong to the operator or are used with permission. You may quote short extracts with a link to the source; other reuse needs written permission.",
+          "Links to other websites are provided for information. The operator is not responsible for their content.",
+          "We try to keep information accurate and up to date but cannot guarantee that the site is always complete, current or available.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Liability",
+        id: "liability",
+        paragraphs: [
+          "To the extent the law allows, the operator is not liable for loss arising from reliance on general website content without an individual assessment. Nothing in these terms limits liability that cannot be limited by law, including liability for death or personal injury caused by negligence, or your statutory rights as a consumer.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Privacy, law and changes",
+        id: "law",
+        bullets: [
+          "How we handle personal data is explained in the privacy notice and, in Turkish, the KVKK information notice.",
+          `Applicable law and courts: ${legalValue("governingLaw", "governing law and courts, e.g. Turkish law, Antalya courts")}. This does not remove mandatory consumer protections of the country where you live.`,
+          "We may update these terms. The date of the latest update is shown on this page.",
+        ],
+      },
+    ],
+    related: ["/privacy", "/kvkk", "/medical-disclaimer", "/price"],
+  },
+  {
+    path: "/medical-disclaimer",
+    metaTitle: "Medical Disclaimer | UZ Clinic Antalya",
+    description:
+      "What the medical information on this site can and cannot do: evidence labels, experimental treatments, no guaranteed results and when to seek urgent help.",
+    h1: "Medical Disclaimer",
+    eyebrow: "Legal",
+    kind: "legal",
+    medical: false,
+    answer: {
+      q: "Can I use this website to decide on treatment?",
+      a: "No. The information on this site is general and cannot replace an assessment by a doctor who knows your history. It helps you understand options and prepare questions. Whether a treatment is suitable for you, and what result is realistic, is decided only after a medical assessment.",
+    },
+    ctaLabel: "Ask the Urologist",
+    modified: DATE,
+    priority: 0.2,
+    blocks: [
+      {
+        type: "text",
+        heading: "General information, not a diagnosis",
+        id: "general",
+        paragraphs: [
+          "Pages on this site describe conditions, tests and treatments in general terms. They do not diagnose you, recommend a treatment for you or start a doctor-patient relationship. The assessment form is not a diagnosis.",
+        ],
+      },
+      {
+        type: "table",
+        heading: "How we label the evidence",
+        id: "labels",
+        caption: "Evidence labels used on treatment pages",
+        headers: ["Label", "Meaning"],
+        rows: [
+          ["Established", "Supported by clinical guidelines for appropriate patients, such as PDE5 tablets or penile Doppler ultrasound."],
+          ["Emerging", "Promising evidence with limits, such as low-intensity shockwave therapy for selected men."],
+          ["Experimental", "Not proven; guidelines advise use in research settings, such as PRP (P-Shot), stem cell or exosome therapy for ED."],
+          ["Individualised", "Depends on your situation; the doctor explains the options after assessment."],
+        ],
+      },
+      {
+        type: "text",
+        heading: "No guaranteed results",
+        id: "results",
+        paragraphs: [
+          "No treatment can be guaranteed to work for every man. Suitability and expected benefit vary between patients and depend on the cause of the problem. Patient experiences on this site are individual and do not predict your result. Photos marked illustrative are not of patients or the clinic.",
+        ],
+      },
+      {
+        type: "callout",
+        tone: "caution",
+        title: "When to seek urgent medical help",
+        text: "Do not use this site, the form or WhatsApp for emergencies. Seek urgent care for chest pain, sudden weakness or numbness, an erection lasting more than four hours, penile injury, heavy bleeding, fever or spreading redness after a procedure.",
+      },
+      {
+        type: "text",
+        heading: "Review and updates",
+        id: "review",
+        paragraphs: [
+          "Medical pages are written to the editorial policy and evidence methodology and reviewed by the clinic's urologist; the review date is shown on each page. Guidelines change, so check the date and ask the doctor about anything that affects you.",
+        ],
+      },
+    ],
+    related: ["/editorial-policy", "/evidence-methodology", "/ed-evidence-tracker", "/terms"],
+  },
+  {
+    path: "/kvkk",
+    metaTitle: "KVKK Aydınlatma Metni | UZ Clinic Antalya",
+    description:
+      "6698 sayılı KVKK kapsamında UZ Clinic Antalya kişisel veri aydınlatma metni: veri sorumlusu, işlenen veriler, amaçlar, hukuki sebepler, aktarım ve haklarınız.",
+    h1: "Kişisel Verilerin Korunması Aydınlatma Metni (KVKK)",
+    eyebrow: "Yasal",
+    kind: "legal",
+    medical: false,
+    lang: "tr",
+    answer: {
+      q: "Kişisel verilerim nasıl işleniyor?",
+      a: `Değerlendirme formu, WhatsApp, e-posta ve web sitesi üzerinden paylaştığınız kişisel verileriniz, veri sorumlusu ${legalValue("companyName", "ticari unvan")} (UZ Clinic Antalya) tarafından başvurunuzu değerlendirmek ve sizinle iletişime geçmek amacıyla, 6698 sayılı Kişisel Verilerin Korunması Kanunu'na (KVKK) uygun olarak işlenir. Sağlık verileriniz açık rızanızla işlenir.`,
+    },
+    ctaLabel: "Ask the Urologist",
+    modified: DATE,
+    priority: 0.2,
+    blocks: [
+      {
+        type: "text",
+        heading: "Veri sorumlusu",
+        id: "veri-sorumlusu",
+        bullets: [
+          `Unvan: ${legalValue("companyName", "ticari unvan")} (UZ Clinic Antalya)`,
+          "Adres: Fener Mah., Bülent Ecevit Blv., Kanyon Plaza No:23, Kat:4, Daire:7, 07160 Muratpaşa / Antalya",
+          `Vergi dairesi ve numarası: ${legalValue("taxOffice", "vergi dairesi")} / ${legalValue("taxNumber", "vergi numarası")}`,
+          `Başvuru e-postası: ${legalValue("dataRequestsEmail", "KVKK başvuru e-postası")}`,
+        ],
+      },
+      {
+        type: "text",
+        heading: "İşlenen kişisel veriler",
+        id: "veriler",
+        bullets: [
+          "Kimlik ve iletişim: ad, WhatsApp numarası, e-posta adresi, ülke.",
+          "Özel nitelikli kişisel veri (sağlık): yaş, şikâyetler, süresi, denenen tedaviler, tıbbi geçmiş, paylaştığınız raporlar.",
+          "Talep bilgileri: ilgilendiğiniz tedavi, seyahat zamanı, iletişim tercihi.",
+          "İşlem güvenliği: sunucu kayıtlarındaki IP adresi ve teknik veriler.",
+          "Web sitesi kullanım verileri: yalnızca analitik çerezlere onay verirseniz, ziyaret edilen sayfalar ve ziyaret kaynağı.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "İşleme amaçları",
+        id: "amaclar",
+        bullets: [
+          "Başvurunuzu değerlendirmek, sizinle iletişime geçmek ve talep etmeniz hâlinde muayene ve tedavi sürecini planlamak.",
+          "Uluslararası hasta sürecini koordine etmek.",
+          "Web sitesinin güvenliğini sağlamak ve hukuki yükümlülükleri yerine getirmek.",
+          "Onay vermeniz hâlinde web sitesinin kullanımını ölçmek ve geliştirmek.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Hukuki sebepler",
+        id: "hukuki-sebepler",
+        bullets: [
+          "Sağlık verileriniz: KVKK m. 6 kapsamında açık rızanız (formdaki birinci onay kutusu).",
+          "Kimlik ve iletişim verileriniz: bir sözleşmenin kurulması veya ifasıyla doğrudan ilgili olması ve veri sorumlusunun meşru menfaati (KVKK m. 5/2-c ve f).",
+          "İşlem güvenliği: hukuki yükümlülük ve meşru menfaat (KVKK m. 5/2-ç ve f).",
+          "Analitik çerezler: açık rızanız; dilediğiniz zaman sitenin altındaki “Cookie settings” bağlantısından değiştirebilirsiniz.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Kişisel verilerin aktarılması",
+        id: "aktarim",
+        paragraphs: [
+          "Verileriniz, başvurunuzu yanıtlamak için hasta başvurularını yürüten klinik ekibiyle ve web sitesi barındırma, form işleme, e-posta ve mesajlaşma hizmeti veren tedarikçilerle paylaşılır. Bu tedarikçilerin bir kısmının sunucuları yurt dışındadır (örneğin form hizmeti Formspree, ABD). Yurt dışına aktarım, KVKK m. 9'da öngörülen güvencelere ve gerekli hâllerde formdaki ikinci onay kutusuyla verdiğiniz açık rızanıza dayanılarak yapılır. Sağlık verileriniz reklam veya analitik platformlarıyla paylaşılmaz ve satılmaz.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Toplama yöntemi",
+        id: "toplama",
+        paragraphs: [
+          "Kişisel verileriniz web sitesindeki değerlendirme formu, WhatsApp, e-posta, telefon ve çerezler aracılığıyla, kısmen otomatik yollarla elektronik ortamda toplanır.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Saklama süresi",
+        id: "saklama",
+        paragraphs: [
+          "Başvuru verileri yalnızca başvurunuzu yanıtlamak için gerekli süre boyunca, hasta olmanız hâlinde ise mevzuatın tıbbi kayıtlar için öngördüğü süre boyunca saklanır. Süre dolduğunda veriler silinir, yok edilir veya anonim hâle getirilir.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "KVKK m. 11 kapsamındaki haklarınız",
+        id: "haklar",
+        bullets: [
+          "Kişisel verilerinizin işlenip işlenmediğini öğrenme ve işlenmişse bilgi talep etme.",
+          "İşlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme.",
+          "Yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme.",
+          "Eksik veya yanlış işlenmişse düzeltilmesini isteme.",
+          "KVKK m. 7'deki şartlar çerçevesinde silinmesini veya yok edilmesini isteme.",
+          "Düzeltme, silme ve yok etme işlemlerinin aktarıldığı üçüncü kişilere bildirilmesini isteme.",
+          "Münhasıran otomatik sistemlerle analiz edilmesi sonucunda aleyhinize bir sonucun ortaya çıkmasına itiraz etme.",
+          "Kanuna aykırı işleme nedeniyle zarara uğramanız hâlinde zararın giderilmesini talep etme.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Başvuru yöntemi",
+        id: "basvuru",
+        paragraphs: [
+          `Haklarınıza ilişkin taleplerinizi, Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ'e uygun olarak yazılı olarak yukarıdaki adrese veya ${legalValue("dataRequestsEmail", "KVKK başvuru e-postası")} adresine iletebilirsiniz. Başvurunuz en geç 30 gün içinde ücretsiz olarak sonuçlandırılır. Ayrıca Kişisel Verileri Koruma Kurumu'na şikâyette bulunma hakkınız vardır.`,
+          "İngilizce bilgi için Privacy Notice sayfasına bakabilirsiniz.",
+        ],
+      },
+    ],
+    related: ["/privacy", "/terms", "/erectile-dysfunction-assessment"],
   },
   {
     path: "/privacy",
@@ -705,7 +979,7 @@ export const clinicPages: PageDef[] = [
         heading: "Who is responsible for your information",
         id: "controller",
         paragraphs: [
-          "The data controller is UZ Clinic Antalya, the practice of Op. Dr. Niyazi Umut Özdemir, Urological Surgeon, at Fener Mah., Bülent Ecevit Blv., Kanyon Plaza No:23, Kat:4, Daire:7, 07160 Muratpaşa / Antalya, Turkey.",
+          `The data controller is ${legalValue("companyName", "company legal name")}, trading as UZ Clinic Antalya, the practice of Op. Dr. Niyazi Umut Özdemir, Urological Surgeon, at Fener Mah., Bülent Ecevit Blv., Kanyon Plaza No:23, Kat:4, Daire:7, 07160 Muratpaşa / Antalya, Turkey.`,
           "For any privacy question or request, email penilerehab@gmail.com or message the clinic on WhatsApp.",
         ],
       },
@@ -776,6 +1050,21 @@ export const clinicPages: PageDef[] = [
         ],
       },
       {
+        type: "table",
+        heading: "Cookies and browser storage we use",
+        id: "cookie-list",
+        caption: "Cookies and browser storage on pshottreatment.com",
+        headers: ["Name", "Purpose", "Type", "Kept for"],
+        rows: [
+          ["uz_analytics_consent", "Remembers your cookie choice", "Necessary (browser storage)", "Until you change it"],
+          ["uz_attribution", "Source of your visit, sent with your enquiry", "Necessary (session storage)", "This visit"],
+          ["uz_exit_intent_shown", "Shows the exit prompt only once", "Necessary (session storage)", "This visit"],
+          ["currency", "Remembers the currency on the price table", "Preference (browser storage)", "Until you clear it"],
+          ["_ga, _ga_*", "Google Analytics: counts visits and pages", "Analytics cookie, only if you accept", "Up to 2 years"],
+        ],
+        note: "Change or withdraw your analytics choice at any time with \"Cookie settings\" at the bottom of every page.",
+      },
+      {
         type: "text",
         heading: "Security, messaging and emergencies",
         id: "security",
@@ -790,10 +1079,10 @@ export const clinicPages: PageDef[] = [
         id: "changes",
         paragraphs: [
           "This service is for adults. Do not submit the form if you are under 18.",
-          "We may update this notice. The date of the latest update is shown on this page: 2 October 2026.",
+          "We may update this notice. The date of the latest update is shown on this page.",
         ],
       },
     ],
-    related: ["/erectile-dysfunction-assessment", "/about"],
+    related: ["/kvkk", "/terms", "/medical-disclaimer", "/erectile-dysfunction-assessment", "/about"],
   },
 ];

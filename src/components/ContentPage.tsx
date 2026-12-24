@@ -215,7 +215,7 @@ export default function ContentPage({ page }: { page: PageDef }) {
   const fact = rawFact ? { text: rawFact.text, source: getSources([rawFact.source])[0] } : undefined;
 
   return (
-    <div data-page-kind={page.kind} className="pb-20">
+    <div data-page-kind={page.kind} lang={page.lang} className="pb-20">
       <JsonLd page={page} breadcrumbs={crumbs} />
       <Breadcrumbs items={crumbs} />
       <header className="max-w-4xl mx-auto px-4 pt-8 pb-6">
