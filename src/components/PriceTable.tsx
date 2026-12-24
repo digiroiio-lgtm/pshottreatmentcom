@@ -10,6 +10,7 @@ import {
   CURRENCY_LABEL,
   PACKAGE_DISCOUNT,
   PACKAGES,
+  PRICE_GROUPS,
   REFERENCE_RATES_DATE,
   SYMBOL,
   cardPrice,
@@ -57,8 +58,17 @@ function PriceTableInner() {
             <thead className="bg-slate-50 text-sm text-slate-600">
               <tr><th scope="col" className={th}>Treatment</th><th scope="col" className={`${th} text-right`}>Price</th>{CARD_PRICES_PUBLISHED && <th scope="col" className={`${th} text-right`}>By card</th>}</tr>
             </thead>
-            <tbody className="divide-y divide-slate-100">
-              {publishedItems().map((item) => {
+            {PRICE_GROUPS.map((group) => (
+            <tbody key={group.id} className="divide-y divide-slate-100 border-t border-slate-200">
+              {group.id !== "ed" && (
+                <tr className="bg-slate-50">
+                  <th scope="colgroup" colSpan={CARD_PRICES_PUBLISHED ? 3 : 2} className={`${th} text-heading`}>
+                    {group.title}
+                    {group.note && <span className="block text-xs font-normal text-slate-600 mt-1">{group.note}</span>}
+                  </th>
+                </tr>
+              )}
+              {publishedItems(group.id).map((item) => {
                 const price = itemPrice(item.id, currency);
                 const list = listPrice(item.id, currency);
                 return (
@@ -76,6 +86,7 @@ function PriceTableInner() {
                 );
               })}
             </tbody>
+            ))}
           </table>
         </div>
       </div>

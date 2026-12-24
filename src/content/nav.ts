@@ -21,6 +21,7 @@ export const navGroups = [
       ["/nano-therapy-erectile-dysfunction", "Nano Therapy"],
       ["/penile-rehabilitation", "Penile Rehabilitation"],
       ["/penile-implant", "Penile Implant"],
+      ["/penis-enlargement-turkey", "Penis Enlargement"],
     ],
   },
   {

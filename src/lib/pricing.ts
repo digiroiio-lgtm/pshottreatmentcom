@@ -21,7 +21,15 @@ export const CARD_MULTIPLIER = 1.25;
 /** Card prices stay off the public site until tax treatment and consumer rules are confirmed. */
 export const CARD_PRICES_PUBLISHED = false;
 
-export type PriceItemId = "doppler" | "pshot" | "gcell" | "bloodTests" | "eswt" | "pelvicFloor" | "nano" | "biofiller10" | "biofiller15" | "biofiller20";
+export type PriceItemId = "doppler" | "pshot" | "gcell" | "bloodTests" | "eswt" | "pelvicFloor" | "nano" | "biofiller10" | "biofiller15" | "biofiller20" | "implantAms" | "implantPremium" | "implantRigicon" | "fatTransfer" | "haFiller" | "surgicalEnlargement";
+
+export type PriceGroup = "ed" | "implant" | "enlargement";
+
+export const PRICE_GROUPS: { id: PriceGroup; title: string; note?: string }[] = [
+  { id: "ed", title: "ED tests and treatments" },
+  { id: "implant", title: "Penile implant surgery", note: "Surgery packages include the surgeon, hospital and anaesthetist fees, 1 night in hospital, 5 hotel nights and airport and clinic transfers." },
+  { id: "enlargement", title: "Penile enlargement (cosmetic)", note: "Cosmetic procedures, not treatments for erectile dysfunction. Fillers are temporary." },
+];
 
 type PriceItem = {
   id: PriceItemId;
@@ -30,9 +38,11 @@ type PriceItem = {
   source: { currency: Currency; amount: number };
   /** Reference list price, shown struck through next to the cash price. */
   list?: { currency: Currency; amount: number };
-  /** Shown on the website. Biofiller is held back until the site has a page that explains it (see docs/pricing.md). */
+  /** Shown on the website. */
   published: boolean;
   href?: string;
+  /** Section of the price table. Defaults to "ed". */
+  group?: PriceGroup;
 };
 
 export const PRICE_ITEMS: PriceItem[] = [
@@ -43,12 +53,18 @@ export const PRICE_ITEMS: PriceItem[] = [
   { id: "eswt", name: "Shockwave therapy (ESWT)", unit: "per session", source: { currency: "GBP", amount: 110 }, published: true, href: "/shockwave-therapy-ed" },
   { id: "pelvicFloor", name: "Pelvic floor therapy", unit: "per session", source: { currency: "GBP", amount: 110 }, published: true, href: "/pelvic-floor-therapy-erectile-dysfunction" },
   { id: "nano", name: "Nano Therapy for ED", source: { currency: "GBP", amount: 1490 }, published: true, href: "/nano-therapy-erectile-dysfunction" },
-  { id: "biofiller10", name: "Biofiller 10 cc", source: { currency: "GBP", amount: 1100 }, published: false },
-  { id: "biofiller15", name: "Biofiller 15 cc", source: { currency: "GBP", amount: 1200 }, published: false },
-  { id: "biofiller20", name: "Biofiller 20 cc", source: { currency: "GBP", amount: 1300 }, published: false },
+  { id: "implantAms", name: "3-piece AMS 700 LGX penile implant", unit: "surgery package", source: { currency: "EUR", amount: 9500 }, published: true, href: "/penile-implant", group: "implant" },
+  { id: "implantPremium", name: "3-piece penile implant: Rigicon AX, Coloplast or AMS", unit: "surgery package", source: { currency: "EUR", amount: 9000 }, published: true, href: "/penile-implant", group: "implant" },
+  { id: "implantRigicon", name: "3-piece Rigicon penile implant", unit: "surgery package", source: { currency: "EUR", amount: 8500 }, published: true, href: "/penile-implant", group: "implant" },
+  { id: "biofiller10", name: "Penile thickening with Biofiller (plasma gel), 10 cc", unit: "temporary", source: { currency: "GBP", amount: 1100 }, published: true, href: "/penis-enlargement-turkey", group: "enlargement" },
+  { id: "biofiller15", name: "Penile thickening with Biofiller (plasma gel), 15 cc", unit: "temporary", source: { currency: "GBP", amount: 1200 }, published: true, href: "/penis-enlargement-turkey", group: "enlargement" },
+  { id: "biofiller20", name: "Penile thickening with Biofiller (plasma gel), 20 cc", unit: "temporary", source: { currency: "GBP", amount: 1300 }, published: true, href: "/penis-enlargement-turkey", group: "enlargement" },
+  { id: "haFiller", name: "Penile thickening with hyaluronic acid filler", unit: "temporary", source: { currency: "EUR", amount: 3600 }, published: true, href: "/penis-enlargement-turkey", group: "enlargement" },
+  { id: "fatTransfer", name: "Penile thickening with fat transfer", source: { currency: "EUR", amount: 3600 }, published: true, href: "/penis-enlargement-turkey", group: "enlargement" },
+  { id: "surgicalEnlargement", name: "Surgical penile enlargement (Istanbul only)", unit: "surgeon, hospital and anaesthetist fees included", source: { currency: "EUR", amount: 8500 }, published: true, href: "/penis-enlargement-turkey", group: "enlargement" },
 ];
 
-export type PackageId = "bloodDoppler" | "bloodDopplerGcell" | "eswt3" | "eswt6" | "pelvic3" | "comprehensive";
+export type PackageId = "bloodDoppler" | "bloodDopplerGcell" | "eswt3" | "eswt6" | "pelvic3" | "comprehensive" | "pshot2eswt6" | "pshot3eswt6" | "assessPshot2eswt6";
 
 type PricePackage = { id: PackageId; name: string; items: { id: PriceItemId; qty: number }[]; approved: Record<Currency, number> };
 
@@ -60,6 +76,10 @@ export const PACKAGES: PricePackage[] = [
   { id: "eswt6", name: "6 shockwave (ESWT) sessions", items: [{ id: "eswt", qty: 6 }], approved: { GBP: 630, EUR: 750, USD: 820 } },
   { id: "pelvic3", name: "3 pelvic floor therapy sessions", items: [{ id: "pelvicFloor", qty: 3 }], approved: { GBP: 315, EUR: 375, USD: 410 } },
   { id: "comprehensive", name: "Comprehensive ED: 2 G-Cell Power P-Shots + 6 ESWT + 3 pelvic floor sessions", items: [{ id: "gcell", qty: 2 }, { id: "eswt", qty: 6 }, { id: "pelvicFloor", qty: 3 }], approved: { GBP: 1605, EUR: 1920, USD: 2105 } },
+  // Combination packages added Dec 2026 (same 5% rule, rounded to the nearest 5). Proposed in docs/pricing-proposal-2026-12.md.
+  { id: "pshot2eswt6", name: "2 Standard P-Shots + 6 shockwave (ESWT) sessions", items: [{ id: "pshot", qty: 2 }, { id: "eswt", qty: 6 }], approved: { GBP: 1195, EUR: 1430, USD: 1570 } },
+  { id: "pshot3eswt6", name: "3 Standard P-Shots + 6 shockwave (ESWT) sessions", items: [{ id: "pshot", qty: 3 }, { id: "eswt", qty: 6 }], approved: { GBP: 1480, EUR: 1770, USD: 1940 } },
+  { id: "assessPshot2eswt6", name: "Assessment + treatment: blood tests + penile Doppler + 2 Standard P-Shots + 6 ESWT", items: [{ id: "bloodTests", qty: 1 }, { id: "doppler", qty: 1 }, { id: "pshot", qty: 2 }, { id: "eswt", qty: 6 }], approved: { GBP: 1540, EUR: 1840, USD: 2015 } },
 ];
 
 const ceil5 = (value: number) => Math.ceil(value / 5 - 1e-9) * 5;
@@ -116,4 +136,4 @@ export const cardPrice = (cash: number) => Math.round(cash * CARD_MULTIPLIER * 1
 export const formatPrice = (amount: number, currency: Currency) =>
   `${SYMBOL[currency]}${amount.toLocaleString("en-GB", { minimumFractionDigits: Number.isInteger(amount) ? 0 : 2, maximumFractionDigits: 2 })}`;
 
-export const publishedItems = () => PRICE_ITEMS.filter((item) => item.published);
+export const publishedItems = (group?: PriceGroup) => PRICE_ITEMS.filter((item) => item.published && (!group || (item.group ?? "ed") === group));

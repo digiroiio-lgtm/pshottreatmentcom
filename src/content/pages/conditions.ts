@@ -272,7 +272,7 @@ export const conditionPages: PageDef[] = [
       { q: "Can I have Peyronie's treatment in Turkey?", a: "Yes. UZ Clinic Antalya treats Peyronie's disease after assessment. Start with a remote review: the urologist advises which options fit your phase and whether travel to Antalya makes sense." },
     ],
     sources: ["eau2026"],
-    related: ["/penile-implant", "/penile-doppler-ultrasound", "/shockwave-therapy-ed", "/erectile-dysfunction", "/erectile-dysfunction-assessment", "/international-patients"],
+    related: ["/penis-enlargement-turkey", "/penile-implant", "/penile-doppler-ultrasound", "/shockwave-therapy-ed", "/erectile-dysfunction", "/erectile-dysfunction-assessment", "/international-patients"],
   },
   {
     path: "/erectile-dysfunction-after-prostate-surgery",

@@ -246,6 +246,7 @@
     "/shockwave-vs-stem-cell",
     "/penile-rehabilitation",
     "/penile-implant",
+    "/penis-enlargement-turkey",
     "/dr-niyazi-umut-ozdemir",
     "/press",
     "/about",
@@ -326,6 +327,7 @@
     "/shockwave-vs-stem-cell",
     "/penile-rehabilitation",
     "/penile-implant",
+    "/penis-enlargement-turkey",
     "/dr-niyazi-umut-ozdemir",
     "/press",
     "/about",
@@ -390,6 +392,7 @@
     "/shockwave-vs-stem-cell",
     "/penile-rehabilitation",
     "/penile-implant",
+    "/penis-enlargement-turkey",
     "/side-effects",
     "/testosterone-ed",
     "/post-finasteride-syndrome-ed",
@@ -3575,7 +3578,7 @@
     "h1": [
      "P-Shot (Priapus Shot): PRP Treatment for Erectile Dysfunction"
     ],
-    "words": 2193
+    "words": 2203
    },
    "schema": [
     {
@@ -10415,7 +10418,7 @@
     "h1": [
      "Peyronie's Disease (Curved Penis): Causes, Diagnosis and Treatment"
     ],
-    "words": 1261
+    "words": 1275
    },
    "schema": [
     {
@@ -10809,7 +10812,7 @@
     "h1": [
      "Erectile Dysfunction After Prostate Surgery"
     ],
-    "words": 808
+    "words": 812
    },
    "schema": [
     {
@@ -12039,7 +12042,7 @@
     "h1": [
      "Erectile Dysfunction Over 60"
     ],
-    "words": 1029
+    "words": 1033
    },
    "schema": [
     {
@@ -14895,7 +14898,7 @@
     "h1": [
      "Penile Rehabilitation Programme"
     ],
-    "words": 1037
+    "words": 1041
    },
    "schema": [
     {
@@ -15336,14 +15339,14 @@
    "score": 100,
    "issues": [],
    "metadata": {
-    "title": "Penile Implant for ED: When Is It Considered?",
-    "description": "A penile implant is an established surgical option for severe ED that has not responded to other treatments. How it works and what to ask a surgeon.",
+    "title": "Penile Implant in Turkey: AMS, Rigicon, Coloplast Prices",
+    "description": "Penile implant surgery in Antalya and Istanbul for severe ED: 3-piece AMS 700 LGX, Rigicon and Coloplast implants, what the package includes and prices.",
     "canonical": "https://pshottreatment.com/penile-implant",
     "robots": "index, follow",
     "h1": [
-     "Penile Implant for Erectile Dysfunction"
+     "Penile Implant Surgery in Turkey: Options, Package and Prices"
     ],
-    "words": 1038
+    "words": 1354
    },
    "schema": [
     {
@@ -15557,8 +15560,8 @@
      "@type": "MedicalWebPage",
      "@id": "https://pshottreatment.com/penile-implant#webpage",
      "url": "https://pshottreatment.com/penile-implant",
-     "name": "Penile Implant for ED: When Is It Considered?",
-     "description": "A penile implant is an established surgical option for severe ED that has not responded to other treatments. How it works and what to ask a surgeon.",
+     "name": "Penile Implant in Turkey: AMS, Rigicon, Coloplast Prices",
+     "description": "Penile implant surgery in Antalya and Istanbul for severe ED: 3-piece AMS 700 LGX, Rigicon and Coloplast implants, what the package includes and prices.",
      "isPartOf": {
       "@id": "https://pshottreatment.com/#website"
      },
@@ -15643,8 +15646,8 @@
     {
      "@type": "Article",
      "@id": "https://pshottreatment.com/penile-implant#article",
-     "headline": "Penile Implant for Erectile Dysfunction",
-     "description": "A penile implant is an established surgical option for severe ED that has not responded to other treatments. How it works and what to ask a surgeon.",
+     "headline": "Penile Implant Surgery in Turkey: Options, Package and Prices",
+     "description": "Penile implant surgery in Antalya and Istanbul for severe ED: 3-piece AMS 700 LGX, Rigicon and Coloplast implants, what the package includes and prices.",
      "mainEntityOfPage": {
       "@id": "https://pshottreatment.com/penile-implant#webpage"
      },
@@ -15706,6 +15709,446 @@
        "acceptedAnswer": {
         "@type": "Answer",
         "text": "Surgical risks include infection, mechanical problems and the need for further surgery. The surgeon discusses them in detail."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "How much does a penile implant cost in Turkey?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "At UZ Clinic, a 3-piece implant package costs €8,500 (about £7,130 / $9,335) (Rigicon) to €9,500 (about £7,965 / $10,430) (AMS 700 LGX), including surgeon, hospital, anaesthesia, 1 hospital night, 5 hotel nights and transfers."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "How long do I need to stay in Turkey for a penile implant?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Plan for about 6 nights: 1 night in hospital and 5 hotel nights for check-ups before flying home."
+       }
+      }
+     ]
+    },
+    {
+     "@type": "ItemList",
+     "@id": "https://pshottreatment.com/penile-implant#steps",
+     "name": "What happens during an implant trip",
+     "itemListOrder": "https://schema.org/ItemListOrderAscending",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Remote review",
+       "description": "Send your history and what you have tried. The surgeon advises whether an implant is a reasonable option."
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Date and deposit",
+       "description": "Surgery is planned on set dates. A $300 deposit secures your date."
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Consultation and tests",
+       "description": "On arrival the surgeon examines you, confirms the device and explains risks and recovery."
+      },
+      {
+       "@type": "ListItem",
+       "position": 4,
+       "name": "Surgery and hospital night",
+       "description": "The implant is placed under anaesthesia. You stay one night in hospital."
+      },
+      {
+       "@type": "ListItem",
+       "position": 5,
+       "name": "Recovery in Antalya or Istanbul",
+       "description": "Five hotel nights with check-ups before you fly home. The implant is usually first used after about 4 to 6 weeks, once healed."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/penis-enlargement-turkey",
+   "status": 200,
+   "score": 100,
+   "issues": [],
+   "metadata": {
+    "title": "Penis Enlargement in Turkey: Fillers, Fat Transfer, Prices",
+    "description": "Penile thickening and enlargement in Antalya and Istanbul: Biofiller, hyaluronic acid, fat transfer and surgery. What is temporary, the risks and prices.",
+    "canonical": "https://pshottreatment.com/penis-enlargement-turkey",
+    "robots": "index, follow",
+    "h1": [
+     "Penis Enlargement in Turkey: Thickening Options, Risks and Prices"
+    ],
+    "words": 1171
+   },
+   "schema": [
+    {
+     "@type": [
+      "Organization",
+      "MedicalClinic"
+     ],
+     "@id": "https://pshottreatment.com/#organization",
+     "name": "UZ Clinic Antalya",
+     "alternateName": [
+      "UZ Clinic",
+      "UZ Klinik Antalya",
+      "UZ Clinic Antalya Urology"
+     ],
+     "url": "https://pshottreatment.com/",
+     "description": "A physician-led urology service in Antalya, Turkey, for erectile dysfunction assessment and penile rehabilitation, accepting international patients.",
+     "logo": {
+      "@type": "ImageObject",
+      "url": "https://pshottreatment.com/images/clinic/uz-clinic-logo.png",
+      "width": 180,
+      "height": 180
+     },
+     "image": [
+      {
+       "@type": "ImageObject",
+       "url": "https://pshottreatment.com/images/clinic/uz-clinic-antalya-reception.webp",
+       "caption": "Reception at UZ Clinic Antalya",
+       "width": 980,
+       "height": 980
+      },
+      {
+       "@type": "ImageObject",
+       "url": "https://pshottreatment.com/images/clinic/uz-clinic-antalya-building-kanyon-plaza.webp",
+       "caption": "Kanyon Plaza, Bülent Ecevit Blv., Muratpaşa, Antalya",
+       "width": 209,
+       "height": 278
+      },
+      {
+       "@type": "ImageObject",
+       "url": "https://pshottreatment.com/images/clinic/uz-clinic-antalya-team.webp",
+       "caption": "The UZ Clinic Antalya team",
+       "width": 399,
+       "height": 269
+      }
+     ],
+     "medicalSpecialty": "https://schema.org/Urologic",
+     "isAcceptingNewPatients": true,
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Muratpaşa",
+      "addressRegion": "Antalya",
+      "addressCountry": "TR",
+      "streetAddress": "Fener Mah., Bülent Ecevit Blv., Kanyon Plaza No:23, Kat:4, Daire:7",
+      "postalCode": "07160"
+     },
+     "hasMap": "https://www.google.com/maps/search/?api=1&query=Op.+Dr.+Niyazi+Umut+%C3%96zdemir+Kanyon+Plaza+Muratpa%C5%9Fa+Antalya",
+     "telephone": "+905353998999",
+     "email": "penilerehab@gmail.com",
+     "areaServed": [
+      {
+       "@type": "Country",
+       "name": "Turkey",
+       "alternateName": "Türkiye"
+      },
+      {
+       "@type": "Country",
+       "name": "United Kingdom"
+      },
+      {
+       "@type": "Country",
+       "name": "Ireland"
+      },
+      {
+       "@type": "Country",
+       "name": "United States"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "European Union"
+      }
+     ],
+     "availableLanguage": "English",
+     "availableService": [
+      {
+       "@type": "MedicalTherapy",
+       "name": "P-Shot (platelet-rich plasma injection)",
+       "relevantSpecialty": "https://schema.org/Urologic"
+      },
+      {
+       "@type": "MedicalTherapy",
+       "name": "Low-intensity shockwave therapy (EdSWT / Li-ESWT)",
+       "relevantSpecialty": "https://schema.org/Urologic"
+      },
+      {
+       "@type": "MedicalTherapy",
+       "name": "Stem cell therapy for erectile dysfunction",
+       "relevantSpecialty": "https://schema.org/Urologic"
+      },
+      {
+       "@type": "MedicalTherapy",
+       "name": "Penile rehabilitation",
+       "relevantSpecialty": "https://schema.org/Urologic"
+      }
+     ],
+     "physician": {
+      "@id": "https://pshottreatment.com/#physician"
+     },
+     "knowsAbout": [
+      "Erectile dysfunction",
+      "Penile rehabilitation",
+      "Vasculogenic erectile dysfunction",
+      "Shockwave therapy for erectile dysfunction"
+     ],
+     "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "patient enquiries",
+      "url": "https://wa.me/905353998999",
+      "availableLanguage": [
+       "English"
+      ]
+     }
+    },
+    {
+     "@type": "Physician",
+     "@id": "https://pshottreatment.com/#physician",
+     "name": "Dr. Niyazi Umut Özdemir",
+     "alternateName": [
+      "Op. Dr. Niyazi Umut Özdemir",
+      "Niyazi Umut Özdemir",
+      "Dr. Niyazi Umut Ozdemir"
+     ],
+     "jobTitle": "Urological Surgeon",
+     "url": "https://pshottreatment.com/dr-niyazi-umut-ozdemir",
+     "medicalSpecialty": "https://schema.org/Urologic",
+     "worksFor": {
+      "@id": "https://pshottreatment.com/#organization"
+     },
+     "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Ege University"
+     },
+     "memberOf": [
+      {
+       "@type": "Organization",
+       "name": "Turkish Urological Association"
+      },
+      {
+       "@type": "Organization",
+       "name": "Society of Urological Surgery (Ürolojik Cerrahi Derneği)"
+      },
+      {
+       "@type": "Organization",
+       "name": "European Association of Urology (EAU)"
+      },
+      {
+       "@type": "Organization",
+       "name": "Turkish Andrology Association"
+      },
+      {
+       "@type": "Organization",
+       "name": "Aegean Urological Association (Ege Üroloji Derneği)"
+      },
+      {
+       "@type": "Organization",
+       "name": "Ankara Urologists Association"
+      }
+     ],
+     "hasCredential": {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "Board certification",
+      "recognizedBy": {
+       "@type": "Organization",
+       "name": "Turkish Association of Urology"
+      }
+     },
+     "knowsAbout": [
+      "Erectile dysfunction assessment and treatment planning",
+      "Penile rehabilitation",
+      "Vasculogenic (blood-flow related) erectile dysfunction",
+      "Shockwave therapy, PRP and regenerative approaches"
+     ],
+     "sameAs": [
+      "https://www.doktorsitesi.com/op-dr-niyazi-umut-ozdemir/uroloji/antalya"
+     ],
+     "image": {
+      "@type": "ImageObject",
+      "url": "https://pshottreatment.com/images/clinic/dr-niyazi-umut-ozdemir-urologist-antalya.webp",
+      "caption": "Dr. Niyazi Umut Özdemir, Urological Surgeon"
+     },
+     "workLocation": {
+      "@type": "Place",
+      "address": {
+       "@type": "PostalAddress",
+       "addressLocality": "Muratpaşa",
+       "addressRegion": "Antalya",
+       "addressCountry": "TR"
+      }
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://pshottreatment.com/#website",
+     "name": "UZ Clinic Antalya",
+     "url": "https://pshottreatment.com/",
+     "publisher": {
+      "@id": "https://pshottreatment.com/#organization"
+     },
+     "inLanguage": "en-GB"
+    },
+    {
+     "@type": "MedicalWebPage",
+     "@id": "https://pshottreatment.com/penis-enlargement-turkey#webpage",
+     "url": "https://pshottreatment.com/penis-enlargement-turkey",
+     "name": "Penis Enlargement in Turkey: Fillers, Fat Transfer, Prices",
+     "description": "Penile thickening and enlargement in Antalya and Istanbul: Biofiller, hyaluronic acid, fat transfer and surgery. What is temporary, the risks and prices.",
+     "isPartOf": {
+      "@id": "https://pshottreatment.com/#website"
+     },
+     "publisher": {
+      "@id": "https://pshottreatment.com/#organization"
+     },
+     "dateModified": "2026-11-22",
+     "inLanguage": "en-GB",
+     "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "url": "https://pshottreatment.com/og.png?path=%2Fpenis-enlargement-turkey",
+      "width": 1200,
+      "height": 630
+     },
+     "speakable": {
+      "@type": "SpeakableSpecification",
+      "cssSelector": [
+       "[data-direct-answer]"
+      ]
+     },
+     "breadcrumb": {
+      "@id": "https://pshottreatment.com/penis-enlargement-turkey#breadcrumb"
+     },
+     "citation": [
+      {
+       "@type": "CreativeWork",
+       "name": "EAU Guidelines on Sexual and Reproductive Health: Management of Erectile Dysfunction",
+       "publisher": {
+        "@type": "Organization",
+        "name": "European Association of Urology"
+       },
+       "datePublished": "2026",
+       "url": "https://uroweb.org/guidelines/sexual-and-reproductivehealth/chapter/management-of-erectile-dysfunction"
+      }
+     ],
+     "audience": {
+      "@type": "Patient",
+      "audienceType": "Adults seeking ED information"
+     },
+     "reviewedBy": {
+      "@id": "https://pshottreatment.com/#physician"
+     },
+     "lastReviewed": "2026-10-02",
+     "mainEntity": {
+      "@id": "https://pshottreatment.com/penis-enlargement-turkey#article"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://pshottreatment.com/penis-enlargement-turkey#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://pshottreatment.com"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "ED treatment options",
+       "item": "https://pshottreatment.com/ed-treatment-options"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Penis enlargement",
+       "item": "https://pshottreatment.com/penis-enlargement-turkey"
+      }
+     ]
+    },
+    {
+     "@type": "Article",
+     "@id": "https://pshottreatment.com/penis-enlargement-turkey#article",
+     "headline": "Penis Enlargement in Turkey: Thickening Options, Risks and Prices",
+     "description": "Penile thickening and enlargement in Antalya and Istanbul: Biofiller, hyaluronic acid, fat transfer and surgery. What is temporary, the risks and prices.",
+     "mainEntityOfPage": {
+      "@id": "https://pshottreatment.com/penis-enlargement-turkey#webpage"
+     },
+     "author": {
+      "@id": "https://pshottreatment.com/#organization"
+     },
+     "publisher": {
+      "@id": "https://pshottreatment.com/#organization"
+     },
+     "dateModified": "2026-11-22",
+     "inLanguage": "en-GB",
+     "image": "https://pshottreatment.com/og.png?path=%2Fpenis-enlargement-turkey",
+     "citation": [
+      {
+       "@type": "CreativeWork",
+       "name": "EAU Guidelines on Sexual and Reproductive Health: Management of Erectile Dysfunction",
+       "publisher": {
+        "@type": "Organization",
+        "name": "European Association of Urology"
+       },
+       "datePublished": "2026",
+       "url": "https://uroweb.org/guidelines/sexual-and-reproductivehealth/chapter/management-of-erectile-dysfunction"
+      }
+     ],
+     "reviewedBy": {
+      "@id": "https://pshottreatment.com/#physician"
+     }
+    },
+    {
+     "@type": "FAQPage",
+     "@id": "https://pshottreatment.com/penis-enlargement-turkey#faq",
+     "url": "https://pshottreatment.com/penis-enlargement-turkey",
+     "isPartOf": {
+      "@id": "https://pshottreatment.com/penis-enlargement-turkey#webpage"
+     },
+     "inLanguage": "en-GB",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "Does the P-Shot make the penis bigger?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The P-Shot is a PRP injection discussed for erectile dysfunction. It is not a penis enlargement treatment."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "How long does a penile filler last?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It varies with the product and the person. Hyaluronic acid and plasma-gel fillers are gradually absorbed, often over months, so the change is temporary."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Is fat transfer to the penis permanent?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Part of the transferred fat usually survives, but some is absorbed and the result can be uneven. More than one session may be needed."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "How much does penis enlargement cost in Turkey?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "At UZ Clinic, Biofiller thickening starts at £1,100 (about €1,315 / $1,445), hyaluronic acid filler and fat transfer cost €3,600 (about £3,020 / $3,955), and surgical enlargement in Istanbul costs €8,500 (about £7,130 / $9,335)."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Can enlargement be combined with ED treatment?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sometimes, but ED should be assessed and treated first. The urologist advises whether and when a cosmetic procedure makes sense."
        }
       }
      ]
@@ -16665,7 +17108,7 @@
     "h1": [
      "Travelling to Antalya for ED Treatment"
     ],
-    "words": 1245
+    "words": 1335
    },
    "schema": [
     {
@@ -17381,7 +17824,7 @@
     "h1": [
      "P-Shot Price UK vs Turkey: Cost in GBP"
     ],
-    "words": 1425
+    "words": 1675
    },
    "schema": [
     {
@@ -17735,7 +18178,15 @@
        "name": "Does the fee cover flights and hotel?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Travel and accommodation are arranged separately. Your written plan confirms what the treatment fee includes."
+        "text": "Flights are not included. Treatment prices do not include hotel or transfers, but the coordinator can add them: hotels cost roughly $65 to $85 a night and transfers (airport, hotel and clinic) roughly $65 to $75 round trip. Implant surgery packages already include 5 hotel nights and transfers."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Do I need to pay a deposit?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For surgery (penile implants, Peyronie's surgery and other urological operations), a $300 deposit secures the date. The balance is paid at the clinic. For non-surgical treatment, payment is made at the clinic."
        }
       },
       {
@@ -17973,6 +18424,276 @@
       },
       {
        "@type": "Offer",
+       "name": "3-piece AMS 700 LGX penile implant (surgery package)",
+       "price": "7965",
+       "priceCurrency": "GBP",
+       "url": "https://pshottreatment.com/price",
+       "seller": {
+        "@id": "https://pshottreatment.com/#organization"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "3-piece AMS 700 LGX penile implant (surgery package)",
+       "price": "9500",
+       "priceCurrency": "EUR",
+       "url": "https://pshottreatment.com/price",
+       "seller": {
+        "@id": "https://pshottreatment.com/#organization"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "3-piece AMS 700 LGX penile implant (surgery package)",
+       "price": "10430",
+       "priceCurrency": "USD",
+       "url": "https://pshottreatment.com/price",
+       "seller": {
+        "@id": "https://pshottreatment.com/#organization"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "3-piece penile implant: Rigicon AX, Coloplast or AMS (surgery package)",
+       "price": "7545",
+       "priceCurrency": "GBP",
+       "url": "https://pshottreatment.com/price",
+       "seller": {
+        "@id": "https://pshottreatment.com/#organization"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "3-piece penile implant: Rigicon AX, Coloplast or AMS (surgery package)",
+       "price": "9000",
+       "priceCurrency": "EUR",
+       "url": "https://pshottreatment.com/price",
+       "seller": {
+        "@id": "https://pshottreatment.com/#organization"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "3-piece penile implant: Rigicon AX, Coloplast or AMS (surgery package)",
+       "price": "9880",
+       "priceCurrency": "USD",
+       "url": "https://pshottreatment.com/price",
+       "seller": {
+        "@id": "https://pshottreatment.com/#organization"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "3-piece Rigicon penile implant (surgery package)",
+       "price": "7130",
+       "priceCurrency": "GBP",
+       "url": "https://pshottreatment.com/price",
+       "seller": {
+        "@id": "https://pshottreatment.com/#organization"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "3-piece Rigicon penile implant (surgery package)",
+       "price": "8500",
+       "priceCurrency": "EUR",
+       "url": "https://pshottreatment.com/price",
+       "seller": {
+        "@id": "https://pshottreatment.com/#organization"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "3-piece Rigicon penile implant (surgery package)",
+       "price": "9335",
+       "priceCurrency": "USD",
+       "url": "https://pshottreatment.com/price",
+       "seller": {
+        "@id": "https://pshottreatment.com/#organization"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "Penile thickening with Biofiller (plasma gel), 10 cc (temporary)",
+       "price": "1100",
+       "priceCurrency": "GBP",
+       "url": "https://pshottreatment.com/price",
+       "seller": {
+        "@id": "https://pshottreatment.com/#organization"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "Penile thickening with Biofiller (plasma gel), 10 cc (temporary)",
+       "price": "1315",
+       "priceCurrency": "EUR",
+       "url": "https://pshottreatment.com/price",
+       "seller": {
+        "@id": "https://pshottreatment.com/#organization"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "Penile thickening with Biofiller (plasma gel), 10 cc (temporary)",
+       "price": "1445",
+       "priceCurrency": "USD",
+       "url": "https://pshottreatment.com/price",
+       "seller": {
+        "@id": "https://pshottreatment.com/#organization"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "Penile thickening with Biofiller (plasma gel), 15 cc (temporary)",
+       "price": "1200",
+       "priceCurrency": "GBP",
+       "url": "https://pshottreatment.com/price",
+       "seller": {
+        "@id": "https://pshottreatment.com/#organization"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "Penile thickening with Biofiller (plasma gel), 15 cc (temporary)",
+       "price": "1435",
+       "priceCurrency": "EUR",
+       "url": "https://pshottreatment.com/price",
+       "seller": {
+        "@id": "https://pshottreatment.com/#organization"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "Penile thickening with Biofiller (plasma gel), 15 cc (temporary)",
+       "price": "1575",
+       "priceCurrency": "USD",
+       "url": "https://pshottreatment.com/price",
+       "seller": {
+        "@id": "https://pshottreatment.com/#organization"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "Penile thickening with Biofiller (plasma gel), 20 cc (temporary)",
+       "price": "1300",
+       "priceCurrency": "GBP",
+       "url": "https://pshottreatment.com/price",
+       "seller": {
+        "@id": "https://pshottreatment.com/#organization"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "Penile thickening with Biofiller (plasma gel), 20 cc (temporary)",
+       "price": "1555",
+       "priceCurrency": "EUR",
+       "url": "https://pshottreatment.com/price",
+       "seller": {
+        "@id": "https://pshottreatment.com/#organization"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "Penile thickening with Biofiller (plasma gel), 20 cc (temporary)",
+       "price": "1705",
+       "priceCurrency": "USD",
+       "url": "https://pshottreatment.com/price",
+       "seller": {
+        "@id": "https://pshottreatment.com/#organization"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "Penile thickening with hyaluronic acid filler (temporary)",
+       "price": "3020",
+       "priceCurrency": "GBP",
+       "url": "https://pshottreatment.com/price",
+       "seller": {
+        "@id": "https://pshottreatment.com/#organization"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "Penile thickening with hyaluronic acid filler (temporary)",
+       "price": "3600",
+       "priceCurrency": "EUR",
+       "url": "https://pshottreatment.com/price",
+       "seller": {
+        "@id": "https://pshottreatment.com/#organization"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "Penile thickening with hyaluronic acid filler (temporary)",
+       "price": "3955",
+       "priceCurrency": "USD",
+       "url": "https://pshottreatment.com/price",
+       "seller": {
+        "@id": "https://pshottreatment.com/#organization"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "Penile thickening with fat transfer",
+       "price": "3020",
+       "priceCurrency": "GBP",
+       "url": "https://pshottreatment.com/price",
+       "seller": {
+        "@id": "https://pshottreatment.com/#organization"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "Penile thickening with fat transfer",
+       "price": "3600",
+       "priceCurrency": "EUR",
+       "url": "https://pshottreatment.com/price",
+       "seller": {
+        "@id": "https://pshottreatment.com/#organization"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "Penile thickening with fat transfer",
+       "price": "3955",
+       "priceCurrency": "USD",
+       "url": "https://pshottreatment.com/price",
+       "seller": {
+        "@id": "https://pshottreatment.com/#organization"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "Surgical penile enlargement (Istanbul only) (surgeon, hospital and anaesthetist fees included)",
+       "price": "7130",
+       "priceCurrency": "GBP",
+       "url": "https://pshottreatment.com/price",
+       "seller": {
+        "@id": "https://pshottreatment.com/#organization"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "Surgical penile enlargement (Istanbul only) (surgeon, hospital and anaesthetist fees included)",
+       "price": "8500",
+       "priceCurrency": "EUR",
+       "url": "https://pshottreatment.com/price",
+       "seller": {
+        "@id": "https://pshottreatment.com/#organization"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "Surgical penile enlargement (Istanbul only) (surgeon, hospital and anaesthetist fees included)",
+       "price": "9335",
+       "priceCurrency": "USD",
+       "url": "https://pshottreatment.com/price",
+       "seller": {
+        "@id": "https://pshottreatment.com/#organization"
+       }
+      },
+      {
+       "@type": "Offer",
        "name": "Blood tests + penile Doppler",
        "price": "345",
        "priceCurrency": "GBP",
@@ -18162,6 +18883,105 @@
        "@type": "Offer",
        "name": "Comprehensive ED: 2 G-Cell Power P-Shots + 6 ESWT + 3 pelvic floor sessions",
        "price": "2105",
+       "priceCurrency": "USD",
+       "url": "https://pshottreatment.com/price",
+       "seller": {
+        "@id": "https://pshottreatment.com/#organization"
+       },
+       "category": "Package"
+      },
+      {
+       "@type": "Offer",
+       "name": "2 Standard P-Shots + 6 shockwave (ESWT) sessions",
+       "price": "1195",
+       "priceCurrency": "GBP",
+       "url": "https://pshottreatment.com/price",
+       "seller": {
+        "@id": "https://pshottreatment.com/#organization"
+       },
+       "category": "Package"
+      },
+      {
+       "@type": "Offer",
+       "name": "2 Standard P-Shots + 6 shockwave (ESWT) sessions",
+       "price": "1430",
+       "priceCurrency": "EUR",
+       "url": "https://pshottreatment.com/price",
+       "seller": {
+        "@id": "https://pshottreatment.com/#organization"
+       },
+       "category": "Package"
+      },
+      {
+       "@type": "Offer",
+       "name": "2 Standard P-Shots + 6 shockwave (ESWT) sessions",
+       "price": "1570",
+       "priceCurrency": "USD",
+       "url": "https://pshottreatment.com/price",
+       "seller": {
+        "@id": "https://pshottreatment.com/#organization"
+       },
+       "category": "Package"
+      },
+      {
+       "@type": "Offer",
+       "name": "3 Standard P-Shots + 6 shockwave (ESWT) sessions",
+       "price": "1480",
+       "priceCurrency": "GBP",
+       "url": "https://pshottreatment.com/price",
+       "seller": {
+        "@id": "https://pshottreatment.com/#organization"
+       },
+       "category": "Package"
+      },
+      {
+       "@type": "Offer",
+       "name": "3 Standard P-Shots + 6 shockwave (ESWT) sessions",
+       "price": "1770",
+       "priceCurrency": "EUR",
+       "url": "https://pshottreatment.com/price",
+       "seller": {
+        "@id": "https://pshottreatment.com/#organization"
+       },
+       "category": "Package"
+      },
+      {
+       "@type": "Offer",
+       "name": "3 Standard P-Shots + 6 shockwave (ESWT) sessions",
+       "price": "1940",
+       "priceCurrency": "USD",
+       "url": "https://pshottreatment.com/price",
+       "seller": {
+        "@id": "https://pshottreatment.com/#organization"
+       },
+       "category": "Package"
+      },
+      {
+       "@type": "Offer",
+       "name": "Assessment + treatment: blood tests + penile Doppler + 2 Standard P-Shots + 6 ESWT",
+       "price": "1540",
+       "priceCurrency": "GBP",
+       "url": "https://pshottreatment.com/price",
+       "seller": {
+        "@id": "https://pshottreatment.com/#organization"
+       },
+       "category": "Package"
+      },
+      {
+       "@type": "Offer",
+       "name": "Assessment + treatment: blood tests + penile Doppler + 2 Standard P-Shots + 6 ESWT",
+       "price": "1840",
+       "priceCurrency": "EUR",
+       "url": "https://pshottreatment.com/price",
+       "seller": {
+        "@id": "https://pshottreatment.com/#organization"
+       },
+       "category": "Package"
+      },
+      {
+       "@type": "Offer",
+       "name": "Assessment + treatment: blood tests + penile Doppler + 2 Standard P-Shots + 6 ESWT",
+       "price": "2015",
        "priceCurrency": "USD",
        "url": "https://pshottreatment.com/price",
        "seller": {
@@ -26683,7 +27503,7 @@
     "h1": [
      "ED Cures for Men: 26 Questions Answered by a Urologist"
     ],
-    "words": 2759
+    "words": 2763
    },
    "schema": [
     {
@@ -27437,7 +28257,7 @@
     "h1": [
      "Priapus-shot (P-Shot) behandeling in Antalya, Turkije"
     ],
-    "words": 1023
+    "words": 1027
    },
    "schema": [
     {
@@ -28085,7 +28905,7 @@
     "h1": [
      "Peyronies sygdom (skæv penis): årsager, undersøgelse og behandling"
     ],
-    "words": 932
+    "words": 938
    },
    "schema": [
     {
@@ -28401,7 +29221,7 @@
     "h1": [
      "Rejsningsproblemer efter prostataoperation"
     ],
-    "words": 656
+    "words": 660
    },
    "schema": [
     {
@@ -28709,7 +29529,7 @@
     "h1": [
      "Priapus-Shot (P-Shot) in Antalya, Türkei: Ablauf, Risiken und Kosten"
     ],
-    "words": 984
+    "words": 988
    },
    "schema": [
     {
@@ -29657,7 +30477,7 @@
     "h1": [
      "P-Shot (Priapus Shot) i Antalya, Turkiet: behandling, risker och pris"
     ],
-    "words": 899
+    "words": 903
    },
    "schema": [
     {
