@@ -185,14 +185,14 @@ export const growthPages: PageDef[] = [
         heading: "PRP trial evidence",
         id: "prp-trials",
         paragraphs: [
-          "Some randomised trials report improved erectile-function scores after PRP compared with placebo (Poulios 2021). A 2023 randomised placebo-controlled trial found no efficacy difference and no Doppler improvement through six months (Masterson 2023). A systematic review and meta-analysis describes promising signals with large variation in preparation, dose and study quality (Panunzio 2024).",
+          "Some randomised trials report improved erectile-function scores after [PRP](/p-shot) compared with placebo (Poulios 2021). A 2023 randomised placebo-controlled trial found no efficacy difference and no Doppler improvement through six months (Masterson 2023). A systematic review and meta-analysis describes promising signals with large variation in preparation, dose and study quality (Panunzio 2024).",
         ],
       },
       {
         type: "text",
         heading: "How this page is kept current",
         id: "updates",
-        paragraphs: ["Each row cites its source. When a guideline is updated, the row and the date at the top of the page change. If you notice a statement that no longer matches a source, tell the clinic."],
+        paragraphs: ["Each row cites its source and follows our [evidence methodology](/evidence-methodology). When a guideline is updated, the row and the date at the top of the page change. If you notice a statement that no longer matches a source, tell the clinic."],
       },
       { type: "cta", title: "Questions About the Evidence for Your Case?", text: "Send your history. The urologist can explain how the evidence applies to you.", label: "Ask the Urologist", whatsapp: true },
       { type: "cite", title: "ED Treatment Evidence Tracker", note: "Writers, journalists and researchers are welcome to quote this summary of guideline positions. Please credit and link to the source, and check the update date above." },
@@ -957,7 +957,7 @@ export const growthPages: PageDef[] = [
         heading: "2. What is the best ED treatment for men?",
         id: "best",
         paragraphs: [
-          "There is no single best treatment for every man. The best one fits the cause: tablets for many men, shockwave therapy for selected men with a blood-flow problem, penile injections or a vacuum device when tablets fail, and a penile implant when other options do not work. Treating diabetes, blood pressure, smoking and low testosterone matters alongside any ED treatment.",
+          "There is no single best treatment for every man. The best one fits the cause: tablets for many men, shockwave therapy for selected men with a blood-flow problem, penile injections or a vacuum device when tablets fail, and a [penile implant](/penile-implant) when other options do not work. Treating diabetes, blood pressure, smoking and low testosterone matters alongside any ED treatment.",
         ],
       },
       {
@@ -981,7 +981,7 @@ export const growthPages: PageDef[] = [
         heading: "5. Can a man come back from ED and regain full erectile strength?",
         id: "regain",
         paragraphs: [
-          "Many men do. Results depend on the cause, age and general health. Men whose ED comes from stress, lifestyle, medicines or hormones often recover well once the cause is treated. When blood vessels or nerves are affected, a combination of treatment, exercise, pelvic floor training and control of risk factors can improve erections, but full strength cannot be promised.",
+          "Many men do. Results depend on the cause, age and general health. Men whose ED comes from stress, lifestyle, medicines or hormones often recover well once the cause is treated. When blood vessels or nerves are affected, a combination of treatment, exercise, [pelvic floor training](/pelvic-floor-therapy-erectile-dysfunction) and control of risk factors can improve erections, but full strength cannot be promised.",
         ],
       },
       {
@@ -1054,7 +1054,7 @@ export const growthPages: PageDef[] = [
         heading: "14. Why am I only getting semi-hard, or never 100% hard?",
         id: "semi-hard",
         paragraphs: [
-          "Erections that are only partly firm are a common early sign of ED. Causes include reduced blood flow, a venous leak (blood leaving the penis too quickly), diabetes, low testosterone, medicines, alcohol, tiredness and anxiety. If it keeps happening, an assessment with blood tests and sometimes a penile Doppler ultrasound can find the cause.",
+          "Erections that are only partly firm are a common early sign of ED. Causes include reduced blood flow, [a venous leak](/venous-leak) (blood leaving the penis too quickly), diabetes, low testosterone, medicines, alcohol, tiredness and anxiety. If it keeps happening, an assessment with blood tests and sometimes a penile Doppler ultrasound can find the cause.",
         ],
       },
       {

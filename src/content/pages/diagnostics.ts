@@ -88,31 +88,31 @@ export const diagnosticPages: PageDef[] = [
       },
       {
         type: "text",
-        heading: "What the results can show",
+        heading: "What can a penile Doppler ultrasound show?",
         id: "results",
         paragraphs: [
-          "Doctors commonly look at the speed of blood entering the arteries (peak systolic velocity) and the residual flow in the diastolic phase. Reference values, such as a peak systolic velocity below about 25 cm/s suggesting arterial insufficiency, or a high end-diastolic velocity suggesting venous leakage, are interpreted by the clinician with the full picture, not in isolation.",
+          "Doctors commonly look at the speed of blood entering the arteries (peak systolic velocity) and the residual flow in the diastolic phase. Reference values, such as a peak systolic velocity below about 25 cm/s suggesting arterial insufficiency, or a high end-diastolic velocity suggesting [venous leak](/venous-leak)age, are interpreted by the clinician with the full picture, not in isolation.",
         ],
       },
       { type: "cta", title: "Find Out Whether a Doppler Scan Would Help Your Case", text: "Send your history, and any previous scan reports. The urologist advises whether the test is useful.", label: "Ask Whether You Need a Doppler Scan" },
       {
         type: "cards",
-        heading: "Risks and limits",
+        heading: "Is a penile Doppler test painful or risky?",
         id: "risks",
         cols: 2,
         cards: [
           { title: "Prolonged erection", text: "The injected medicine can rarely cause an erection lasting too long. Seek urgent help if an erection lasts more than four hours." },
-          { title: "Not always needed", text: "Many men are treated without a Doppler scan. It is most useful when blood-flow problems are suspected or before certain procedures." },
+          { title: "Not always needed", text: "Many men are treated without a Doppler scan, and a [venous leak](/venous-leak) or [Peyronie's disease](/peyronies-disease) is only one possible finding. It is most useful when blood-flow problems are suspected or before certain procedures." },
           { title: "Anxiety can affect results", text: "Anxiety in the examination room can limit the erection and the readings, which the clinician takes into account." },
           { title: "Not a treatment", text: "It is a diagnostic test. It does not treat ED." },
         ],
       },
       {
         type: "text",
-        heading: "How it relates to treatment choice",
+        heading: "How do Doppler results change the treatment plan?",
         id: "treatment",
         paragraphs: [
-          "Blood-flow findings can help the doctor decide whether options such as shockwave therapy may be relevant, and what is realistic in a venous leak. " + EAU_PRP,
+          "Blood-flow findings can help the doctor decide whether options such as [shockwave](/shockwave-therapy-ed) therapy may be relevant, and what is realistic in a venous leak. " + EAU_PRP,
         ],
       },
       { type: "treatment-nav", heading: "Treatments the results may inform" },

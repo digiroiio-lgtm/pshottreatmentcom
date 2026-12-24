@@ -73,7 +73,9 @@ for (const path of paths) {
     }
 
     const faq = nodes.find((node) => node["@type"] === "FAQPage");
-    const visibleFaq = html.includes("data-faq");
+    // A visible FAQ section, or a question-led guide where every question is a visible heading.
+    const headings = [...decode(html).matchAll(/<h2[^>]*>(.*?)<\/h2>/gs)].map((m) => m[1].replace(/<[^>]+>/g, "").replace(/^\d+\.\s*/, "").trim());
+    const visibleFaq = html.includes("data-faq") || (faq?.mainEntity?.length > 0 && faq.mainEntity.every((q) => headings.includes(q.name)));
     if (faq && !visibleFaq) fail(`${path} has FAQPage JSON-LD but no visible FAQ`);
     if (!faq && visibleFaq) fail(`${path} shows a FAQ but has no FAQPage JSON-LD`);
     if (faq) {

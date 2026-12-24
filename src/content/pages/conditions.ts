@@ -139,12 +139,12 @@ export const conditionPages: PageDef[] = [
         heading: "How is venous leak diagnosed?",
         id: "diagnosis",
         paragraphs: [
-          "Penile Doppler (duplex) ultrasound, usually after an injection that induces an erection, measures blood flow in and out of the penis. Some centres also use more specialised tests in selected men.",
+          "[Penile Doppler (duplex) ultrasound](/penile-doppler-ultrasound), usually after an injection that induces an erection, measures blood flow in and out of the penis. Some centres also use more specialised tests in selected men.",
         ],
       },
       {
         type: "cards",
-        heading: "Venous leak treatment options in 2026",
+        heading: "What are the venous leak treatment options in 2026?",
         id: "options",
         cols: 2,
         cards: [
@@ -159,7 +159,7 @@ export const conditionPages: PageDef[] = [
         heading: "Can venous leak be cured?",
         id: "cure",
         paragraphs: [
-          "No treatment is established as a cure for venous leak. Management aims to give you a reliable, usable erection and to treat contributing factors such as diabetes, high blood pressure, smoking or low testosterone.",
+          "No treatment is established as a cure for venous leak. Management aims to give you a reliable, usable erection and to treat contributing factors [such as diabetes](/diabetes-erectile-dysfunction), high blood pressure, smoking or low testosterone.",
           "Claims that a natural remedy, supplement, PRP or a fixed number of shockwave sessions will reverse venous leak are not supported by good evidence. Ask any provider for the evidence behind their recommendation.",
         ],
       },
@@ -171,10 +171,10 @@ export const conditionPages: PageDef[] = [
         steps: [
           { title: "Confirm the cause", text: `History, examination, blood tests and a penile Doppler ultrasound (${priceText("doppler")}) to check whether a venous leak pattern is really present.` },
           { title: "Tablets used correctly", text: "Right tablet, dose and timing, and treatment of diabetes, blood pressure, smoking or low testosterone." },
-          { title: "Pelvic floor therapy", text: `Training the muscles that help keep blood in the penis (${priceText("pelvicFloor")} per session).` },
+          { title: "Pelvic floor therapy", text: `[Training the muscles that help keep blood in the penis](/pelvic-floor-therapy-erectile-dysfunction) (${priceText("pelvicFloor")} per session).` },
           { title: "Shockwave therapy in selected men", text: `Considered when blood flow into the penis is also reduced; 6 sessions cost ${packageText("eswt6")}. Not a cure for venous leak.` },
           { title: "Injections or a vacuum device", text: "Reliable options that work regardless of the cause when tablets are not enough." },
-          { title: "Penile implant", text: "For severe venous leak that does not respond to other treatment." },
+          { title: "Penile implant", text: "For severe venous leak that does not respond to other treatment. See [penile implant prices and options](/penile-implant)." },
         ],
       },
       {
@@ -320,7 +320,7 @@ export const conditionPages: PageDef[] = [
     blocks: [
       {
         type: "text",
-        heading: "Why recovery varies",
+        heading: "Why does recovery after prostate surgery vary?",
         id: "why",
         bullets: [
           "Baseline erectile function, age and cardiovascular health influence recovery.",
@@ -330,7 +330,7 @@ export const conditionPages: PageDef[] = [
       },
       {
         type: "cards",
-        heading: "Rehabilitation and treatment options",
+        heading: "Which treatments help erections after prostate surgery?",
         id: "options",
         cols: 2,
         cards: [
@@ -379,7 +379,7 @@ export const conditionPages: PageDef[] = [
     blocks: [
       {
         type: "text",
-        heading: "How diabetes affects erections",
+        heading: "How does diabetes affect erections?",
         id: "how",
         bullets: [
           "Long-term high blood sugar can damage small blood vessels and reduce endothelial function.",
@@ -390,7 +390,7 @@ export const conditionPages: PageDef[] = [
       },
       {
         type: "text",
-        heading: "Type 1 diabetes and poorly controlled blood sugar",
+        heading: "Why is ED harder to treat with type 1 diabetes or poor sugar control?",
         id: "type-1",
         paragraphs: [
           "Men with type 1 diabetes often live with diabetes from a young age, so erection problems can start earlier than in men without diabetes. When blood sugar has been high for years, both the blood vessels and the nerves of the penis can be affected, and tablets often work less well than in other men.",
@@ -402,11 +402,11 @@ export const conditionPages: PageDef[] = [
         heading: "How the clinic approaches diabetic ED, step by step",
         id: "approach",
         steps: [
-          { title: "Assessment", text: "Diabetes history, HbA1c, medicines, hormones where indicated and, when it would change the plan, a penile Doppler ultrasound." },
+          { title: "Assessment", text: "Diabetes history, HbA1c, medicines, hormones where indicated and, when it would change the plan, a [penile Doppler ultrasound](/penile-doppler-ultrasound)." },
           { title: "Tablets used correctly", text: "Dose, timing and the right PDE5 tablet. Many men labelled non-responders have not used tablets in the best way." },
           { title: "Shockwave therapy (ESWT)", text: "May be considered when the blood-flow pattern fits, sometimes to improve the response to tablets." },
-          { title: "Pelvic floor therapy", text: "Training the muscles that help keep blood in the penis, often combined with shockwave therapy." },
-          { title: "Regenerative options", text: "Exosome, stem cell or PRP treatment is experimental and discussed only after assessment, with informed consent." },
+          { title: "Pelvic floor therapy", text: "[Training the muscles that help keep blood in the penis](/pelvic-floor-therapy-erectile-dysfunction), often combined with shockwave therapy." },
+          { title: "Regenerative options", text: "[Exosome](/exosome-therapy-erectile-dysfunction), [stem cell](/stem-cell-therapy-erectile-dysfunction) or [PRP](/p-shot) treatment is experimental and discussed only after assessment, with informed consent." },
           { title: "Working with your diabetes doctor", text: "Better blood sugar, blood pressure and cholesterol control supports every other step." },
         ],
       },
@@ -416,7 +416,7 @@ export const conditionPages: PageDef[] = [
         heading: "Diabetic erectile dysfunction: assessment and treatment options",
         id: "options",
         paragraphs: [
-          "The doctor reviews blood sugar control, cardiovascular risk, medicines and hormones where indicated. PDE5 tablets are commonly first-line. Vacuum devices, injections and other therapies may be used when tablets are unsuitable or insufficient. Shockwave therapy may be considered in selected men with a blood-flow pattern.",
+          "The doctor reviews blood sugar control, cardiovascular risk, medicines and hormones where indicated. PDE5 tablets are commonly first-line. Vacuum devices, injections and other therapies may be used when tablets are unsuitable or insufficient. [Shockwave therapy](/shockwave-therapy-ed) may be considered in selected men with a blood-flow pattern.",
         ],
       },
       {
@@ -459,7 +459,7 @@ export const conditionPages: PageDef[] = [
     blocks: [
       {
         type: "text",
-        heading: "Common reasons for ED in your 50s",
+        heading: "What causes erectile dysfunction in your 50s?",
         id: "reasons",
         bullets: [
           "Early blood-vessel changes that reduce blood flow.",
@@ -478,7 +478,7 @@ export const conditionPages: PageDef[] = [
           "New or worsening ED can come before heart problems. Checking blood pressure, glucose, cholesterol and hormones is worthwhile even if your main goal is better erections.",
         ],
       },
-      { type: "comparison", heading: "Options a urologist may discuss" },
+      { type: "comparison", heading: "What are the treatment options for ED over 50?" },
       { type: "doctor" },
     ],
     faqs: [
