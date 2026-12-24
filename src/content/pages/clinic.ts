@@ -62,7 +62,7 @@ export const clinicPages: PageDef[] = [
       { q: "Does rehabilitation involve regenerative therapies?", a: "Only when they are appropriate and you have given informed consent. " + EAU_PRP },
     ],
     sources: ["eau2026", "aua2018"],
-    related: ["/erectile-dysfunction-after-prostate-surgery", "/penile-implant", "/ed-treatment-options", "/erectile-dysfunction-assessment", "/erectile-dysfunction-over-60", "/erectile-dysfunction-treatment"],
+    related: ["/pelvic-floor-therapy-erectile-dysfunction", "/erectile-dysfunction-after-prostate-surgery", "/penile-implant", "/ed-treatment-options", "/erectile-dysfunction-assessment", "/erectile-dysfunction-over-60", "/erectile-dysfunction-treatment"],
   },
   {
     path: "/penile-implant",
@@ -600,7 +600,7 @@ export const clinicPages: PageDef[] = [
       { q: "Are all treatments in these guides proven?", a: "No. PDE5 tablets, injections, vacuum devices and implants are established. Shockwave therapy is emerging, and PRP, stem cells and exosomes are experimental or investigational for ED." },
       { q: "Do the guides replace a medical assessment?", a: "No. They give general information. Suitability and expected benefit vary between patients and are decided after medical assessment." },
     ],
-    related: ["/ed-treatment-options", "/erectile-dysfunction-assessment"],
+    related: ["/ed-cures-for-men", "/ed-treatment-options", "/erectile-dysfunction-assessment"],
   },
   {
     path: "/editorial-policy",

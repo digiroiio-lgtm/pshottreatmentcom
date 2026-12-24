@@ -332,7 +332,7 @@ export const growthPages: PageDef[] = [
       { q: "When should I seek urgent help?", a: "For chest pain, an erection lasting more than four hours, new neurological symptoms or penile injury." },
     ],
     sources: ["eau2026", "aua2018"],
-    related: ["/ed-treatment-turkey-questions", "/ed-glossary", "/ed-evidence-tracker", "/ed-knowledge-hub", "/erectile-dysfunction-assessment", "/ed-under-40", "/losing-erection-during-sex", "/ed-and-heart-disease"],
+    related: ["/ed-cures-for-men", "/ed-treatment-turkey-questions", "/ed-glossary", "/ed-evidence-tracker", "/ed-knowledge-hub", "/erectile-dysfunction-assessment", "/ed-under-40", "/losing-erection-during-sex", "/ed-and-heart-disease"],
   },
   {
     path: "/ed-under-40",
@@ -884,6 +884,225 @@ export const growthPages: PageDef[] = [
     ],
     sources: ["eau2026"],
     related: ["/ed-treatment-turkey-questions", "/international-patients", "/ed-treatment-options", "/price", "/dr-niyazi-umut-ozdemir", "/erectile-dysfunction-assessment"],
+  },
+  {
+    path: "/ed-cures-for-men",
+    metaTitle: "ED Cures for Men: 20 Questions Answered by a Urologist",
+    description:
+      "Is ED curable? Fast fixes, the best treatment, vitamins, natural Viagra, semi-hard erections, ED at 75 and partners: 20 answers from a urologist.",
+    h1: "ED Cures for Men: 20 Questions Answered by a Urologist",
+    eyebrow: "Quick answers",
+    kind: "article",
+    treatment: "not-sure",
+    medical: true,
+    evidence: "Mixed",
+    parent: HUB,
+    answer: {
+      q: "Is there a cure for erectile dysfunction in men?",
+      a: "Sometimes. ED can be cured when its cause can be removed, such as a medicine, stress, low testosterone or early blood-flow problems improved by lifestyle change. When blood vessels or nerves are damaged, ED can usually be treated effectively but not always cured. Tablets work for many men; shockwave therapy, injections, vacuum devices and a penile implant are options when they do not. Natural remedies and supplements have weak evidence, and some contain hidden drugs.",
+    },
+    takeaways: [
+      "Find the cause first: ED can be an early sign of diabetes or heart disease.",
+      "Prescription tablets are the fastest reliable option for most men; supplements sold as natural Viagra are risky.",
+      "No clinic can honestly promise a 100% cure. Regenerative treatments such as the P-Shot are experimental.",
+    ],
+    ctaLabel: "Send Your Case for Review",
+    modified: DATE,
+    priority: 0.75,
+    blocks: [
+      {
+        type: "cards",
+        heading: "In this guide: 20 questions",
+        id: "contents",
+        cols: 2,
+        cards: [
+          { title: "1. How to fix ED in men fast?", text: "Fast fixes and the best treatment", href: "#fast" },
+          { title: "2. What is the best ED treatment for men?", text: "Fast fixes and the best treatment", href: "#best" },
+          { title: "3. What do urologists recommend for ED?", text: "Fast fixes and the best treatment", href: "#urologists" },
+          { title: "4. Is erectile dysfunction 100% curable?", text: "Fast fixes and the best treatment", href: "#curable" },
+          { title: "5. Can a man come back from ED and regain full erectile strength?", text: "Fast fixes and the best treatment", href: "#regain" },
+          { title: "6. What is the safest ED drug for seniors?", text: "Fast fixes and the best treatment", href: "#seniors-drug" },
+          { title: "7. What is 10 times more powerful than Viagra?", text: "Fast fixes and the best treatment", href: "#stronger-than-viagra" },
+          { title: "8. How to increase blood flow to the penis?", text: "Natural remedies, vitamins and myths", href: "#blood-flow" },
+          { title: "9. What vitamin helps men get hard?", text: "Natural remedies, vitamins and myths", href: "#vitamins" },
+          { title: "10. Does B12 help you get hard?", text: "Natural remedies, vitamins and myths", href: "#b12" },
+          { title: "11. Is there anything natural that works as good as Viagra?", text: "Natural remedies, vitamins and myths", href: "#natural-viagra" },
+          { title: "12. What do Chinese men use for erectile dysfunction?", text: "Natural remedies, vitamins and myths", href: "#chinese" },
+          { title: "13. Can Vicks VapoRub help with ED?", text: "Natural remedies, vitamins and myths", href: "#vicks" },
+          { title: "14. Why am I only getting semi-hard, or never 100% hard?", text: "Erection quality and age", href: "#semi-hard" },
+          { title: "15. Does ED get worse with age?", text: "Erection quality and age", href: "#age" },
+          { title: "16. Can a 75-year-old man still get an erection?", text: "Erection quality and age", href: "#age-75" },
+          { title: "17. Why is my husband suddenly not getting hard?", text: "Erection quality and age", href: "#sudden" },
+          { title: "18. How can I please my partner if I have ED?", text: "Partners and relationships", href: "#partner" },
+          { title: "19. How can a partner help a man with erectile dysfunction?", text: "Partners and relationships", href: "#partner-help" },
+          { title: "20. Can a relationship survive erectile dysfunction?", text: "Partners and relationships", href: "#relationship" },
+        ],
+      },
+      {
+        type: "text",
+        heading: "1. How to fix ED in men fast?",
+        id: "fast",
+        paragraphs: [
+          "The fastest reliable option for most men is a PDE5 tablet such as sildenafil (Viagra) or tadalafil (Cialis), prescribed after a doctor checks your heart health and medicines. Tablets work within about 30 to 60 minutes but do not treat the cause. Fast fixes sold online, such as \"herbal Viagra\", are risky: many have been found to contain hidden prescription drugs. A lasting plan starts with finding out why the problem started.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "2. What is the best ED treatment for men?",
+        id: "best",
+        paragraphs: [
+          "There is no single best treatment for every man. The best one fits the cause: tablets for many men, shockwave therapy for selected men with a blood-flow problem, penile injections or a vacuum device when tablets fail, and a penile implant when other options do not work. Treating diabetes, blood pressure, smoking and low testosterone matters alongside any ED treatment.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "3. What do urologists recommend for ED?",
+        id: "urologists",
+        paragraphs: [
+          "Urologists follow guidelines such as those of the European Association of Urology: assess the cause and risk factors first, start with lifestyle changes and PDE5 tablets used correctly, then consider shockwave therapy in selected men, penile injections, vacuum devices and a penile implant. PRP (P-Shot), stem cell and exosome treatments are experimental and are discussed only after assessment.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "4. Is erectile dysfunction 100% curable?",
+        id: "curable",
+        paragraphs: [
+          "Not always. ED can go away when the cause can be removed, for example a medicine, stress, low testosterone or early blood-flow problems improved by lifestyle change. When blood vessels or nerves are damaged, for example by long-standing diabetes or prostate surgery, ED can usually be treated well but not always cured. Be cautious of any clinic that promises a 100% cure.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "5. Can a man come back from ED and regain full erectile strength?",
+        id: "regain",
+        paragraphs: [
+          "Many men do. Results depend on the cause, age and general health. Men whose ED comes from stress, lifestyle, medicines or hormones often recover well once the cause is treated. When blood vessels or nerves are affected, a combination of treatment, exercise, pelvic floor training and control of risk factors can improve erections, but full strength cannot be promised.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "6. What is the safest ED drug for seniors?",
+        id: "seniors-drug",
+        paragraphs: [
+          "No single tablet is safest for every older man. Sildenafil and tadalafil are both widely used in older men after a doctor checks the heart, blood pressure and other medicines. They must never be combined with nitrate medicines for chest pain, and care is needed with some blood pressure and prostate medicines. The doctor may start with a lower dose.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "7. What is 10 times more powerful than Viagra?",
+        id: "stronger-than-viagra",
+        paragraphs: [
+          "No safe tablet is 10 times more powerful than Viagra. Products advertised that way are often unlicensed and may contain hidden or high doses of prescription drugs. When tablets are not enough, urologists use treatments that work differently, such as penile injections, which act directly in the penis, or a penile implant.",
+        ],
+      },
+      { type: "cta", title: "Find Out What Is Causing Your ED", text: "Send a short history. A urologist reviews it and tells you which next step makes sense, privately and without a phone call.", label: "Send Your Case for Review", whatsapp: true },
+      {
+        type: "text",
+        heading: "8. How to increase blood flow to the penis?",
+        id: "blood-flow",
+        paragraphs: [
+          "Regular aerobic exercise, stopping smoking, losing weight, good sleep and controlling blood sugar, blood pressure and cholesterol all support blood flow to the penis. Pelvic floor exercises help keep blood in the penis during an erection. Medical options include PDE5 tablets and, in selected men, low-intensity shockwave therapy. A penile Doppler ultrasound can show whether blood flow is actually reduced.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "9. What vitamin helps men get hard?",
+        id: "vitamins",
+        paragraphs: [
+          "No vitamin works like an ED tablet. Low vitamin D has been linked with ED, and correcting a real deficiency is sensible, but taking extra vitamins when your levels are normal has not been shown to improve erections. A blood test can show whether you are deficient.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "10. Does B12 help you get hard?",
+        id: "b12",
+        paragraphs: [
+          "Only if you are deficient. Severe vitamin B12 deficiency can damage nerves, which may affect erections, and treating it helps the nerves. Extra B12 does not improve erections in men with normal levels.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "11. Is there anything natural that works as good as Viagra?",
+        id: "natural-viagra",
+        paragraphs: [
+          "No natural product has been shown to work as well as prescription ED tablets. Some supplements, such as L-arginine or red ginseng, have small studies with mixed results. Exercise, weight loss and stopping smoking have the best evidence among natural approaches. Supplements sold as natural Viagra are a risk, because some have been found to contain undeclared drugs.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "12. What do Chinese men use for erectile dysfunction?",
+        id: "chinese",
+        paragraphs: [
+          "Prescription PDE5 tablets are widely used in China, as elsewhere. Traditional Chinese medicine also uses herbs such as ginseng, and red ginseng has some small studies, but the evidence is weak and quality varies. Herbal products bought online may contain hidden prescription drugs, so tell your doctor before taking them.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "13. Can Vicks VapoRub help with ED?",
+        id: "vicks",
+        paragraphs: [
+          "No. There is no evidence that Vicks VapoRub improves erections, and applying it to the penis can irritate or burn the sensitive skin. Do not use it for ED.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "14. Why am I only getting semi-hard, or never 100% hard?",
+        id: "semi-hard",
+        paragraphs: [
+          "Erections that are only partly firm are a common early sign of ED. Causes include reduced blood flow, a venous leak (blood leaving the penis too quickly), diabetes, low testosterone, medicines, alcohol, tiredness and anxiety. If it keeps happening, an assessment with blood tests and sometimes a penile Doppler ultrasound can find the cause.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "15. Does ED get worse with age?",
+        id: "age",
+        paragraphs: [
+          "ED becomes more common with age, because blood vessels, nerves and hormones change and other health problems become more frequent. It is not inevitable, and treating risk factors early can slow it down. New ED can also be an early warning sign of heart disease or diabetes.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "16. Can a 75-year-old man still get an erection?",
+        id: "age-75",
+        paragraphs: [
+          "Yes. Many men in their 70s and older have erections, with or without treatment. Tablets, injections, vacuum devices and a penile implant can all be used in older men, chosen after checking the heart and other medicines. Age alone does not rule out treatment.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "17. Why is my husband suddenly not getting hard?",
+        id: "sudden",
+        paragraphs: [
+          "Sudden ED can be caused by stress, relationship problems, tiredness, alcohol or a new medicine. It can also be a sign of diabetes, heart disease or low testosterone. ED that comes on suddenly but with normal morning erections often points to a psychological cause. A check-up with a doctor is worth it, because ED can be an early sign of other health problems.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "18. How can I please my partner if I have ED?",
+        id: "partner",
+        paragraphs: [
+          "Intimacy is more than penetration. Touch, oral sex, toys and taking time can keep sex satisfying while you treat the ED. Talking openly reduces pressure, which often helps erections too. Many couples find that treatment works better when the partner is involved in the plan.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "19. How can a partner help a man with erectile dysfunction?",
+        id: "partner-help",
+        paragraphs: [
+          "Reduce pressure rather than increase it: focus on closeness and touch, avoid blame and encourage a medical check-up. More direct physical stimulation often helps, especially in older men. Couples counselling or sex therapy can help when anxiety or relationship stress plays a part.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "20. Can a relationship survive erectile dysfunction?",
+        id: "relationship",
+        paragraphs: [
+          "Yes. Many couples stay close and satisfied while ED is treated. What matters most is talking about it, keeping intimacy and getting help instead of avoiding the subject. ED is common and treatable in most men.",
+        ],
+      },
+      { type: "doctor" },
+    ],
+    sources: ["eau2026", "aua2018"],
+    related: ["/ed-treatment-options", "/pelvic-floor-therapy-erectile-dysfunction", "/shockwave-therapy-ed", "/venous-leak", "/diabetes-erectile-dysfunction", "/erectile-dysfunction-over-60", "/ed-and-heart-disease", "/ed-questions"],
   },
   {
     path: "/ed-treatment-turkey-questions",

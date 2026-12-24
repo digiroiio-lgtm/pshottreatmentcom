@@ -15,6 +15,7 @@ export const navGroups = [
     links: [
       ["/p-shot", "P-Shot / PRP"],
       ["/shockwave-therapy-ed", "Shockwave Therapy"],
+      ["/pelvic-floor-therapy-erectile-dysfunction", "Pelvic Floor Therapy"],
       ["/stem-cell-therapy-erectile-dysfunction", "Stem Cell Therapy"],
       ["/exosome-therapy-erectile-dysfunction", "Exosome Therapy"],
       ["/nano-therapy-erectile-dysfunction", "Nano Therapy"],

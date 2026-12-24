@@ -81,3 +81,13 @@ GSC 23 Nov–22 Dec 2026: the Danish Doppler page had 326 impressions at positio
 | rejsning efter prostataoperation (3, 10) | /da/rejsning-efter-prostataoperation (new) | hreflang ↔ /erectile-dysfunction-after-prostate-surgery |
 | Peyronie's disease, curved penis (clinic treats it) | /peyronies-disease (new) | English guide; in nav "ED Conditions" |
 | penile doppler ultrasound procedure (15, 84) | /penile-doppler-ultrasound | H2 "How is a penile Doppler ultrasound done? Procedure step by step" |
+
+## Diabetes, pelvic floor and regenerative sources (2026-12-24)
+
+| Target queries | Page | Change |
+| --- | --- | --- |
+| type 1 diabetes erectile dysfunction, diabetic ED treatment, ED poor blood sugar control | /diabetes-erectile-dysfunction | Title/H1 for type 1, type 2 and poor sugar control; type 1 section; 6-step clinic approach (ESWT, pelvic floor, regenerative as experimental) |
+| pelvic floor exercises for erectile dysfunction, pelvic floor therapy men | /pelvic-floor-therapy-erectile-dysfunction (new) | Emerging label; combination with ESWT; in nav under Treatments |
+| umbilical cord exosomes ED, are exosomes from embryos | /exosome-therapy-erectile-dysfunction, /exosome-therapy-turkey | Source section (lab-produced from donated umbilical cord MSCs, cell-free), FAQs |
+| adipose stem cell ED, fat-derived stem cells erectile dysfunction | /stem-cell-therapy-erectile-dysfunction, /stem-cell-treatment-ed-turkey | Adipose-derived source section, PRP/exosome/stem cell source comparison |
+| ed cures for men (Google "People also ask", Dec 2026): fix ED fast, best ED treatment, is ED 100% curable, vitamins/B12, natural Viagra, semi-hard, ED with age/75, partner questions | /ed-cures-for-men (new) | 20 question-led H2s with direct answers; skipped off-topic PAA items (e.g. "72 hour rule", "can girls tell") |

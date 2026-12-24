@@ -1,7 +1,7 @@
 {
  "date": "2026-12-24",
  "base": "http://127.0.0.1:3000",
- "average": 99.6,
+ "average": 99.5,
  "findings": [
   {
    "severity": "info",
@@ -17,11 +17,11 @@
     "https://pubmed.ncbi.nlm.nih.gov/37120727/",
     "https://pubmed.ncbi.nlm.nih.gov/33906807/",
     "https://wa.me/905353998999?text=Hello%2C%20I%20would%20like%20a%20confidential%20assessment%20for%20erectile%20dysfunction.%20I%20am%20interested%20in%20Shockwave.",
+    "https://wa.me/905353998999?text=Hello%2C%20I%20would%20like%20a%20confidential%20assessment%20for%20erectile%20dysfunction.%20I%20am%20interested%20in%20Penile%20Rehabilitation.",
     "https://wa.me/905353998999?text=Hello%2C%20I%20would%20like%20a%20confidential%20assessment%20for%20erectile%20dysfunction.%20I%20am%20interested%20in%20Stem%20Cell.",
     "https://clinicaltrials.gov/study/NCT04350125",
     "https://wa.me/905353998999?text=Hello%2C%20I%20would%20like%20a%20confidential%20assessment%20for%20erectile%20dysfunction.%20I%20am%20interested%20in%20Exosome.",
     "https://wa.me/905353998999?text=Hello%2C%20I%20would%20like%20a%20confidential%20assessment%20for%20erectile%20dysfunction.%20I%20am%20interested%20in%20Nano%20Therapy.",
-    "https://wa.me/905353998999?text=Hello%2C%20I%20would%20like%20a%20confidential%20assessment%20for%20erectile%20dysfunction.%20I%20am%20interested%20in%20Penile%20Rehabilitation.",
     "https://www.gov.uk/drug-safety-update/finasteride-and-dutasteride-updated-safety-warnings-for-psychiatric-side-effects-and-sexual-dysfunction",
     "https://wa.me/905353998999?text=Hello%2C%20I%20found%20you%20via%20the%20Dutch%20page%20and%20I%20am%20interested%20in%20P-Shot.%20I%20would%20like%20a%20confidential%20assessment.",
     "https://wa.me/905353998999?text=Hello%2C%20I%20found%20you%20via%20the%20Danish%20page%20and%20I%20am%20interested%20in%20a%20penile%20Doppler%20ultrasound.%20I%20would%20like%20a%20confidential%20assessment.",
@@ -219,6 +219,7 @@
     "/p-shot-antalya",
     "/prp-for-erectile-dysfunction",
     "/shockwave-therapy-ed",
+    "/pelvic-floor-therapy-erectile-dysfunction",
     "/edswt",
     "/shockwave-therapy-erectile-dysfunction-turkey",
     "/stem-cell-therapy-erectile-dysfunction",
@@ -268,6 +269,7 @@
     "/anxiety-and-ed",
     "/lifestyle-and-ed",
     "/choose-an-ed-clinic-abroad",
+    "/ed-cures-for-men",
     "/ed-treatment-turkey-questions",
     "/nl/priapus-shot",
     "/da/penil-doppler-ultralyd",
@@ -293,6 +295,7 @@
     "/p-shot-antalya",
     "/prp-for-erectile-dysfunction",
     "/shockwave-therapy-ed",
+    "/pelvic-floor-therapy-erectile-dysfunction",
     "/edswt",
     "/shockwave-therapy-erectile-dysfunction-turkey",
     "/stem-cell-therapy-erectile-dysfunction",
@@ -336,6 +339,7 @@
     "/anxiety-and-ed",
     "/lifestyle-and-ed",
     "/choose-an-ed-clinic-abroad",
+    "/ed-cures-for-men",
     "/ed-treatment-turkey-questions"
    ]
   },
@@ -356,6 +360,7 @@
     "/p-shot-antalya",
     "/prp-for-erectile-dysfunction",
     "/shockwave-therapy-ed",
+    "/pelvic-floor-therapy-erectile-dysfunction",
     "/edswt",
     "/shockwave-therapy-erectile-dysfunction-turkey",
     "/stem-cell-therapy-erectile-dysfunction",
@@ -394,6 +399,7 @@
     "/anxiety-and-ed",
     "/lifestyle-and-ed",
     "/choose-an-ed-clinic-abroad",
+    "/ed-cures-for-men",
     "/ed-treatment-turkey-questions",
     "/nl/priapus-shot",
     "/da/penil-doppler-ultralyd",
@@ -442,6 +448,7 @@
     "/antidepressants-and-ed",
     "/anxiety-and-ed",
     "/lifestyle-and-ed",
+    "/ed-cures-for-men",
     "/ed-treatment-turkey-questions",
     "/nl/priapus-shot",
     "/da/penil-doppler-ultralyd",
@@ -530,6 +537,18 @@
    ]
   },
   {
+   "href": "https://wa.me/905353998999?text=Hello%2C%20I%20would%20like%20a%20confidential%20assessment%20for%20erectile%20dysfunction.%20I%20am%20interested%20in%20Penile%20Rehabilitation.",
+   "status": 0,
+   "state": "unchecked",
+   "detail": "ENOTFOUND",
+   "sources": [
+    "/pelvic-floor-therapy-erectile-dysfunction",
+    "/erectile-dysfunction-after-prostate-surgery",
+    "/penile-rehabilitation",
+    "/penile-implant"
+   ]
+  },
+  {
    "href": "https://wa.me/905353998999?text=Hello%2C%20I%20would%20like%20a%20confidential%20assessment%20for%20erectile%20dysfunction.%20I%20am%20interested%20in%20Stem%20Cell.",
    "status": 0,
    "state": "unchecked",
@@ -569,17 +588,6 @@
    "detail": "ENOTFOUND",
    "sources": [
     "/nano-therapy-erectile-dysfunction"
-   ]
-  },
-  {
-   "href": "https://wa.me/905353998999?text=Hello%2C%20I%20would%20like%20a%20confidential%20assessment%20for%20erectile%20dysfunction.%20I%20am%20interested%20in%20Penile%20Rehabilitation.",
-   "status": 0,
-   "state": "unchecked",
-   "detail": "ENOTFOUND",
-   "sources": [
-    "/erectile-dysfunction-after-prostate-surgery",
-    "/penile-rehabilitation",
-    "/penile-implant"
    ]
   },
   {
@@ -991,7 +999,7 @@
     "h1": [
      "Erectile Dysfunction: Causes, Types and Specialist Assessment"
     ],
-    "words": 1843
+    "words": 1862
    },
    "schema": [
     {
@@ -1875,7 +1883,7 @@
     "h1": [
      "ED Treatment Options Compared"
     ],
-    "words": 1385
+    "words": 1396
    },
    "schema": [
     {
@@ -5566,7 +5574,7 @@
     "h1": [
      "Shockwave Therapy for Erectile Dysfunction (EdSWT)"
     ],
-    "words": 1694
+    "words": 1701
    },
    "schema": [
     {
@@ -6026,6 +6034,436 @@
        "position": 4,
        "name": "Total",
        "description": "12 sessions and 18,000 shock waves. Protocols can be adjusted by the doctor."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/pelvic-floor-therapy-erectile-dysfunction",
+   "status": 200,
+   "score": 100,
+   "issues": [],
+   "metadata": {
+    "title": "Pelvic Floor Therapy for Erectile Dysfunction in Men",
+    "description": "How pelvic floor muscle training can help erections, who it suits (venous leak, diabetes, after prostate surgery) and how it combines with shockwave therapy.",
+    "canonical": "https://pshottreatment.com/pelvic-floor-therapy-erectile-dysfunction",
+    "robots": "index, follow",
+    "h1": [
+     "Pelvic Floor Therapy for Erectile Dysfunction"
+    ],
+    "words": 1085
+   },
+   "schema": [
+    {
+     "@type": [
+      "Organization",
+      "MedicalClinic"
+     ],
+     "@id": "https://pshottreatment.com/#organization",
+     "name": "UZ Clinic Antalya",
+     "alternateName": [
+      "UZ Clinic",
+      "UZ Klinik Antalya",
+      "UZ Clinic Antalya Urology"
+     ],
+     "url": "https://pshottreatment.com/",
+     "description": "A physician-led urology service in Antalya, Turkey, for erectile dysfunction assessment and penile rehabilitation, accepting international patients.",
+     "logo": {
+      "@type": "ImageObject",
+      "url": "https://pshottreatment.com/images/clinic/uz-clinic-logo.png",
+      "width": 180,
+      "height": 180
+     },
+     "image": [
+      {
+       "@type": "ImageObject",
+       "url": "https://pshottreatment.com/images/clinic/uz-clinic-antalya-reception.webp",
+       "caption": "Reception at UZ Clinic Antalya",
+       "width": 980,
+       "height": 980
+      },
+      {
+       "@type": "ImageObject",
+       "url": "https://pshottreatment.com/images/clinic/uz-clinic-antalya-building-kanyon-plaza.webp",
+       "caption": "Kanyon Plaza, Bülent Ecevit Blv., Muratpaşa, Antalya",
+       "width": 209,
+       "height": 278
+      },
+      {
+       "@type": "ImageObject",
+       "url": "https://pshottreatment.com/images/clinic/uz-clinic-antalya-team.webp",
+       "caption": "The UZ Clinic Antalya team",
+       "width": 399,
+       "height": 269
+      }
+     ],
+     "medicalSpecialty": "https://schema.org/Urologic",
+     "isAcceptingNewPatients": true,
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Muratpaşa",
+      "addressRegion": "Antalya",
+      "addressCountry": "TR",
+      "streetAddress": "Fener Mah., Bülent Ecevit Blv., Kanyon Plaza No:23, Kat:4, Daire:7",
+      "postalCode": "07160"
+     },
+     "hasMap": "https://www.google.com/maps/search/?api=1&query=Op.+Dr.+Niyazi+Umut+%C3%96zdemir+Kanyon+Plaza+Muratpa%C5%9Fa+Antalya",
+     "telephone": "+905353998999",
+     "email": "penilerehab@gmail.com",
+     "areaServed": [
+      {
+       "@type": "Country",
+       "name": "Turkey",
+       "alternateName": "Türkiye"
+      },
+      {
+       "@type": "Country",
+       "name": "United Kingdom"
+      },
+      {
+       "@type": "Country",
+       "name": "Ireland"
+      },
+      {
+       "@type": "Country",
+       "name": "United States"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "European Union"
+      }
+     ],
+     "availableLanguage": "English",
+     "availableService": [
+      {
+       "@type": "MedicalTherapy",
+       "name": "P-Shot (platelet-rich plasma injection)",
+       "relevantSpecialty": "https://schema.org/Urologic"
+      },
+      {
+       "@type": "MedicalTherapy",
+       "name": "Low-intensity shockwave therapy (EdSWT / Li-ESWT)",
+       "relevantSpecialty": "https://schema.org/Urologic"
+      },
+      {
+       "@type": "MedicalTherapy",
+       "name": "Stem cell therapy for erectile dysfunction",
+       "relevantSpecialty": "https://schema.org/Urologic"
+      },
+      {
+       "@type": "MedicalTherapy",
+       "name": "Penile rehabilitation",
+       "relevantSpecialty": "https://schema.org/Urologic"
+      }
+     ],
+     "physician": {
+      "@id": "https://pshottreatment.com/#physician"
+     },
+     "knowsAbout": [
+      "Erectile dysfunction",
+      "Penile rehabilitation",
+      "Vasculogenic erectile dysfunction",
+      "Shockwave therapy for erectile dysfunction"
+     ],
+     "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "patient enquiries",
+      "url": "https://wa.me/905353998999",
+      "availableLanguage": [
+       "English"
+      ]
+     }
+    },
+    {
+     "@type": "Physician",
+     "@id": "https://pshottreatment.com/#physician",
+     "name": "Dr. Niyazi Umut Özdemir",
+     "alternateName": [
+      "Op. Dr. Niyazi Umut Özdemir",
+      "Niyazi Umut Özdemir",
+      "Dr. Niyazi Umut Ozdemir"
+     ],
+     "jobTitle": "Urological Surgeon",
+     "url": "https://pshottreatment.com/dr-niyazi-umut-ozdemir",
+     "medicalSpecialty": "https://schema.org/Urologic",
+     "worksFor": {
+      "@id": "https://pshottreatment.com/#organization"
+     },
+     "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Ege University"
+     },
+     "memberOf": [
+      {
+       "@type": "Organization",
+       "name": "Turkish Urological Association"
+      },
+      {
+       "@type": "Organization",
+       "name": "Society of Urological Surgery (Ürolojik Cerrahi Derneği)"
+      },
+      {
+       "@type": "Organization",
+       "name": "European Association of Urology (EAU)"
+      },
+      {
+       "@type": "Organization",
+       "name": "Turkish Andrology Association"
+      },
+      {
+       "@type": "Organization",
+       "name": "Aegean Urological Association (Ege Üroloji Derneği)"
+      },
+      {
+       "@type": "Organization",
+       "name": "Ankara Urologists Association"
+      }
+     ],
+     "hasCredential": {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "Board certification",
+      "recognizedBy": {
+       "@type": "Organization",
+       "name": "Turkish Association of Urology"
+      }
+     },
+     "knowsAbout": [
+      "Erectile dysfunction assessment and treatment planning",
+      "Penile rehabilitation",
+      "Vasculogenic (blood-flow related) erectile dysfunction",
+      "Shockwave therapy, PRP and regenerative approaches"
+     ],
+     "sameAs": [
+      "https://www.doktorsitesi.com/op-dr-niyazi-umut-ozdemir/uroloji/antalya"
+     ],
+     "image": {
+      "@type": "ImageObject",
+      "url": "https://pshottreatment.com/images/clinic/dr-niyazi-umut-ozdemir-urologist-antalya.webp",
+      "caption": "Dr. Niyazi Umut Özdemir, Urological Surgeon"
+     },
+     "workLocation": {
+      "@type": "Place",
+      "address": {
+       "@type": "PostalAddress",
+       "addressLocality": "Muratpaşa",
+       "addressRegion": "Antalya",
+       "addressCountry": "TR"
+      }
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://pshottreatment.com/#website",
+     "name": "UZ Clinic Antalya",
+     "url": "https://pshottreatment.com/",
+     "publisher": {
+      "@id": "https://pshottreatment.com/#organization"
+     },
+     "inLanguage": "en-GB"
+    },
+    {
+     "@type": "MedicalWebPage",
+     "@id": "https://pshottreatment.com/pelvic-floor-therapy-erectile-dysfunction#webpage",
+     "url": "https://pshottreatment.com/pelvic-floor-therapy-erectile-dysfunction",
+     "name": "Pelvic Floor Therapy for Erectile Dysfunction in Men",
+     "description": "How pelvic floor muscle training can help erections, who it suits (venous leak, diabetes, after prostate surgery) and how it combines with shockwave therapy.",
+     "isPartOf": {
+      "@id": "https://pshottreatment.com/#website"
+     },
+     "publisher": {
+      "@id": "https://pshottreatment.com/#organization"
+     },
+     "dateModified": "2026-11-22",
+     "inLanguage": "en-GB",
+     "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "url": "https://pshottreatment.com/og.png?path=%2Fpelvic-floor-therapy-erectile-dysfunction",
+      "width": 1200,
+      "height": 630
+     },
+     "speakable": {
+      "@type": "SpeakableSpecification",
+      "cssSelector": [
+       "[data-direct-answer]"
+      ]
+     },
+     "breadcrumb": {
+      "@id": "https://pshottreatment.com/pelvic-floor-therapy-erectile-dysfunction#breadcrumb"
+     },
+     "about": {
+      "@id": "https://pshottreatment.com/pelvic-floor-therapy-erectile-dysfunction#condition"
+     },
+     "citation": [
+      {
+       "@type": "CreativeWork",
+       "name": "EAU Guidelines on Sexual and Reproductive Health: Management of Erectile Dysfunction",
+       "publisher": {
+        "@type": "Organization",
+        "name": "European Association of Urology"
+       },
+       "datePublished": "2026",
+       "url": "https://uroweb.org/guidelines/sexual-and-reproductivehealth/chapter/management-of-erectile-dysfunction"
+      }
+     ],
+     "audience": {
+      "@type": "Patient",
+      "audienceType": "Adults seeking ED information"
+     },
+     "reviewedBy": {
+      "@id": "https://pshottreatment.com/#physician"
+     },
+     "lastReviewed": "2026-10-02",
+     "mainEntity": {
+      "@id": "https://pshottreatment.com/pelvic-floor-therapy-erectile-dysfunction#article"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://pshottreatment.com/pelvic-floor-therapy-erectile-dysfunction#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://pshottreatment.com"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "ED treatment options",
+       "item": "https://pshottreatment.com/ed-treatment-options"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Pelvic floor therapy",
+       "item": "https://pshottreatment.com/pelvic-floor-therapy-erectile-dysfunction"
+      }
+     ]
+    },
+    {
+     "@type": "Article",
+     "@id": "https://pshottreatment.com/pelvic-floor-therapy-erectile-dysfunction#article",
+     "headline": "Pelvic Floor Therapy for Erectile Dysfunction",
+     "description": "How pelvic floor muscle training can help erections, who it suits (venous leak, diabetes, after prostate surgery) and how it combines with shockwave therapy.",
+     "mainEntityOfPage": {
+      "@id": "https://pshottreatment.com/pelvic-floor-therapy-erectile-dysfunction#webpage"
+     },
+     "author": {
+      "@id": "https://pshottreatment.com/#organization"
+     },
+     "publisher": {
+      "@id": "https://pshottreatment.com/#organization"
+     },
+     "dateModified": "2026-11-22",
+     "inLanguage": "en-GB",
+     "image": "https://pshottreatment.com/og.png?path=%2Fpelvic-floor-therapy-erectile-dysfunction",
+     "citation": [
+      {
+       "@type": "CreativeWork",
+       "name": "EAU Guidelines on Sexual and Reproductive Health: Management of Erectile Dysfunction",
+       "publisher": {
+        "@type": "Organization",
+        "name": "European Association of Urology"
+       },
+       "datePublished": "2026",
+       "url": "https://uroweb.org/guidelines/sexual-and-reproductivehealth/chapter/management-of-erectile-dysfunction"
+      }
+     ],
+     "reviewedBy": {
+      "@id": "https://pshottreatment.com/#physician"
+     }
+    },
+    {
+     "@type": "FAQPage",
+     "@id": "https://pshottreatment.com/pelvic-floor-therapy-erectile-dysfunction#faq",
+     "url": "https://pshottreatment.com/pelvic-floor-therapy-erectile-dysfunction",
+     "isPartOf": {
+      "@id": "https://pshottreatment.com/pelvic-floor-therapy-erectile-dysfunction#webpage"
+     },
+     "inLanguage": "en-GB",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "How long does pelvic floor therapy take to work?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most programmes last about three months of daily exercises. Some men notice a change earlier, but results vary and cannot be guaranteed."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Can I do pelvic floor exercises at home?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, once you have learned to contract the right muscles. A first supervised session helps you avoid using the wrong muscles."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Is pelvic floor therapy painful or risky?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No needles or medicines are involved. Some men feel muscle tiredness at first. Tell the doctor if you have pelvic pain, because over-tight muscles need a different approach."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Can pelvic floor therapy be combined with shockwave therapy?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. They work in different ways, and the clinic may combine them in selected men after assessment."
+       }
+      }
+     ]
+    },
+    {
+     "@type": "MedicalCondition",
+     "@id": "https://pshottreatment.com/pelvic-floor-therapy-erectile-dysfunction#condition",
+     "name": "Erectile dysfunction",
+     "possibleTreatment": {
+      "@type": "MedicalTherapy",
+      "name": "Pelvic floor muscle training",
+      "relevantSpecialty": "https://schema.org/Urologic"
+     }
+    },
+    {
+     "@type": "MedicalTherapy",
+     "name": "Pelvic floor muscle training",
+     "relevantSpecialty": "https://schema.org/Urologic",
+     "@id": "https://pshottreatment.com/pelvic-floor-therapy-erectile-dysfunction#therapy",
+     "description": "It can help some men. The pelvic floor muscles at the base of the penis tighten during an erection and help keep blood in the penis. Training them, usually over about three months, has improved erections in small studies, mainly in men with mild ED, a venous leak pattern or ED after prostate surgery. It is low-risk and often combined with tablets or shockwave therapy, but it does not replace an assessment of the cause."
+    },
+    {
+     "@type": "ItemList",
+     "@id": "https://pshottreatment.com/pelvic-floor-therapy-erectile-dysfunction#steps",
+     "name": "What does a pelvic floor programme involve?",
+     "itemListOrder": "https://schema.org/ItemListOrderAscending",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Assessment",
+       "description": "The urologist checks the cause of ED first, so pelvic floor work is used where it makes sense."
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Learning the right muscles",
+       "description": "You learn to find and contract the correct muscles without using the stomach, buttocks or thighs. Biofeedback may be used to show the contraction."
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Daily exercises",
+       "description": "Short sets of strong and sustained contractions, lying, sitting and standing, every day."
+      },
+      {
+       "@type": "ListItem",
+       "position": 4,
+       "name": "Progress check",
+       "description": "Progress is checked after several weeks. A programme usually lasts about three months."
       }
      ]
     }
@@ -6838,7 +7276,7 @@
     "h1": [
      "Stem Cell Therapy for Erectile Dysfunction"
     ],
-    "words": 1684
+    "words": 1914
    },
    "schema": [
     {
@@ -7229,6 +7667,14 @@
      "mainEntity": [
       {
        "@type": "Question",
+       "name": "Where are the stem cells taken from?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "From your own fat tissue. A small amount of fat is taken, usually from the abdomen, under local anaesthesia, and processed before injection."
+       }
+      },
+      {
+       "@type": "Question",
        "name": "What is penile stem cell therapy?",
        "acceptedAnswer": {
         "@type": "Answer",
@@ -7341,7 +7787,7 @@
     "h1": [
      "Stem Cell Treatment for ED in Turkey: What to Know Before You Travel"
     ],
-    "words": 1056
+    "words": 1096
    },
    "schema": [
     {
@@ -7766,7 +8212,7 @@
     "h1": [
      "Exosome Therapy for Erectile Dysfunction"
     ],
-    "words": 1120
+    "words": 1395
    },
    "schema": [
     {
@@ -8137,6 +8583,22 @@
      "mainEntity": [
       {
        "@type": "Question",
+       "name": "Are exosomes taken from embryos?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The exosomes discussed at the clinic are produced in a laboratory from stem cells grown from umbilical cord tissue donated after a healthy birth, not from embryos."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Do exosomes contain living cells?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Exosomes are cell-free vesicles released by cells. The preparation does not contain the stem cells themselves."
+       }
+      },
+      {
+       "@type": "Question",
        "name": "Is exosome therapy proven for ED?",
        "acceptedAnswer": {
         "@type": "Answer",
@@ -8201,7 +8663,7 @@
     "h1": [
      "Exosome Therapy for ED in Turkey"
     ],
-    "words": 870
+    "words": 906
    },
    "schema": [
     {
@@ -9044,7 +9506,7 @@
     "h1": [
      "Vasculogenic Erectile Dysfunction (Blood-Flow Related ED)"
     ],
-    "words": 1316
+    "words": 1324
    },
    "schema": [
     {
@@ -9454,7 +9916,7 @@
     "h1": [
      "Venous Leak (Venogenic ED): Symptoms, Diagnosis and Treatment"
     ],
-    "words": 1492
+    "words": 1499
    },
    "schema": [
     {
@@ -10286,7 +10748,7 @@
     "h1": [
      "Erectile Dysfunction After Prostate Surgery"
     ],
-    "words": 801
+    "words": 808
    },
    "schema": [
     {
@@ -10669,14 +11131,14 @@
    "score": 100,
    "issues": [],
    "metadata": {
-    "title": "Diabetes and Erectile Dysfunction: Assessment and Options",
-    "description": "How diabetes can cause erectile dysfunction through blood vessels and nerves, what to assess and which treatments may be relevant.",
+    "title": "Diabetes and ED: Type 1, Type 2 and Poor Sugar Control",
+    "description": "Why type 1 diabetes and poorly controlled blood sugar cause erectile dysfunction, and how a urologist combines tablets, shockwave and pelvic floor therapy.",
     "canonical": "https://pshottreatment.com/diabetes-erectile-dysfunction",
     "robots": "index, follow",
     "h1": [
-     "Diabetes and Erectile Dysfunction"
+     "Diabetes and Erectile Dysfunction: Type 1, Type 2 and Poor Sugar Control"
     ],
-    "words": 752
+    "words": 1120
    },
    "schema": [
     {
@@ -10890,8 +11352,8 @@
      "@type": "MedicalWebPage",
      "@id": "https://pshottreatment.com/diabetes-erectile-dysfunction#webpage",
      "url": "https://pshottreatment.com/diabetes-erectile-dysfunction",
-     "name": "Diabetes and Erectile Dysfunction: Assessment and Options",
-     "description": "How diabetes can cause erectile dysfunction through blood vessels and nerves, what to assess and which treatments may be relevant.",
+     "name": "Diabetes and ED: Type 1, Type 2 and Poor Sugar Control",
+     "description": "Why type 1 diabetes and poorly controlled blood sugar cause erectile dysfunction, and how a urologist combines tablets, shockwave and pelvic floor therapy.",
      "isPartOf": {
       "@id": "https://pshottreatment.com/#website"
      },
@@ -10979,8 +11441,8 @@
     {
      "@type": "Article",
      "@id": "https://pshottreatment.com/diabetes-erectile-dysfunction#article",
-     "headline": "Diabetes and Erectile Dysfunction",
-     "description": "How diabetes can cause erectile dysfunction through blood vessels and nerves, what to assess and which treatments may be relevant.",
+     "headline": "Diabetes and Erectile Dysfunction: Type 1, Type 2 and Poor Sugar Control",
+     "description": "Why type 1 diabetes and poorly controlled blood sugar cause erectile dysfunction, and how a urologist combines tablets, shockwave and pelvic floor therapy.",
      "mainEntityOfPage": {
       "@id": "https://pshottreatment.com/diabetes-erectile-dysfunction#webpage"
      },
@@ -11043,6 +11505,22 @@
         "@type": "Answer",
         "text": "Often yes, but the doctor checks your heart health and other medicines first."
        }
+      },
+      {
+       "@type": "Question",
+       "name": "Can men with type 1 diabetes have shockwave or regenerative treatment?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Shockwave therapy may be considered after assessment when the blood-flow pattern fits. Regenerative treatments are experimental. With poorly controlled blood sugar, the doctor may ask you to improve control first because of the risk of infection after injections."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Does type 1 diabetes cause ED at a young age?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It can. Because type 1 diabetes often starts early in life, blood-vessel and nerve changes can affect erections in younger men, especially when blood sugar has been high for years."
+       }
       }
      ]
     },
@@ -11050,6 +11528,50 @@
      "@type": "MedicalCondition",
      "@id": "https://pshottreatment.com/diabetes-erectile-dysfunction#condition",
      "name": "Diabetes-related erectile dysfunction"
+    },
+    {
+     "@type": "ItemList",
+     "@id": "https://pshottreatment.com/diabetes-erectile-dysfunction#steps",
+     "name": "How the clinic approaches diabetic ED, step by step",
+     "itemListOrder": "https://schema.org/ItemListOrderAscending",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Assessment",
+       "description": "Diabetes history, HbA1c, medicines, hormones where indicated and, when it would change the plan, a penile Doppler ultrasound."
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Tablets used correctly",
+       "description": "Dose, timing and the right PDE5 tablet. Many men labelled non-responders have not used tablets in the best way."
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Shockwave therapy (ESWT)",
+       "description": "May be considered when the blood-flow pattern fits, sometimes to improve the response to tablets."
+      },
+      {
+       "@type": "ListItem",
+       "position": 4,
+       "name": "Pelvic floor therapy",
+       "description": "Training the muscles that help keep blood in the penis, often combined with shockwave therapy."
+      },
+      {
+       "@type": "ListItem",
+       "position": 5,
+       "name": "Regenerative options",
+       "description": "Exosome, stem cell or PRP treatment is experimental and discussed only after assessment, with informed consent."
+      },
+      {
+       "@type": "ListItem",
+       "position": 6,
+       "name": "Working with your diabetes doctor",
+       "description": "Better blood sugar, blood pressure and cholesterol control supports every other step."
+      }
+     ]
     }
    ]
   },
@@ -11066,7 +11588,7 @@
     "h1": [
      "Erectile Dysfunction Over 50"
     ],
-    "words": 1023
+    "words": 1031
    },
    "schema": [
     {
@@ -11456,7 +11978,7 @@
     "h1": [
      "Erectile Dysfunction Over 60"
     ],
-    "words": 1010
+    "words": 1029
    },
    "schema": [
     {
@@ -14312,7 +14834,7 @@
     "h1": [
      "Penile Rehabilitation Programme"
     ],
-    "words": 1030
+    "words": 1037
    },
    "schema": [
     {
@@ -18010,7 +18532,7 @@
     "h1": [
      "Erectile Dysfunction Knowledge Hub"
     ],
-    "words": 748
+    "words": 759
    },
    "schema": [
     {
@@ -18405,62 +18927,62 @@
       {
        "@type": "ListItem",
        "position": 11,
+       "name": "Pelvic Floor Therapy for Erectile Dysfunction",
+       "url": "https://pshottreatment.com/pelvic-floor-therapy-erectile-dysfunction"
+      },
+      {
+       "@type": "ListItem",
+       "position": 12,
        "name": "EdSWT and Li-ESWT: Protocol, Device and Sessions",
        "url": "https://pshottreatment.com/edswt"
       },
       {
        "@type": "ListItem",
-       "position": 12,
+       "position": 13,
        "name": "Shockwave Therapy for Erectile Dysfunction in Turkey",
        "url": "https://pshottreatment.com/shockwave-therapy-erectile-dysfunction-turkey"
       },
       {
        "@type": "ListItem",
-       "position": 13,
+       "position": 14,
        "name": "Stem Cell Therapy for Erectile Dysfunction",
        "url": "https://pshottreatment.com/stem-cell-therapy-erectile-dysfunction"
       },
       {
        "@type": "ListItem",
-       "position": 14,
+       "position": 15,
        "name": "Stem Cell Treatment for ED in Turkey: What to Know Before You Travel",
        "url": "https://pshottreatment.com/stem-cell-treatment-ed-turkey"
       },
       {
        "@type": "ListItem",
-       "position": 15,
+       "position": 16,
        "name": "Exosome Therapy for Erectile Dysfunction",
        "url": "https://pshottreatment.com/exosome-therapy-erectile-dysfunction"
       },
       {
        "@type": "ListItem",
-       "position": 16,
+       "position": 17,
        "name": "Exosome Therapy for ED in Turkey",
        "url": "https://pshottreatment.com/exosome-therapy-turkey"
       },
       {
        "@type": "ListItem",
-       "position": 17,
+       "position": 18,
        "name": "Nano Therapy for Erectile Dysfunction",
        "url": "https://pshottreatment.com/nano-therapy-erectile-dysfunction"
       },
       {
        "@type": "ListItem",
-       "position": 18,
+       "position": 19,
        "name": "Vasculogenic Erectile Dysfunction (Blood-Flow Related ED)",
        "url": "https://pshottreatment.com/vasculogenic-erectile-dysfunction"
       },
       {
        "@type": "ListItem",
-       "position": 19,
+       "position": 20,
        "name": "Venous Leak (Venogenic ED): Symptoms, Diagnosis and Treatment",
        "url": "https://pshottreatment.com/venous-leak"
-      },
-      {
-       "@type": "ListItem",
-       "position": 20,
-       "name": "Peyronie's Disease (Curved Penis): Causes, Diagnosis and Treatment",
-       "url": "https://pshottreatment.com/peyronies-disease"
       }
      ]
     }
@@ -22302,7 +22824,7 @@
     "h1": [
      "Erectile Dysfunction: Your Questions Answered"
     ],
-    "words": 1111
+    "words": 1122
    },
    "schema": [
     {
@@ -23682,7 +24204,7 @@
     "h1": [
      "Erectile Dysfunction and Heart Disease"
     ],
-    "words": 1157
+    "words": 1165
    },
    "schema": [
     {
@@ -25278,7 +25800,7 @@
     "h1": [
      "Lifestyle and Erectile Dysfunction"
     ],
-    "words": 1002
+    "words": 1010
    },
    "schema": [
     {
@@ -26082,6 +26604,363 @@
        "description": "How to contact the clinic after you leave and what your own doctor should know."
       }
      ]
+    }
+   ]
+  },
+  {
+   "path": "/ed-cures-for-men",
+   "status": 200,
+   "score": 94,
+   "issues": [
+    "FAQ section"
+   ],
+   "metadata": {
+    "title": "ED Cures for Men: 20 Questions Answered by a Urologist",
+    "description": "Is ED curable? Fast fixes, the best treatment, vitamins, natural Viagra, semi-hard erections, ED at 75 and partners: 20 answers from a urologist.",
+    "canonical": "https://pshottreatment.com/ed-cures-for-men",
+    "robots": "index, follow",
+    "h1": [
+     "ED Cures for Men: 20 Questions Answered by a Urologist"
+    ],
+    "words": 2205
+   },
+   "schema": [
+    {
+     "@type": [
+      "Organization",
+      "MedicalClinic"
+     ],
+     "@id": "https://pshottreatment.com/#organization",
+     "name": "UZ Clinic Antalya",
+     "alternateName": [
+      "UZ Clinic",
+      "UZ Klinik Antalya",
+      "UZ Clinic Antalya Urology"
+     ],
+     "url": "https://pshottreatment.com/",
+     "description": "A physician-led urology service in Antalya, Turkey, for erectile dysfunction assessment and penile rehabilitation, accepting international patients.",
+     "logo": {
+      "@type": "ImageObject",
+      "url": "https://pshottreatment.com/images/clinic/uz-clinic-logo.png",
+      "width": 180,
+      "height": 180
+     },
+     "image": [
+      {
+       "@type": "ImageObject",
+       "url": "https://pshottreatment.com/images/clinic/uz-clinic-antalya-reception.webp",
+       "caption": "Reception at UZ Clinic Antalya",
+       "width": 980,
+       "height": 980
+      },
+      {
+       "@type": "ImageObject",
+       "url": "https://pshottreatment.com/images/clinic/uz-clinic-antalya-building-kanyon-plaza.webp",
+       "caption": "Kanyon Plaza, Bülent Ecevit Blv., Muratpaşa, Antalya",
+       "width": 209,
+       "height": 278
+      },
+      {
+       "@type": "ImageObject",
+       "url": "https://pshottreatment.com/images/clinic/uz-clinic-antalya-team.webp",
+       "caption": "The UZ Clinic Antalya team",
+       "width": 399,
+       "height": 269
+      }
+     ],
+     "medicalSpecialty": "https://schema.org/Urologic",
+     "isAcceptingNewPatients": true,
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Muratpaşa",
+      "addressRegion": "Antalya",
+      "addressCountry": "TR",
+      "streetAddress": "Fener Mah., Bülent Ecevit Blv., Kanyon Plaza No:23, Kat:4, Daire:7",
+      "postalCode": "07160"
+     },
+     "hasMap": "https://www.google.com/maps/search/?api=1&query=Op.+Dr.+Niyazi+Umut+%C3%96zdemir+Kanyon+Plaza+Muratpa%C5%9Fa+Antalya",
+     "telephone": "+905353998999",
+     "email": "penilerehab@gmail.com",
+     "areaServed": [
+      {
+       "@type": "Country",
+       "name": "Turkey",
+       "alternateName": "Türkiye"
+      },
+      {
+       "@type": "Country",
+       "name": "United Kingdom"
+      },
+      {
+       "@type": "Country",
+       "name": "Ireland"
+      },
+      {
+       "@type": "Country",
+       "name": "United States"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "European Union"
+      }
+     ],
+     "availableLanguage": "English",
+     "availableService": [
+      {
+       "@type": "MedicalTherapy",
+       "name": "P-Shot (platelet-rich plasma injection)",
+       "relevantSpecialty": "https://schema.org/Urologic"
+      },
+      {
+       "@type": "MedicalTherapy",
+       "name": "Low-intensity shockwave therapy (EdSWT / Li-ESWT)",
+       "relevantSpecialty": "https://schema.org/Urologic"
+      },
+      {
+       "@type": "MedicalTherapy",
+       "name": "Stem cell therapy for erectile dysfunction",
+       "relevantSpecialty": "https://schema.org/Urologic"
+      },
+      {
+       "@type": "MedicalTherapy",
+       "name": "Penile rehabilitation",
+       "relevantSpecialty": "https://schema.org/Urologic"
+      }
+     ],
+     "physician": {
+      "@id": "https://pshottreatment.com/#physician"
+     },
+     "knowsAbout": [
+      "Erectile dysfunction",
+      "Penile rehabilitation",
+      "Vasculogenic erectile dysfunction",
+      "Shockwave therapy for erectile dysfunction"
+     ],
+     "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "patient enquiries",
+      "url": "https://wa.me/905353998999",
+      "availableLanguage": [
+       "English"
+      ]
+     }
+    },
+    {
+     "@type": "Physician",
+     "@id": "https://pshottreatment.com/#physician",
+     "name": "Dr. Niyazi Umut Özdemir",
+     "alternateName": [
+      "Op. Dr. Niyazi Umut Özdemir",
+      "Niyazi Umut Özdemir",
+      "Dr. Niyazi Umut Ozdemir"
+     ],
+     "jobTitle": "Urological Surgeon",
+     "url": "https://pshottreatment.com/dr-niyazi-umut-ozdemir",
+     "medicalSpecialty": "https://schema.org/Urologic",
+     "worksFor": {
+      "@id": "https://pshottreatment.com/#organization"
+     },
+     "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Ege University"
+     },
+     "memberOf": [
+      {
+       "@type": "Organization",
+       "name": "Turkish Urological Association"
+      },
+      {
+       "@type": "Organization",
+       "name": "Society of Urological Surgery (Ürolojik Cerrahi Derneği)"
+      },
+      {
+       "@type": "Organization",
+       "name": "European Association of Urology (EAU)"
+      },
+      {
+       "@type": "Organization",
+       "name": "Turkish Andrology Association"
+      },
+      {
+       "@type": "Organization",
+       "name": "Aegean Urological Association (Ege Üroloji Derneği)"
+      },
+      {
+       "@type": "Organization",
+       "name": "Ankara Urologists Association"
+      }
+     ],
+     "hasCredential": {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "Board certification",
+      "recognizedBy": {
+       "@type": "Organization",
+       "name": "Turkish Association of Urology"
+      }
+     },
+     "knowsAbout": [
+      "Erectile dysfunction assessment and treatment planning",
+      "Penile rehabilitation",
+      "Vasculogenic (blood-flow related) erectile dysfunction",
+      "Shockwave therapy, PRP and regenerative approaches"
+     ],
+     "sameAs": [
+      "https://www.doktorsitesi.com/op-dr-niyazi-umut-ozdemir/uroloji/antalya"
+     ],
+     "image": {
+      "@type": "ImageObject",
+      "url": "https://pshottreatment.com/images/clinic/dr-niyazi-umut-ozdemir-urologist-antalya.webp",
+      "caption": "Dr. Niyazi Umut Özdemir, Urological Surgeon"
+     },
+     "workLocation": {
+      "@type": "Place",
+      "address": {
+       "@type": "PostalAddress",
+       "addressLocality": "Muratpaşa",
+       "addressRegion": "Antalya",
+       "addressCountry": "TR"
+      }
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://pshottreatment.com/#website",
+     "name": "UZ Clinic Antalya",
+     "url": "https://pshottreatment.com/",
+     "publisher": {
+      "@id": "https://pshottreatment.com/#organization"
+     },
+     "inLanguage": "en-GB"
+    },
+    {
+     "@type": "MedicalWebPage",
+     "@id": "https://pshottreatment.com/ed-cures-for-men#webpage",
+     "url": "https://pshottreatment.com/ed-cures-for-men",
+     "name": "ED Cures for Men: 20 Questions Answered by a Urologist",
+     "description": "Is ED curable? Fast fixes, the best treatment, vitamins, natural Viagra, semi-hard erections, ED at 75 and partners: 20 answers from a urologist.",
+     "isPartOf": {
+      "@id": "https://pshottreatment.com/#website"
+     },
+     "publisher": {
+      "@id": "https://pshottreatment.com/#organization"
+     },
+     "dateModified": "2026-11-22",
+     "inLanguage": "en-GB",
+     "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "url": "https://pshottreatment.com/og.png?path=%2Fed-cures-for-men",
+      "width": 1200,
+      "height": 630
+     },
+     "speakable": {
+      "@type": "SpeakableSpecification",
+      "cssSelector": [
+       "[data-direct-answer]"
+      ]
+     },
+     "breadcrumb": {
+      "@id": "https://pshottreatment.com/ed-cures-for-men#breadcrumb"
+     },
+     "citation": [
+      {
+       "@type": "CreativeWork",
+       "name": "EAU Guidelines on Sexual and Reproductive Health: Management of Erectile Dysfunction",
+       "publisher": {
+        "@type": "Organization",
+        "name": "European Association of Urology"
+       },
+       "datePublished": "2026",
+       "url": "https://uroweb.org/guidelines/sexual-and-reproductivehealth/chapter/management-of-erectile-dysfunction"
+      },
+      {
+       "@type": "CreativeWork",
+       "name": "Erectile Dysfunction: AUA Guideline",
+       "publisher": {
+        "@type": "Organization",
+        "name": "American Urological Association"
+       },
+       "datePublished": "2018",
+       "url": "https://www.auanet.org/guidelines-and-quality/guidelines/erectile-dysfunction-(ed)-guideline"
+      }
+     ],
+     "audience": {
+      "@type": "Patient",
+      "audienceType": "Adults seeking ED information"
+     },
+     "reviewedBy": {
+      "@id": "https://pshottreatment.com/#physician"
+     },
+     "lastReviewed": "2026-10-02",
+     "mainEntity": {
+      "@id": "https://pshottreatment.com/ed-cures-for-men#article"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://pshottreatment.com/ed-cures-for-men#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://pshottreatment.com"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "ED knowledge hub",
+       "item": "https://pshottreatment.com/ed-knowledge-hub"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "ED cures for men",
+       "item": "https://pshottreatment.com/ed-cures-for-men"
+      }
+     ]
+    },
+    {
+     "@type": "Article",
+     "@id": "https://pshottreatment.com/ed-cures-for-men#article",
+     "headline": "ED Cures for Men: 20 Questions Answered by a Urologist",
+     "description": "Is ED curable? Fast fixes, the best treatment, vitamins, natural Viagra, semi-hard erections, ED at 75 and partners: 20 answers from a urologist.",
+     "mainEntityOfPage": {
+      "@id": "https://pshottreatment.com/ed-cures-for-men#webpage"
+     },
+     "author": {
+      "@id": "https://pshottreatment.com/#organization"
+     },
+     "publisher": {
+      "@id": "https://pshottreatment.com/#organization"
+     },
+     "dateModified": "2026-11-22",
+     "inLanguage": "en-GB",
+     "image": "https://pshottreatment.com/og.png?path=%2Fed-cures-for-men",
+     "citation": [
+      {
+       "@type": "CreativeWork",
+       "name": "EAU Guidelines on Sexual and Reproductive Health: Management of Erectile Dysfunction",
+       "publisher": {
+        "@type": "Organization",
+        "name": "European Association of Urology"
+       },
+       "datePublished": "2026",
+       "url": "https://uroweb.org/guidelines/sexual-and-reproductivehealth/chapter/management-of-erectile-dysfunction"
+      },
+      {
+       "@type": "CreativeWork",
+       "name": "Erectile Dysfunction: AUA Guideline",
+       "publisher": {
+        "@type": "Organization",
+        "name": "American Urological Association"
+       },
+       "datePublished": "2018",
+       "url": "https://www.auanet.org/guidelines-and-quality/guidelines/erectile-dysfunction-(ed)-guideline"
+      }
+     ],
+     "reviewedBy": {
+      "@id": "https://pshottreatment.com/#physician"
+     }
     }
    ]
   },
@@ -27461,7 +28340,7 @@
     "h1": [
      "Rejsningsproblemer efter prostataoperation"
     ],
-    "words": 654
+    "words": 656
    },
    "schema": [
     {

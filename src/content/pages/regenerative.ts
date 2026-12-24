@@ -42,6 +42,32 @@ export const regenerativePages: PageDef[] = [
       },
       {
         type: "text",
+        heading: "Adipose-derived stem cells: taken from your own fat tissue",
+        id: "adipose-source",
+        paragraphs: [
+          "The stem cell treatment discussed at the clinic uses adipose-derived cells, meaning cells from your own fat tissue. Because they are your own cells, no donor matching is needed.",
+        ],
+        bullets: [
+          "A small amount of fat is taken, usually from the abdomen, with a mini liposuction under local anaesthesia.",
+          "The fat is processed to separate the cell-rich part from the fat.",
+          "The prepared cells are injected into the penis. The doctor explains the timing and steps for your case.",
+          "Risks at the fat donor site include bruising, soreness, swelling and, rarely, infection. Penile injection risks are listed below.",
+        ],
+      },
+      {
+        type: "cards",
+        heading: "PRP, exosomes and stem cells: where each one comes from",
+        intro: "All three are experimental for erectile dysfunction. The source differs; the evidence question is the same.",
+        id: "sources-compared-stem",
+        cols: 3,
+        cards: [
+          { title: "PRP (P-Shot)", text: "From your own blood, prepared in a centrifuge on the day. Contains platelets and growth factors.", href: "/p-shot" },
+          { title: "Exosomes", text: "Produced in a laboratory from stem cells grown from donated umbilical cord tissue. Cell-free vesicles, measured in billions of particles.", href: "/exosome-therapy-erectile-dysfunction" },
+          { title: "Stem cells", text: "From your own fat tissue (adipose-derived), taken with a small liposuction under local anaesthesia.", href: "/stem-cell-therapy-erectile-dysfunction" },
+        ],
+      },
+      {
+        type: "text",
         heading: "Why is regenerative erectile dysfunction treatment being studied?",
         id: "why-studied",
         paragraphs: [
@@ -99,6 +125,7 @@ export const regenerativePages: PageDef[] = [
       { type: "doctor" },
     ],
     faqs: [
+      { q: "Where are the stem cells taken from?", a: "From your own fat tissue. A small amount of fat is taken, usually from the abdomen, under local anaesthesia, and processed before injection." },
       { q: "What is penile stem cell therapy?", a: "Penile stem cell therapy is an experimental approach in which a cell-based preparation is injected into penile tissue with the aim of supporting tissue repair. It is not an established ED treatment, and protocols differ between clinics." },
       { q: "Are stem cells proven for erectile dysfunction?", a: "No. Evidence is limited and the guideline considers it insufficient for routine use. No success rate can responsibly be promised." },
       { q: "What is the difference between stem cell therapy and PRP?", a: "PRP is concentrated platelets from your blood. Stem-cell approaches use cells or cell-based preparations. Both are experimental for ED." },
@@ -129,6 +156,12 @@ export const regenerativePages: PageDef[] = [
     priority: 0.8,
     schema: { therapy: "Stem cell therapy for erectile dysfunction", condition: "Erectile dysfunction" },
     blocks: [
+      {
+        type: "callout",
+        tone: "info",
+        title: "Source of the cells at UZ Clinic",
+        text: "The clinic uses adipose-derived stem cells: your own fat tissue, taken with a small liposuction under local anaesthesia in Antalya. Plan for the fat collection and the injection when you arrange your trip.",
+      },
       {
         type: "text",
         heading: "Questions to ask any provider offering stem cells for ED",
@@ -197,6 +230,32 @@ export const regenerativePages: PageDef[] = [
       },
       {
         type: "text",
+        heading: "Where do the exosomes used for ED come from?",
+        id: "exosome-source",
+        paragraphs: [
+          "The exosomes discussed at the clinic are produced in a laboratory. They are collected from mesenchymal stem cells grown from umbilical cord tissue (Wharton's jelly), which is donated after a healthy birth. They do not come from embryos.",
+          "The preparation contains no living cells. It contains the vesicles the cells release, and the amount is usually expressed in billions of particles. Because the product is made by a laboratory, quality depends on how it is produced and tested.",
+        ],
+        bullets: [
+          "Ask which laboratory produced the product and what source tissue was used.",
+          "Ask for the product's certificate of analysis: particle count, sterility and testing for infections.",
+          "Ask how it is stored and transported until the day of treatment.",
+        ],
+      },
+      {
+        type: "cards",
+        heading: "PRP, exosomes and stem cells: where each one comes from",
+        intro: "All three are experimental for erectile dysfunction. The source differs; the evidence question is the same.",
+        id: "sources-compared",
+        cols: 3,
+        cards: [
+          { title: "PRP (P-Shot)", text: "From your own blood, prepared in a centrifuge on the day. Contains platelets and growth factors.", href: "/p-shot" },
+          { title: "Exosomes", text: "Produced in a laboratory from stem cells grown from donated umbilical cord tissue. Cell-free vesicles, measured in billions of particles.", href: "/exosome-therapy-erectile-dysfunction" },
+          { title: "Stem cells", text: "From your own fat tissue (adipose-derived), taken with a small liposuction under local anaesthesia.", href: "/stem-cell-therapy-erectile-dysfunction" },
+        ],
+      },
+      {
+        type: "text",
         heading: "Why are exosomes investigated in regenerative medicine?",
         id: "why-investigated",
         paragraphs: [
@@ -241,6 +300,8 @@ export const regenerativePages: PageDef[] = [
       { type: "doctor" },
     ],
     faqs: [
+      { q: "Are exosomes taken from embryos?", a: "No. The exosomes discussed at the clinic are produced in a laboratory from stem cells grown from umbilical cord tissue donated after a healthy birth, not from embryos." },
+      { q: "Do exosomes contain living cells?", a: "No. Exosomes are cell-free vesicles released by cells. The preparation does not contain the stem cells themselves." },
       { q: "Is exosome therapy proven for ED?", a: "No. Evidence is mostly preclinical, and human data are very limited." },
       { q: "Is exosome therapy approved for ED?", a: "The clinic does not claim any approved indication for ED. Treatment availability is subject to clinical evaluation." },
       { q: "What is the difference between exosomes and stem cells?", a: "Stem cells are cells. Exosomes are vesicles that cells release. Both are investigated for repair signalling." },
@@ -269,6 +330,12 @@ export const regenerativePages: PageDef[] = [
     priority: 0.75,
     schema: { therapy: "Exosome therapy (investigational)", condition: "Erectile dysfunction" },
     blocks: [
+      {
+        type: "callout",
+        tone: "info",
+        title: "Source of the exosomes",
+        text: "The exosomes discussed at UZ Clinic are laboratory-produced from stem cells grown from donated umbilical cord tissue. They are cell-free and not embryonic. Ask for the product's certificate of analysis before treatment.",
+      },
       {
         type: "text",
         heading: "Questions to ask any provider",
