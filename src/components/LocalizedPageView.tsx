@@ -64,7 +64,7 @@ export default function LocalizedPageView({ page }: { page: LocalizedPage }) {
   const related = (english?.related ?? []).slice(0, 4).map((p) => getPage(p)).filter(Boolean);
   const siblings = localizedPages.filter((p) => p.lang === page.lang && p.path !== page.path);
   return (
-    <div lang={page.lang} data-page-kind="localized" className="pb-20">
+    <div lang={page.lang} dir={page.lang === "ar" ? "rtl" : undefined} data-page-kind="localized" className="pb-20">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema(page)).replace(/</g, "\\u003c") }} />
       <nav aria-label="Breadcrumb" className="max-w-4xl mx-auto px-4 pt-6 text-sm text-slate-600">
         <Link href="/" className="hover:text-teal-800">{page.ui.home}</Link> <span aria-hidden="true">/</span> <span className="text-slate-800">{page.breadcrumb}</span>

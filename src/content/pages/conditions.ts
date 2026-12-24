@@ -1,5 +1,6 @@
 import { DATE, EAU_PRP, NO_GUARANTEE } from "../shared";
 import type { PageDef } from "../types";
+import { packageText, PRICE_NOTE, priceText } from "../prices";
 
 const PARENT = { name: "Erectile dysfunction", path: "/erectile-dysfunction" };
 
@@ -88,7 +89,7 @@ export const conditionPages: PageDef[] = [
   },
   {
     path: "/venous-leak",
-    metaTitle: "Venous Leak: Symptoms, Diagnosis and Treatment Options",
+    metaTitle: "Venous Leak: Symptoms, Tests and Treatment by a Urologist",
     description:
       "Venous leak (cavernosal insufficiency) can make an erection fade. Symptoms, how penile Doppler diagnoses it and which options may be discussed.",
     h1: "Venous Leak (Venogenic ED): Symptoms, Diagnosis and Treatment",
@@ -163,6 +164,20 @@ export const conditionPages: PageDef[] = [
         ],
       },
       {
+        type: "steps",
+        heading: "Venous leak specialist in Turkey: how the clinic approaches it",
+        id: "specialist",
+        intro: "Venous leak is assessed and treated by a urologist. At UZ Clinic Antalya, Op. Dr. Niyazi Umut Özdemir follows these steps, adapted to your results.",
+        steps: [
+          { title: "Confirm the cause", text: `History, examination, blood tests and a penile Doppler ultrasound (${priceText("doppler")}) to check whether a venous leak pattern is really present.` },
+          { title: "Tablets used correctly", text: "Right tablet, dose and timing, and treatment of diabetes, blood pressure, smoking or low testosterone." },
+          { title: "Pelvic floor therapy", text: `Training the muscles that help keep blood in the penis (${priceText("pelvicFloor")} per session).` },
+          { title: "Shockwave therapy in selected men", text: `Considered when blood flow into the penis is also reduced; 6 sessions cost ${packageText("eswt6")}. Not a cure for venous leak.` },
+          { title: "Injections or a vacuum device", text: "Reliable options that work regardless of the cause when tablets are not enough." },
+          { title: "Penile implant", text: "For severe venous leak that does not respond to other treatment." },
+        ],
+      },
+      {
         type: "text",
         heading: "Is venous leak surgery an option?",
         id: "surgery",
@@ -175,13 +190,16 @@ export const conditionPages: PageDef[] = [
       { type: "doctor" },
     ],
     faqs: [
+      { q: "Who treats venous leak?", a: "A urologist, ideally one experienced in erectile dysfunction and penile Doppler ultrasound. Diagnosis comes first, because other causes can look like venous leak." },
+      { q: "Can pelvic floor exercises help venous leak?", a: "They may help some men with a mild venous leak pattern, because the pelvic floor muscles help keep blood in the penis. Results take weeks to months and are not guaranteed." },
+      { q: "How much does venous leak assessment cost in Turkey?", a: `At UZ Clinic Antalya, a penile Doppler ultrasound costs ${priceText("doppler")}; with comprehensive blood tests the package is ${packageText("bloodDoppler")}. ${PRICE_NOTE}` },
       { q: "What are the venous leak treatment options for ED?", a: "A urologist may discuss risk-factor control, optimised PDE5 tablets, vacuum devices, penile injections and, for severe ED, an implant. Shockwave and regenerative therapies have limited evidence in confirmed venous leak and are discussed only when appropriate." },
       { q: "Can venous leak be cured naturally?", a: "No natural remedy or supplement has been shown to cure venous leak. Healthy habits and control of diabetes, blood pressure and smoking support erection health, and a urologist explains which treatments may help." },
       { q: "Can P-Shot treat venous leak?", a: "No evidence establishes PRP as a treatment for confirmed venous leak. It remains experimental." },
       { q: "How is venous leak confirmed?", a: "Usually through penile Doppler ultrasound and clinical assessment by a urologist." },
     ],
     sources: ["eau2026", "aua2018", "masterson2023"],
-    related: ["/pelvic-floor-therapy-erectile-dysfunction", "/vasculogenic-erectile-dysfunction", "/penile-doppler-ultrasound", "/ed-treatment-options", "/erectile-dysfunction-assessment", "/ed-glossary", "/losing-erection-during-sex"],
+    related: ["/ed-cures-for-men", "/diabetes-erectile-dysfunction", "/pelvic-floor-therapy-erectile-dysfunction", "/vasculogenic-erectile-dysfunction", "/penile-doppler-ultrasound", "/ed-treatment-options", "/erectile-dysfunction-assessment", "/ed-glossary", "/losing-erection-during-sex"],
   },
   {
     path: "/peyronies-disease",
@@ -416,7 +434,7 @@ export const conditionPages: PageDef[] = [
       { q: "Does type 1 diabetes cause ED at a young age?", a: "It can. Because type 1 diabetes often starts early in life, blood-vessel and nerve changes can affect erections in younger men, especially when blood sugar has been high for years." },
     ],
     sources: ["eau2026", "aua2018"],
-    related: ["/shockwave-therapy-ed", "/pelvic-floor-therapy-erectile-dysfunction", "/exosome-therapy-erectile-dysfunction", "/stem-cell-therapy-erectile-dysfunction", "/vasculogenic-erectile-dysfunction", "/erectile-dysfunction-assessment", "/ed-treatment-options", "/testosterone-ed", "/ed-and-heart-disease"],
+    related: ["/venous-leak", "/shockwave-therapy-ed", "/pelvic-floor-therapy-erectile-dysfunction", "/exosome-therapy-erectile-dysfunction", "/stem-cell-therapy-erectile-dysfunction", "/vasculogenic-erectile-dysfunction", "/erectile-dysfunction-assessment", "/ed-treatment-options", "/testosterone-ed", "/ed-and-heart-disease"],
   },
   {
     path: "/erectile-dysfunction-over-50",

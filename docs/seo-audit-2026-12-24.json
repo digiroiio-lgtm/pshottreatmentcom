@@ -6,7 +6,7 @@
   {
    "severity": "info",
    "area": "links",
-   "message": "23 external link(s) could not be reached from this network and are unchecked",
+   "message": "24 external link(s) could not be reached from this network and are unchecked",
    "urls": [
     "https://wa.me/905353998999?text=Hello%2C%20I%20would%20like%20a%20confidential%20assessment%20for%20erectile%20dysfunction.%20I%20am%20interested%20in%20Not%20Sure.",
     "https://www.google.com/maps/search/?api=1&query=Op.+Dr.+Niyazi+Umut+%C3%96zdemir+Kanyon+Plaza+Muratpa%C5%9Fa+Antalya",
@@ -30,7 +30,8 @@
     "https://wa.me/905353998999?text=Hello%2C%20I%20found%20you%20via%20the%20German%20page%20and%20I%20am%20interested%20in%20P-Shot.%20I%20would%20like%20a%20confidential%20assessment.",
     "https://wa.me/905353998999?text=Hello%2C%20I%20found%20you%20via%20the%20German%20page%20and%20I%20am%20interested%20in%20venous%20leak%20assessment.%20I%20would%20like%20a%20confidential%20assessment.",
     "https://wa.me/905353998999?text=Hello%2C%20I%20found%20you%20via%20the%20Swedish%20page%20and%20I%20am%20interested%20in%20a%20penile%20Doppler%20ultrasound.%20I%20would%20like%20a%20confidential%20assessment.",
-    "https://wa.me/905353998999?text=Hello%2C%20I%20found%20you%20via%20the%20Swedish%20page%20and%20I%20am%20interested%20in%20P-Shot.%20I%20would%20like%20a%20confidential%20assessment."
+    "https://wa.me/905353998999?text=Hello%2C%20I%20found%20you%20via%20the%20Swedish%20page%20and%20I%20am%20interested%20in%20P-Shot.%20I%20would%20like%20a%20confidential%20assessment.",
+    "https://wa.me/905353998999?text=Hello%2C%20I%20found%20you%20via%20the%20Arabic%20page%20and%20I%20am%20interested%20in%20a%20penile%20Doppler%20ultrasound.%20I%20would%20like%20a%20confidential%20assessment."
    ]
   }
  ],
@@ -283,7 +284,8 @@
     "/de/priapus-shot",
     "/de/venoeses-leck",
     "/sv/doppler-ultraljud-penis",
-    "/sv/p-shot"
+    "/sv/p-shot",
+    "/ar/penile-doppler"
    ]
   },
   {
@@ -419,7 +421,8 @@
     "/de/priapus-shot",
     "/de/venoeses-leck",
     "/sv/doppler-ultraljud-penis",
-    "/sv/p-shot"
+    "/sv/p-shot",
+    "/ar/penile-doppler"
    ]
   },
   {
@@ -469,7 +472,8 @@
     "/da/penil-doppler-ultralyd",
     "/da/rejsning-efter-prostataoperation",
     "/de/venoeses-leck",
-    "/sv/doppler-ultraljud-penis"
+    "/sv/doppler-ultraljud-penis",
+    "/ar/penile-doppler"
    ]
   },
   {
@@ -690,6 +694,15 @@
    "detail": "ENOTFOUND",
    "sources": [
     "/sv/p-shot"
+   ]
+  },
+  {
+   "href": "https://wa.me/905353998999?text=Hello%2C%20I%20found%20you%20via%20the%20Arabic%20page%20and%20I%20am%20interested%20in%20a%20penile%20Doppler%20ultrasound.%20I%20would%20like%20a%20confidential%20assessment.",
+   "status": 0,
+   "state": "unchecked",
+   "detail": "ENOTFOUND",
+   "sources": [
+    "/ar/penile-doppler"
    ]
   }
  ],
@@ -9973,14 +9986,14 @@
    "score": 100,
    "issues": [],
    "metadata": {
-    "title": "Venous Leak: Symptoms, Diagnosis and Treatment Options",
+    "title": "Venous Leak: Symptoms, Tests and Treatment by a Urologist",
     "description": "Venous leak (cavernosal insufficiency) can make an erection fade. Symptoms, how penile Doppler diagnoses it and which options may be discussed.",
     "canonical": "https://pshottreatment.com/venous-leak",
     "robots": "index, follow",
     "h1": [
      "Venous Leak (Venogenic ED): Symptoms, Diagnosis and Treatment"
     ],
-    "words": 1508
+    "words": 1831
    },
    "schema": [
     {
@@ -10194,7 +10207,7 @@
      "@type": "MedicalWebPage",
      "@id": "https://pshottreatment.com/venous-leak#webpage",
      "url": "https://pshottreatment.com/venous-leak",
-     "name": "Venous Leak: Symptoms, Diagnosis and Treatment Options",
+     "name": "Venous Leak: Symptoms, Tests and Treatment by a Urologist",
      "description": "Venous leak (cavernosal insufficiency) can make an erection fade. Symptoms, how penile Doppler diagnoses it and which options may be discussed.",
      "isPartOf": {
       "@id": "https://pshottreatment.com/#website"
@@ -10366,6 +10379,30 @@
      "mainEntity": [
       {
        "@type": "Question",
+       "name": "Who treats venous leak?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A urologist, ideally one experienced in erectile dysfunction and penile Doppler ultrasound. Diagnosis comes first, because other causes can look like venous leak."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Can pelvic floor exercises help venous leak?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "They may help some men with a mild venous leak pattern, because the pelvic floor muscles help keep blood in the penis. Results take weeks to months and are not guaranteed."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "How much does venous leak assessment cost in Turkey?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "At UZ Clinic Antalya, a penile Doppler ultrasound costs €300 (about £255 / $330); with comprehensive blood tests the package is £345 (about €410 / $450). Euro and dollar amounts use fixed reference exchange rates from 22 November 2026, not live rates. Your written treatment plan confirms the total before you book."
+       }
+      },
+      {
+       "@type": "Question",
        "name": "What are the venous leak treatment options for ED?",
        "acceptedAnswer": {
         "@type": "Answer",
@@ -10402,6 +10439,50 @@
      "@type": "MedicalCondition",
      "@id": "https://pshottreatment.com/venous-leak#condition",
      "name": "Venous leak (veno-occlusive erectile dysfunction)"
+    },
+    {
+     "@type": "ItemList",
+     "@id": "https://pshottreatment.com/venous-leak#steps",
+     "name": "Venous leak specialist in Turkey: how the clinic approaches it",
+     "itemListOrder": "https://schema.org/ItemListOrderAscending",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Confirm the cause",
+       "description": "History, examination, blood tests and a penile Doppler ultrasound (€300 (about £255 / $330)) to check whether a venous leak pattern is really present."
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Tablets used correctly",
+       "description": "Right tablet, dose and timing, and treatment of diabetes, blood pressure, smoking or low testosterone."
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Pelvic floor therapy",
+       "description": "Training the muscles that help keep blood in the penis (£110 (about €135 / $145) per session)."
+      },
+      {
+       "@type": "ListItem",
+       "position": 4,
+       "name": "Shockwave therapy in selected men",
+       "description": "Considered when blood flow into the penis is also reduced; 6 sessions cost £630 (about €750 / $820). Not a cure for venous leak."
+      },
+      {
+       "@type": "ListItem",
+       "position": 5,
+       "name": "Injections or a vacuum device",
+       "description": "Reliable options that work regardless of the cause when tablets are not enough."
+      },
+      {
+       "@type": "ListItem",
+       "position": 6,
+       "name": "Penile implant",
+       "description": "For severe venous leak that does not respond to other treatment."
+      }
+     ]
     }
    ]
   },
@@ -10418,7 +10499,7 @@
     "h1": [
      "Peyronie's Disease (Curved Penis): Causes, Diagnosis and Treatment"
     ],
-    "words": 1275
+    "words": 1279
    },
    "schema": [
     {
@@ -11202,7 +11283,7 @@
     "h1": [
      "Diabetes and Erectile Dysfunction: Type 1, Type 2 and Poor Sugar Control"
     ],
-    "words": 1120
+    "words": 1129
    },
    "schema": [
     {
@@ -12824,7 +12905,7 @@
     "h1": [
      "Penile Doppler Ultrasound for Erectile Dysfunction"
     ],
-    "words": 1178
+    "words": 1182
    },
    "schema": [
     {
@@ -13266,7 +13347,7 @@
     "h1": [
      "Penile Doppler Ultrasound in Antalya"
     ],
-    "words": 1411
+    "words": 1417
    },
    "schema": [
     {
@@ -29853,7 +29934,7 @@
     "h1": [
      "Venöses Leck (venogene Erektionsstörung): Symptome, Diagnose und Behandlung"
     ],
-    "words": 763
+    "words": 775
    },
    "schema": [
     {
@@ -30780,6 +30861,323 @@
        "acceptedAnswer": {
         "@type": "Answer",
         "text": "Kommunikationen sker på engelska eller turkiska. Du kan skicka dina frågor på engelska via WhatsApp eller formuläret."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/ar/penile-doppler",
+   "status": 200,
+   "score": 96,
+   "issues": [
+    "unresolved @id reference https://pshottreatment.com/penile-doppler-ultrasound#webpage",
+    "Title and H1 share keywords"
+   ],
+   "metadata": {
+    "title": "فحص دوبلر القضيب لضعف الانتصاب في تركيا | أنطاليا",
+    "description": "فحص دوبلر القضيب يقيس تدفق الدم لمعرفة سبب ضعف الانتصاب. كيف يُجرى الفحص، هل هو مؤلم، والسعر في أنطاليا ($330).",
+    "canonical": "https://pshottreatment.com/ar/penile-doppler",
+    "robots": "index, follow",
+    "h1": [
+     "فحص دوبلر القضيب لمعرفة سبب ضعف الانتصاب"
+    ],
+    "words": 757
+   },
+   "schema": [
+    {
+     "@type": [
+      "Organization",
+      "MedicalClinic"
+     ],
+     "@id": "https://pshottreatment.com/#organization",
+     "name": "UZ Clinic Antalya",
+     "alternateName": [
+      "UZ Clinic",
+      "UZ Klinik Antalya",
+      "UZ Clinic Antalya Urology"
+     ],
+     "url": "https://pshottreatment.com/",
+     "description": "A physician-led urology service in Antalya, Turkey, for erectile dysfunction assessment and penile rehabilitation, accepting international patients.",
+     "logo": {
+      "@type": "ImageObject",
+      "url": "https://pshottreatment.com/images/clinic/uz-clinic-logo.png",
+      "width": 180,
+      "height": 180
+     },
+     "image": [
+      {
+       "@type": "ImageObject",
+       "url": "https://pshottreatment.com/images/clinic/uz-clinic-antalya-reception.webp",
+       "caption": "Reception at UZ Clinic Antalya",
+       "width": 980,
+       "height": 980
+      },
+      {
+       "@type": "ImageObject",
+       "url": "https://pshottreatment.com/images/clinic/uz-clinic-antalya-building-kanyon-plaza.webp",
+       "caption": "Kanyon Plaza, Bülent Ecevit Blv., Muratpaşa, Antalya",
+       "width": 209,
+       "height": 278
+      },
+      {
+       "@type": "ImageObject",
+       "url": "https://pshottreatment.com/images/clinic/uz-clinic-antalya-team.webp",
+       "caption": "The UZ Clinic Antalya team",
+       "width": 399,
+       "height": 269
+      }
+     ],
+     "medicalSpecialty": "https://schema.org/Urologic",
+     "isAcceptingNewPatients": true,
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Muratpaşa",
+      "addressRegion": "Antalya",
+      "addressCountry": "TR",
+      "streetAddress": "Fener Mah., Bülent Ecevit Blv., Kanyon Plaza No:23, Kat:4, Daire:7",
+      "postalCode": "07160"
+     },
+     "hasMap": "https://www.google.com/maps/search/?api=1&query=Op.+Dr.+Niyazi+Umut+%C3%96zdemir+Kanyon+Plaza+Muratpa%C5%9Fa+Antalya",
+     "telephone": "+905353998999",
+     "email": "penilerehab@gmail.com",
+     "areaServed": [
+      {
+       "@type": "Country",
+       "name": "Turkey",
+       "alternateName": "Türkiye"
+      },
+      {
+       "@type": "Country",
+       "name": "United Kingdom"
+      },
+      {
+       "@type": "Country",
+       "name": "Ireland"
+      },
+      {
+       "@type": "Country",
+       "name": "United States"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "European Union"
+      }
+     ],
+     "availableLanguage": "English",
+     "availableService": [
+      {
+       "@type": "MedicalTherapy",
+       "name": "P-Shot (platelet-rich plasma injection)",
+       "relevantSpecialty": "https://schema.org/Urologic"
+      },
+      {
+       "@type": "MedicalTherapy",
+       "name": "Low-intensity shockwave therapy (EdSWT / Li-ESWT)",
+       "relevantSpecialty": "https://schema.org/Urologic"
+      },
+      {
+       "@type": "MedicalTherapy",
+       "name": "Stem cell therapy for erectile dysfunction",
+       "relevantSpecialty": "https://schema.org/Urologic"
+      },
+      {
+       "@type": "MedicalTherapy",
+       "name": "Penile rehabilitation",
+       "relevantSpecialty": "https://schema.org/Urologic"
+      }
+     ],
+     "physician": {
+      "@id": "https://pshottreatment.com/#physician"
+     },
+     "knowsAbout": [
+      "Erectile dysfunction",
+      "Penile rehabilitation",
+      "Vasculogenic erectile dysfunction",
+      "Shockwave therapy for erectile dysfunction"
+     ],
+     "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "patient enquiries",
+      "url": "https://wa.me/905353998999",
+      "availableLanguage": [
+       "English"
+      ]
+     }
+    },
+    {
+     "@type": "Physician",
+     "@id": "https://pshottreatment.com/#physician",
+     "name": "Dr. Niyazi Umut Özdemir",
+     "alternateName": [
+      "Op. Dr. Niyazi Umut Özdemir",
+      "Niyazi Umut Özdemir",
+      "Dr. Niyazi Umut Ozdemir"
+     ],
+     "jobTitle": "Urological Surgeon",
+     "url": "https://pshottreatment.com/dr-niyazi-umut-ozdemir",
+     "medicalSpecialty": "https://schema.org/Urologic",
+     "worksFor": {
+      "@id": "https://pshottreatment.com/#organization"
+     },
+     "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Ege University"
+     },
+     "memberOf": [
+      {
+       "@type": "Organization",
+       "name": "Turkish Urological Association"
+      },
+      {
+       "@type": "Organization",
+       "name": "Society of Urological Surgery (Ürolojik Cerrahi Derneği)"
+      },
+      {
+       "@type": "Organization",
+       "name": "European Association of Urology (EAU)"
+      },
+      {
+       "@type": "Organization",
+       "name": "Turkish Andrology Association"
+      },
+      {
+       "@type": "Organization",
+       "name": "Aegean Urological Association (Ege Üroloji Derneği)"
+      },
+      {
+       "@type": "Organization",
+       "name": "Ankara Urologists Association"
+      }
+     ],
+     "hasCredential": {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "Board certification",
+      "recognizedBy": {
+       "@type": "Organization",
+       "name": "Turkish Association of Urology"
+      }
+     },
+     "knowsAbout": [
+      "Erectile dysfunction assessment and treatment planning",
+      "Penile rehabilitation",
+      "Vasculogenic (blood-flow related) erectile dysfunction",
+      "Shockwave therapy, PRP and regenerative approaches"
+     ],
+     "sameAs": [
+      "https://www.doktorsitesi.com/op-dr-niyazi-umut-ozdemir/uroloji/antalya"
+     ],
+     "image": {
+      "@type": "ImageObject",
+      "url": "https://pshottreatment.com/images/clinic/dr-niyazi-umut-ozdemir-urologist-antalya.webp",
+      "caption": "Dr. Niyazi Umut Özdemir, Urological Surgeon"
+     },
+     "workLocation": {
+      "@type": "Place",
+      "address": {
+       "@type": "PostalAddress",
+       "addressLocality": "Muratpaşa",
+       "addressRegion": "Antalya",
+       "addressCountry": "TR"
+      }
+     }
+    },
+    {
+     "@type": "MedicalWebPage",
+     "@id": "https://pshottreatment.com/ar/penile-doppler#webpage",
+     "url": "https://pshottreatment.com/ar/penile-doppler",
+     "name": "فحص دوبلر القضيب لضعف الانتصاب في تركيا | أنطاليا",
+     "description": "فحص دوبلر القضيب يقيس تدفق الدم لمعرفة سبب ضعف الانتصاب. كيف يُجرى الفحص، هل هو مؤلم، والسعر في أنطاليا ($330).",
+     "inLanguage": "ar",
+     "dateModified": "2026-11-22",
+     "isPartOf": {
+      "@type": "WebSite",
+      "@id": "https://pshottreatment.com/#website",
+      "name": "UZ Clinic Antalya",
+      "url": "https://pshottreatment.com/"
+     },
+     "publisher": {
+      "@id": "https://pshottreatment.com/#organization"
+     },
+     "reviewedBy": {
+      "@id": "https://pshottreatment.com/#physician"
+     },
+     "speakable": {
+      "@type": "SpeakableSpecification",
+      "cssSelector": [
+       "[data-direct-answer]"
+      ]
+     },
+     "breadcrumb": {
+      "@id": "https://pshottreatment.com/ar/penile-doppler#breadcrumb"
+     },
+     "translationOfWork": {
+      "@id": "https://pshottreatment.com/penile-doppler-ultrasound#webpage"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://pshottreatment.com/ar/penile-doppler#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "الرئيسية",
+       "item": "https://pshottreatment.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "فحص دوبلر القضيب",
+       "item": "https://pshottreatment.com/ar/penile-doppler"
+      }
+     ]
+    },
+    {
+     "@type": "FAQPage",
+     "@id": "https://pshottreatment.com/ar/penile-doppler#faq",
+     "url": "https://pshottreatment.com/ar/penile-doppler",
+     "inLanguage": "ar",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "هل فحص دوبلر القضيب مؤلم؟",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "قد تسبب الحقنة انزعاجًا قصيرًا، أما الفحص نفسه فلا يسبب ألمًا. تختلف التجربة من شخص لآخر."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "كم سعر فحص دوبلر القضيب في أنطاليا؟",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "يبلغ السعر $330 (حوالي €300) في UZ Clinic أنطاليا، ومع تحاليل الدم الشاملة $450."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "هل أحتاج إلى فحص دوبلر قبل العلاج؟",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ليس دائمًا. يكون الفحص أكثر فائدة عند الاشتباه بمشكلة في تدفق الدم أو قبل بعض العلاجات، ويقرر الطبيب ذلك."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "هل يمكنني إرسال تقرير دوبلر قديم؟",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "نعم. أرسله مع حالتك وسيقيّم الطبيب ما إذا كان كافيًا أم أن فحصًا جديدًا سيعطي معلومات أكثر."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "هل تتحدث العيادة العربية؟",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "يتم التواصل باللغة الإنجليزية أو التركية. يمكنك إرسال أسئلتك بالإنجليزية عبر واتساب أو النموذج."
        }
       }
      ]
