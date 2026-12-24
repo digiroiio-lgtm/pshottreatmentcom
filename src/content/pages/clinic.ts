@@ -43,9 +43,9 @@ export const clinicPages: PageDef[] = [
         id: "components",
         bullets: [
           "Treatment of underlying risk factors such as diabetes, blood pressure and cholesterol.",
-          "Medication, such as PDE5 tablets, where appropriate.",
+          "Medication, such as [PDE5 tablets](/ed-tablets-not-working), where appropriate.",
           "Vacuum devices or injections in some men.",
-          "Shockwave therapy in selected men with a blood-flow pattern.",
+          "[Shockwave therapy](/shockwave-therapy-ed) in selected men with a blood-flow pattern.",
           "Experimental options only after assessment, informed consent and discussion of alternatives.",
           "Follow-up to review progress and adjust the plan.",
         ],
@@ -288,7 +288,7 @@ export const clinicPages: PageDef[] = [
         id: "bio",
         paragraphs: [
           "Short bio: Op. Dr. Niyazi Umut Özdemir is a urologist and urological surgeon in Antalya, Turkey, and the founder of UZ Clinic Antalya, a male sexual health clinic.",
-          "Long bio: Dr. Özdemir studied medicine at Ege University and specialised in urology, and holds Turkish Association of Urology board certification. His clinical focus is erectile dysfunction, penile rehabilitation and blood-flow related (vasculogenic) ED, including shockwave therapy and regenerative approaches, which he discusses with clear evidence labels. He is a member of the Turkish Urological Association and the European Association of Urology, has spoken at the National Sexual Health Congress (CİSED) and has been featured in InCity magazine.",
+          "Long bio: Dr. Özdemir studied medicine at Ege University and specialised in urology, and holds Turkish Association of Urology board certification. His clinical focus is erectile dysfunction, [penile rehabilitation](/penile-rehabilitation) and blood-flow related (vasculogenic) ED, including [shockwave therapy](/shockwave-therapy-ed) and regenerative approaches, which he discusses with clear evidence labels. He is a member of the Turkish Urological Association and the European Association of Urology, has spoken at the National Sexual Health Congress (CİSED) and has been featured in InCity magazine.",
         ],
       },
       {
@@ -314,7 +314,7 @@ export const clinicPages: PageDef[] = [
           "Name: UZ Clinic Antalya (urology, male sexual health and penile rehabilitation).",
           "Location: Kanyon Plaza, Bülent Ecevit Boulevard, Muratpaşa, Antalya, Turkey. An affiliated clinic serves patients in Istanbul.",
           "Physician: Op. Dr. Niyazi Umut Özdemir, urologist and urological surgeon.",
-          "Services: ED assessment, penile Doppler ultrasound, shockwave therapy, P-Shot (PRP), regenerative options after assessment, penile rehabilitation.",
+          "Services: ED assessment, [penile Doppler ultrasound](/penile-doppler-ultrasound), shockwave therapy, P-Shot (PRP), regenerative options after assessment, penile rehabilitation.",
           "Google rating: 4.5 from 47 reviews (October 2026).",
         ],
       },
@@ -415,8 +415,8 @@ export const clinicPages: PageDef[] = [
         bullets: [
           "Your age, how long you have had ED and the main problem.",
           "Medicines and ED treatments you have tried.",
-          "Medical history: diabetes, blood pressure, heart disease, prostate or pelvic surgery, Peyronie's disease.",
-          "Recent blood tests or a penile Doppler ultrasound report, if available.",
+          "Medical history: diabetes, blood pressure, [heart disease](/ed-and-heart-disease), prostate or pelvic surgery, [Peyronie's disease](/peyronies-disease).",
+          "Recent blood tests or a [penile Doppler ultrasound](/penile-doppler-ultrasound) report, if available.",
         ],
       },
       { type: "cta", title: "Send Your Case Before You Travel", text: "Share your information confidentially and the clinic will tell you the best next step.", label: "Send Your Case Before You Travel" },
@@ -621,7 +621,7 @@ export const clinicPages: PageDef[] = [
           "Bleeding disorders, low platelet counts or medicines that affect clotting.",
           "Cancer treatment, immune suppression or other major medical conditions.",
           "Allergy or prior reaction to local anaesthetic.",
-          "Unexplained penile pain, curvature, a lump or suspected Peyronie's disease.",
+          "Unexplained penile pain, curvature, a lump or suspected [Peyronie's disease](/peyronies-disease).",
         ],
       },
       {

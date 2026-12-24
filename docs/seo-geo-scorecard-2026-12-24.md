@@ -9,7 +9,7 @@ Method: full crawl of the live site (all 74 sitemap URLs), then the same crawl a
 | Title 30–60 / description 70–160 / single H1 | 74/74 | 74/74 |
 | FAQPage schema | 71/74 | 73/74 (only /privacy without) |
 | Questions in schema on the two Q&A guides | 0 / 0 | 26 / 25 |
-| In-text contextual links (rendered) | 0 | 104 |
+| In-text contextual links (rendered) | 0 | 26 (live after PR #26; an earlier count of 104 was a counting error) → 76 after the follow-up |
 | Question-format H2, 11 priority pages (average) | ~2 | 3.5 |
 | Generic H2s ("Key takeaways", "Related guides") per page | 1.6 | 0 (now "…: {topic}" / "… on {topic}") |
 | /evidence-methodology inbound content links | 2 | 3 |
@@ -24,10 +24,10 @@ Method: full crawl of the live site (all 74 sitemap URLs), then the same crawl a
 | --- | --- | --- | --- |
 | Technical SEO | 92 | 96 | 96 |
 | On-page (title, H1, H2) | 64 | 80 | 86 |
-| Internal linking | – | 78 | 87 |
+| Internal linking | – | 78 | 85 → 89 with 76 in-text links |
 | Content and intent coverage | 74 | 88 | 88 |
 | Multilingual | – | 80 | 80 |
-| **Internal SEO overall** | ~70 | ~84 | **~88** |
+| **Internal SEO overall** | ~70 | ~84 | **~88 → ~89** |
 | GEO structure (answer-first, schema, llms) | 80 | 90 | 92 |
 | GEO question-answer format | – | 72 | 86 |
 | GEO entity and citations (off-site) | 40 | 42 | 42 |
@@ -46,3 +46,7 @@ Method: full crawl of the live site (all 74 sitemap URLs), then the same crawl a
 - Entity: sameAs has one directory profile. Add Google Business Profile link, YouTube channel, official UZ Clinic site; legal identity in PR #20.
 - Authority: backlinks plan in `docs/backlinks/README.md`.
 - AI visibility is not measured (NightWatch slot needed, prompts listed in `docs/seo-geo-scorecard-2026-11-22.md`).
+
+## Follow-up (same day): more in-text links
+
+50 more contextual links on 27 pages (max 3 new per page, no self-links, no repeated target on a page), placed only in paragraphs, bullets, steps, callouts and cards without their own link. Targets: penile Doppler, venous leak, shockwave therapy, pelvic floor therapy, penile implant, Peyronie's disease, prostate surgery, low testosterone, heart disease, diabetes, penile rehabilitation, stem cells, exosomes, PDE5 tablets, P-Shot. Rendered in-text links: 26 → 76.
