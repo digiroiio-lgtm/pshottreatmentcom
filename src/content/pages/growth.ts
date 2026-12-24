@@ -887,10 +887,10 @@ export const growthPages: PageDef[] = [
   },
   {
     path: "/ed-cures-for-men",
-    metaTitle: "ED Cures for Men: 20 Questions Answered by a Urologist",
+    metaTitle: "ED Cures for Men: 26 Questions Answered by a Urologist",
     description:
-      "Is ED curable? Fast fixes, the best treatment, vitamins, natural Viagra, semi-hard erections, ED at 75 and partners: 20 answers from a urologist.",
-    h1: "ED Cures for Men: 20 Questions Answered by a Urologist",
+      "Is ED curable? Best and latest treatments, options beyond pills, side effects, vitamins, natural Viagra and partners: 26 answers from a urologist.",
+    h1: "ED Cures for Men: 26 Questions Answered by a Urologist",
     eyebrow: "Quick answers",
     kind: "article",
     treatment: "not-sure",
@@ -912,7 +912,7 @@ export const growthPages: PageDef[] = [
     blocks: [
       {
         type: "cards",
-        heading: "In this guide: 20 questions",
+        heading: "In this guide: 26 questions",
         id: "contents",
         cols: 2,
         cards: [
@@ -936,6 +936,12 @@ export const growthPages: PageDef[] = [
           { title: "18. How can I please my partner if I have ED?", text: "Partners and relationships", href: "#partner" },
           { title: "19. How can a partner help a man with erectile dysfunction?", text: "Partners and relationships", href: "#partner-help" },
           { title: "20. Can a relationship survive erectile dysfunction?", text: "Partners and relationships", href: "#relationship" },
+          { title: "21. What is the main cause of erectile dysfunction?", text: "Medicines, side effects and newer treatments", href: "#main-cause" },
+          { title: "22. What is the best medicine for erectile dysfunction permanently?", text: "Medicines, side effects and newer treatments", href: "#medicine-permanently" },
+          { title: "23. What is the best medicine for erectile dysfunction without side effects?", text: "Medicines, side effects and newer treatments", href: "#no-side-effects" },
+          { title: "24. What are the treatment options for ED beyond pills?", text: "Medicines, side effects and newer treatments", href: "#beyond-pills" },
+          { title: "25. What is the latest treatment for erectile dysfunction?", text: "Medicines, side effects and newer treatments", href: "#latest-treatment" },
+          { title: "26. What is the best natural drink for erectile dysfunction?", text: "Medicines, side effects and newer treatments", href: "#natural-drink" }
         ],
       },
       {
@@ -1099,10 +1105,58 @@ export const growthPages: PageDef[] = [
           "Yes. Many couples stay close and satisfied while ED is treated. What matters most is talking about it, keeping intimacy and getting help instead of avoiding the subject. ED is common and treatable in most men.",
         ],
       },
+      {
+        type: "text",
+        heading: "21. What is the main cause of erectile dysfunction?",
+        id: "main-cause",
+        paragraphs: [
+          "In men over 40, the most common cause is reduced blood flow to the penis, linked to the same risk factors as heart disease: diabetes, high blood pressure, high cholesterol, smoking and obesity. Other causes include nerve damage (for example after prostate surgery or from diabetes), low testosterone, medicines, alcohol, stress and anxiety. Often several causes act together, which is why an assessment comes before treatment.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "22. What is the best medicine for erectile dysfunction permanently?",
+        id: "medicine-permanently",
+        paragraphs: [
+          "No tablet cures ED permanently. Sildenafil (Viagra) and tadalafil (Cialis) work while they are in the body; tadalafil lasts up to about 36 hours and can be taken daily at a low dose for a steadier effect. A lasting improvement comes from treating the cause: blood sugar, blood pressure, weight, smoking, testosterone and, in selected men, shockwave therapy or pelvic floor training.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "23. What is the best medicine for erectile dysfunction without side effects?",
+        id: "no-side-effects",
+        paragraphs: [
+          "No ED medicine is completely free of side effects. Common ones with tablets are headache, flushing, a blocked nose, indigestion and, with tadalafil, back or muscle ache; they are usually mild and short-lived. Switching tablet or dose often helps. Tablets must never be taken with nitrate medicines for chest pain. Supplements sold as side-effect-free alternatives are not safer and may contain hidden drugs.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "24. What are the treatment options for ED beyond pills?",
+        id: "beyond-pills",
+        paragraphs: [
+          "When tablets do not work or are not suitable, options include penile self-injection with alprostadil or a mixed injection, alprostadil cream or pellets placed in the urethra, a vacuum erection device, low-intensity shockwave therapy in selected men and, when other treatments fail, a penile implant. Injections work for most men who do not respond to tablets, and an implant has the highest satisfaction rates in long-term studies.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "25. What is the latest treatment for erectile dysfunction?",
+        id: "latest-treatment",
+        paragraphs: [
+          "The newest approaches are low-intensity shockwave therapy, which has growing evidence in selected men with blood-flow problems, and regenerative treatments such as PRP (P-Shot), stem cells and exosomes, which are still experimental and recommended mainly within research. Newer does not mean better: established treatments still work for most men, and any new option should come with honest evidence and a clear plan.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "26. What is the best natural drink for erectile dysfunction?",
+        id: "natural-drink",
+        paragraphs: [
+          "No drink treats ED. Beetroot juice, watermelon and pomegranate juice contain substances linked to blood-vessel health, but studies on erections are small and inconclusive. Cutting down on alcohol and sugary drinks, drinking enough water and choosing a Mediterranean-style diet are more useful for long-term erectile health.",
+        ],
+      },
       { type: "doctor" },
     ],
     sources: ["eau2026", "aua2018"],
-    related: ["/ed-treatment-options", "/pelvic-floor-therapy-erectile-dysfunction", "/shockwave-therapy-ed", "/venous-leak", "/diabetes-erectile-dysfunction", "/erectile-dysfunction-over-60", "/ed-and-heart-disease", "/ed-questions"],
+    related: ["/ed-treatment-options", "/p-shot-vs-penile-injections", "/penile-implant", "/pelvic-floor-therapy-erectile-dysfunction", "/shockwave-therapy-ed", "/venous-leak", "/diabetes-erectile-dysfunction", "/erectile-dysfunction-over-60", "/ed-and-heart-disease", "/ed-questions"],
   },
   {
     path: "/ed-treatment-turkey-questions",
