@@ -82,3 +82,23 @@ export const CONTENT_REVIEW = {
   reviewedByDoctor: true,
   reviewDate: "2026-10-02" as string | undefined,
 };
+
+// Legal identity, supplied by the clinic owner. Leave a field undefined until it is confirmed:
+// the footer and schema skip missing values, and the legal pages show a visible "[TO FILL: …]" marker instead.
+// Do not merge legal pages to production while any marker is still shown (validate-site warns about them).
+export const LEGAL = {
+  /** Registered company or practice name (ticari unvan). */
+  companyName: undefined as string | undefined,
+  /** Tax office (vergi dairesi). */
+  taxOffice: undefined as string | undefined,
+  /** Tax number (vergi kimlik numarası). */
+  taxNumber: undefined as string | undefined,
+  /** Health tourism authorisation certificate number (Uluslararası Sağlık Turizmi Yetki Belgesi). */
+  healthTourismCertificateNo: undefined as string | undefined,
+  /** Where KVKK / GDPR requests go. Defaults to the clinic email already published on the site. */
+  dataRequestsEmail: "penilerehab@gmail.com" as string | undefined,
+  /** Governing law and courts for the terms of use. A business and legal decision: confirm with a lawyer. */
+  governingLaw: undefined as string | undefined,
+};
+
+export const legalValue = (key: keyof typeof LEGAL, label: string) => LEGAL[key] ?? `[TO FILL: ${label}]`;

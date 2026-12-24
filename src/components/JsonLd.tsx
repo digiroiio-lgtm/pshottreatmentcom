@@ -4,7 +4,7 @@ import { treatmentCards } from "@/content/treatments";
 import type { PageDef } from "@/content/types";
 import { CURRENCIES, PACKAGE_DISCOUNT, PACKAGES, REFERENCE_RATES_DATE, itemPrice, packagePrice, publishedItems, type Currency } from "@/lib/pricing";
 import { glossary } from "@/content/glossary";
-import { CLINIC, CONTENT_REVIEW, DOCTOR } from "@/lib/clinic";
+import { CLINIC, CONTENT_REVIEW, DOCTOR, LEGAL } from "@/lib/clinic";
 import { getSources } from "@/lib/evidence";
 import { absoluteUrl, ogImageUrl, SITE_LOCALE, SITE_NAME, SITE_URL } from "@/lib/site-config";
 
@@ -37,6 +37,9 @@ export function organization(): Node {
     "@id": ORG_ID,
     name: SITE_NAME,
     alternateName: CLINIC.alternateNames,
+    ...(LEGAL.companyName ? { legalName: LEGAL.companyName } : {}),
+    ...(LEGAL.taxNumber ? { taxID: LEGAL.taxNumber } : {}),
+    ...(LEGAL.healthTourismCertificateNo ? { identifier: { "@type": "PropertyValue", propertyID: "Health tourism authorisation certificate (Türkiye)", value: LEGAL.healthTourismCertificateNo } } : {}),
     url: `${SITE_URL}/`,
     description:
       "A physician-led urology service in Antalya, Turkey, for erectile dysfunction assessment and penile rehabilitation, accepting international patients.",

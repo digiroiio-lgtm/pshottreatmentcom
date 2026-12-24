@@ -56,4 +56,6 @@ export type PageDef = {
   modified: string;
   priority: number;
   schema?: { therapy?: string; condition?: string };
+  /** Content language when it is not English (e.g. "tr" for the KVKK notice). */
+  lang?: string;
 };
