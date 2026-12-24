@@ -21,9 +21,9 @@ Source of truth: `src/lib/pricing.ts`. Every page, table, FAQ and the structured
 | ESWT, per session | GBP 110 | £110 | €135 | $145 | £137.50 |
 | Pelvic floor therapy, per session | GBP 110 | £110 | €135 | $145 | £137.50 |
 | Nano Therapy for ED (added 2026-11-28) | GBP 1490 | £1,490 | €1,780 | $1,955 | £1,862.50 |
-| Biofiller 10 cc (not published) | GBP 1100 | £1,100 | €1,315 | $1,445 | £1,375.00 |
-| Biofiller 15 cc (not published) | GBP 1200 | £1,200 | €1,435 | $1,575 | £1,500.00 |
-| Biofiller 20 cc (not published) | GBP 1300 | £1,300 | €1,555 | $1,705 | £1,625.00 |
+| Biofiller 10 cc | GBP 1100 | £1,100 | €1,315 | $1,445 | £1,375.00 |
+| Biofiller 15 cc | GBP 1200 | £1,200 | €1,435 | $1,575 | £1,500.00 |
+| Biofiller 20 cc | GBP 1300 | £1,300 | €1,555 | $1,705 | £1,625.00 |
 
 ## Packages
 
@@ -43,7 +43,7 @@ Resolved 2026-11-22: the site uses the approved table exactly (USD/EUR/GBP): blo
 ## Open items for the owner
 
 1. **Card surcharge.** Publishing a 25% card surcharge described as "20% tax + 5% fee" implies that cash prices exclude VAT. In Turkey, consumer prices are generally expected to include VAT, and charging more for card payments may conflict with consumer rules. Card prices are calculated but hidden until an accountant or lawyer confirms. To publish, set `CARD_PRICES_PUBLISHED = true`.
-2. **Biofiller.** Prices are stored unchanged but not shown: the site has no page explaining the procedure, its risks and its evidence. Approve a page first, or confirm price-only publication.
+2. **Biofiller.** Published since Dec 2026 with the /penis-enlargement-turkey page (see docs/pricing-proposal-2026-12.md).
 3. **Expired penile Doppler promotion.** No promotion was found in the repository or on the live pages, so nothing was removed. If it appears elsewhere (Google Business Profile, ads, social posts), remove it there.
 4. **G-Cell Power P-Shot.** Shown by name and price only. No description or claims were added; send an approved description if one is wanted.
 5. **Istanbul.** The same prices are stated for Istanbul and Antalya. Confirm the affiliated clinic uses the same price list.
