@@ -6,7 +6,7 @@ import { formatPrice, itemPrice, packagePrice, REFERENCE_RATES_DATE } from "@/li
 import type { FaqItem } from "./types";
 import { DATE } from "./shared";
 
-export type Lang = "nl" | "da";
+export type Lang = "nl" | "da" | "de" | "sv";
 
 export type LocalizedSection = { heading: string; id: string; paragraphs?: string[]; bullets?: string[]; steps?: { title: string; text: string }[] };
 
@@ -50,6 +50,42 @@ export type LocalizedPage = {
     /** Heading of the list of other pages in the same language. */
     moreInLanguage: string;
   };
+};
+
+const deUi: LocalizedPage["ui"] = {
+  home: "Startseite",
+  takeaways: "Kurz zusammengefasst",
+  faq: "Häufige Fragen",
+  sources: "Quellen",
+  cta: "Vertrauliche Einschätzung anfragen",
+  ctaText: "Schicken Sie Ihre Situation per WhatsApp oder über das Formular. Eine Patientenkoordinatorin meldet sich, und der Urologe beurteilt, ob eine Behandlung sinnvoll ist.",
+  whatsapp: "Der Klinik per WhatsApp schreiben",
+  englishVersion: "Diese Seite ist eine deutsche Zusammenfassung. Der vollständige englische Ratgeber:",
+  englishLink: "Full guide in English",
+  confidential: "Privat und vertraulich. Sie müssen nicht anrufen.",
+  doctorHeading: "Wer Sie beurteilt: Op. Dr. Niyazi Umut Özdemir",
+  doctorText: "Urologe und urologischer Chirurg in Antalya, Gründer der UZ Clinic. Medizinstudium an der Ege-Universität, Facharzt für Urologie, anerkannt von der Türkischen Gesellschaft für Urologie. Schwerpunkte: Erektionsstörungen, penile Rehabilitation und sexuelle Gesundheit des Mannes.",
+  disclaimer: "Diese Seite bietet allgemeine Informationen und stellt keine Diagnose. Eignung und zu erwartender Nutzen sind individuell verschieden und werden erst nach einer ärztlichen Untersuchung festgelegt. Suchen Sie sofort ärztliche Hilfe bei Brustschmerzen, plötzlichen neurologischen Beschwerden, einer Verletzung des Penis oder einer Erektion, die länger als vier Stunden anhält.",
+  related: "Mehr erfahren (auf Englisch)",
+  moreInLanguage: "Weitere Seiten auf Deutsch",
+};
+
+const svUi: LocalizedPage["ui"] = {
+  home: "Startsida",
+  takeaways: "I korthet",
+  faq: "Vanliga frågor",
+  sources: "Källor",
+  cta: "Få en konfidentiell bedömning",
+  ctaText: "Skicka din historik och eventuella tidigare rapporter via WhatsApp eller formuläret. En patientkoordinator kontaktar dig och urologen bedömer vad som är relevant.",
+  whatsapp: "Skriv till kliniken på WhatsApp",
+  englishVersion: "Den här sidan är en svensk sammanfattning. Den fullständiga engelska guiden:",
+  englishLink: "Full guide in English",
+  confidential: "Privat och konfidentiellt. Du behöver inte ringa.",
+  doctorHeading: "Vem som bedömer dig: Op. Dr. Niyazi Umut Özdemir",
+  doctorText: "Urolog och urologisk kirurg i Antalya och grundare av UZ Clinic. Läkarutbildning vid Ege-universitetet och specialist i urologi godkänd av Turkiska urologiska föreningen. Fokus: erektionsproblem, penil rehabilitering och mäns sexuella hälsa.",
+  disclaimer: "Den här sidan ger allmän information och ställer ingen diagnos. Lämplighet och förväntat resultat varierar och avgörs först efter en medicinsk bedömning. Sök akut vård vid bröstsmärta, plötsliga neurologiska symtom, skada på penis eller en erektion som varar längre än fyra timmar.",
+  related: "Läs mer (på engelska)",
+  moreInLanguage: "Fler sidor på svenska",
 };
 
 const eur = (n: number) => formatPrice(n, "EUR");
@@ -434,6 +470,358 @@ export const localizedPages: LocalizedPage[] = [
     modified: DATE,
     ui: daUi,
   },
+  {
+    lang: "de",
+    path: "/de/priapus-shot",
+    enPath: "/p-shot",
+    metaTitle: "Priapus-Shot (P-Shot) in Antalya: Ablauf, Risiken, Kosten",
+    description: `Priapus-Shot (P-Shot, Eigenblut-PRP) bei Erektionsstörungen: Ablauf, Risiken, Studienlage und Kosten in Antalya (${pshotEur}). Beurteilung durch einen Urologen.`,
+    h1: "Priapus-Shot (P-Shot) in Antalya, Türkei: Ablauf, Risiken und Kosten",
+    breadcrumb: "Priapus-Shot",
+    eyebrow: "Behandlungsratgeber auf Deutsch",
+    evidenceLabel: "Studienlage: experimentell",
+    answer: {
+      q: "Was ist der Priapus-Shot?",
+      a: "Der Priapus-Shot, auch P-Shot oder PRP-Behandlung des Penis genannt, ist eine Injektion von plättchenreichem Plasma (PRP) aus Ihrem eigenen Blut in das Gewebe des Penis. Manche Kliniken setzen ihn als regenerative Behandlung bei Erektionsstörungen ein. Die Behandlung ist experimentell: Die Europäische Gesellschaft für Urologie (EAU) empfiehlt PRP bei Erektionsstörungen in ihrer Leitlinie von 2026 nur im Rahmen klinischer Studien. Ob sie für Sie in Frage kommt, entscheidet der Urologe nach einer Untersuchung.",
+    },
+    takeaways: [
+      "Ihr eigenes Blut wird zu plättchenreichem Plasma aufbereitet und nach örtlicher Betäubung injiziert. Sie gehen am selben Tag nach Hause.",
+      "Die Studienlage ist uneinheitlich, die Behandlung ist experimentell. Ein Ergebnis wird nicht garantiert.",
+      `Standard-P-Shot bei der UZ Clinic Antalya: ${gbp(itemPrice("pshot", "GBP"))} (ca. ${pshotEur}).`,
+    ],
+    sections: [
+      {
+        heading: "Wie läuft eine Priapus-Shot-Behandlung ab?",
+        id: "ablauf",
+        steps: [
+          { title: "Untersuchung und Einwilligung", text: "Der Urologe bespricht Ihre Beschwerden und Vorgeschichte, untersucht Sie und erklärt Studienlage, Risiken und Alternativen. Sie geben vor der Behandlung Ihre schriftliche Einwilligung." },
+          { title: "Blutentnahme", text: "Eine kleine Menge Blut wird steril aus dem Arm entnommen." },
+          { title: "PRP-Aufbereitung", text: "Das Blut wird zentrifugiert, sodass die Blutplättchen zu plättchenreichem Plasma konzentriert werden." },
+          { title: "Betäubung und Injektion", text: "Nach örtlicher Betäubung injiziert der Arzt das PRP in das Gewebe des Penis. Die Behandlung ist ambulant." },
+          { title: "Nachsorge", text: "Sie erhalten schriftliche Nachsorgehinweise, Warnzeichen und einen Ansprechpartner für Fragen, auch nach Ihrer Rückkehr." },
+        ],
+      },
+      {
+        heading: "Für wen kommt der Priapus-Shot in Frage, und für wen nicht?",
+        id: "eignung",
+        bullets: [
+          "Möglich: Männer mit körperlicher Ursache der Erektionsstörung, die wissen, dass die Behandlung experimentell ist, und die bewährten Optionen bereits besprochen haben.",
+          "Abhängig von der Ursache: Bei schweren Nervenschäden oder fortgeschrittener Gefäßerkrankung kann die Wirkung begrenzt sein.",
+          "Eher nicht geeignet: aktive Infektion, Gerinnungsstörung oder Blutverdünner, niedrige Blutplättchen, Krebsbehandlung oder geschwächtes Immunsystem.",
+          "Vorher abklären: Schmerzen, Krümmung oder ein Knoten im Penis (mögliche Induratio penis plastica) sowie unbehandelte Herz- oder Zuckerkrankheit.",
+        ],
+      },
+      {
+        heading: "Was sagt die Forschung?",
+        id: "studienlage",
+        paragraphs: [
+          "Einige randomisierte Studien berichten nach PRP bessere Werte in Erektionsfragebögen als nach Placebo. Eine randomisierte, placebokontrollierte Studie von 2023 fand jedoch nach sechs Monaten keinen Unterschied und keine Veränderung der Doppler-Messwerte. Übersichtsarbeiten sehen vielversprechende Signale, aber kleine und sehr unterschiedliche Studien.",
+          "Deshalb bespricht die Klinik PRP nur als experimentelle Option nach einer Untersuchung. Der Priapus-Shot vergrößert den Penis nicht, und eine dauerhafte Wirkung kann nicht versprochen werden.",
+        ],
+      },
+      {
+        heading: "Mögliche Nebenwirkungen",
+        id: "nebenwirkungen",
+        bullets: [
+          "Häufig: vorübergehende Schmerzen, Empfindlichkeit, blaue Flecken, Rötung oder Schwellung an der Einstichstelle.",
+          "Blutung oder Bluterguss, mit höherem Risiko bei Blutverdünnern oder Gerinnungsstörungen.",
+          "Infektion, wie bei jeder Injektion.",
+          "Suchen Sie sofort Hilfe bei Fieber, sich ausbreitender Rötung, Eiter, starken oder zunehmenden Schmerzen, deutlicher Blutung, Problemen beim Wasserlassen oder einer Erektion, die länger als vier Stunden anhält.",
+        ],
+      },
+      {
+        heading: "Was kostet ein Priapus-Shot in der Türkei?",
+        id: "kosten",
+        paragraphs: [
+          `Bei der UZ Clinic Antalya kostet der Standard-P-Shot ${gbp(itemPrice("pshot", "GBP"))} (ca. ${pshotEur}) und der G-Cell Power P-Shot ${gbp(itemPrice("gcell", "GBP"))} (ca. ${gcellEur}). Blutuntersuchung und Penis-Doppler zusammen kosten ${bloodDopplerEur}.`,
+          `Euro-Beträge sind mit festen Referenzkursen vom ${REFERENCE_RATES_DATE} umgerechnet, nicht mit tagesaktuellen Kursen. Ihr schriftlicher Behandlungsplan bestätigt die Gesamtsumme vor der Buchung. Der Preis sagt nichts über das Ergebnis aus.`,
+        ],
+      },
+      {
+        heading: "Behandlung in Antalya: so läuft es aus Deutschland, Österreich und der Schweiz",
+        id: "reise",
+        bullets: [
+          "Beginnen Sie mit einer vertraulichen Einschätzung aus der Ferne: Alter, Beschwerden, Medikamente und vorhandene Befunde.",
+          "Die Koordinatorin plant die Reise erst, wenn der Urologe einen Plan für sinnvoll hält. Es gibt viele Direktflüge nach Antalya aus Deutschland, Österreich und der Schweiz.",
+          "Die Klinik liegt im Kanyon Plaza, Bülent-Ecevit-Boulevard, Muratpaşa, Antalya. Es gibt außerdem eine Partnerklinik in Istanbul.",
+          "Nach Ihrer Rückkehr bleiben Sie für Fragen und Nachsorge in Kontakt.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Ist der Priapus-Shot bei Erektionsstörungen nachweislich wirksam?", a: "Nein. Manche Studien berichten Verbesserungen, andere fanden keinen Unterschied zu Placebo. Die EAU-Leitlinie von 2026 empfiehlt PRP bei Erektionsstörungen nur im Rahmen klinischer Studien." },
+      { q: "Was ist der Unterschied zwischen Priapus-Shot, P-Shot und PRP?", a: "Es handelt sich um dieselbe Art von Behandlung. Priapus-Shot und P-Shot sind markenähnliche Namen; medizinisch ist es eine Injektion von plättchenreichem Plasma (PRP) in den Penis." },
+      { q: "Tut der Priapus-Shot weh?", a: "Vorher wird örtlich betäubt. Viele Männer spüren ein leichtes Unbehagen, die Erfahrungen sind unterschiedlich." },
+      { q: "Vergrößert der Priapus-Shot den Penis?", a: "Nein. Es ist keine Behandlung zur Penisvergrößerung, und die Klinik behauptet das auch nicht." },
+      { q: "Was kostet ein Priapus-Shot in Antalya?", a: `Der Standard-P-Shot kostet ${gbp(itemPrice("pshot", "GBP"))} (ca. ${pshotEur}). Der Behandlungsplan bestätigt die Gesamtsumme vor der Buchung.` },
+      { q: "Spricht die Klinik Deutsch?", a: "Die Kommunikation erfolgt auf Englisch oder Türkisch. Sie können Ihre Fragen auf Englisch per WhatsApp oder über das Formular senden." },
+    ],
+    sources: ["eau2026", "masterson2023"],
+    faqHeading: "Häufige Fragen zum Priapus-Shot",
+    englishLink: "P-Shot PRP treatment for erectile dysfunction",
+    whatsappMessage: "Hello, I found you via the German page and I am interested in P-Shot. I would like a confidential assessment.",
+    modified: DATE,
+    ui: deUi,
+  },
+  {
+    lang: "de",
+    path: "/de/venoeses-leck",
+    enPath: "/venous-leak",
+    metaTitle: "Venöses Leck bei Erektionsstörungen: Symptome, Behandlung",
+    description: `Venöses Leck (venöse Insuffizienz): Die Erektion lässt schnell nach. Symptome, Diagnose mit Penis-Doppler (${dopplerEur}) und Behandlungsmöglichkeiten.`,
+    h1: "Venöses Leck (venogene Erektionsstörung): Symptome, Diagnose und Behandlung",
+    breadcrumb: "Venöses Leck",
+    eyebrow: "Ratgeber auf Deutsch",
+    evidenceLabel: "Individuelle Behandlung",
+    answer: {
+      q: "Was ist ein venöses Leck?",
+      a: "Ein venöses Leck, auch venöse Insuffizienz, kavernöse Insuffizienz oder veno-okklusive Dysfunktion genannt, bedeutet, dass der Penis das Blut nicht gut genug halten kann, um eine Erektion aufrechtzuerhalten. Die Erektion entsteht, lässt dann aber schnell nach. Die Symptome allein bestätigen die Diagnose nicht: Ein Urologe beurteilt sie, häufig mit einer Doppler-Ultraschalluntersuchung des Penis.",
+    },
+    takeaways: [
+      "Typisch ist eine Erektion, die entsteht und dann schnell wieder nachlässt.",
+      "Ähnliche Beschwerden können andere Ursachen haben. Eine ärztliche Abklärung ist nötig.",
+      "Keine Behandlung ist als Heilung des venösen Lecks belegt. Ziel ist eine zuverlässige, nutzbare Erektion.",
+    ],
+    sections: [
+      {
+        heading: "Wie entsteht ein venöses Leck?",
+        id: "entstehung",
+        paragraphs: [
+          "Für eine Erektion muss Blut in den Penis einströmen, und die abführenden Venen müssen zusammengedrückt werden, damit das Blut im Penis bleibt. Beim venösen Leck funktioniert dieser Verschlussmechanismus nicht gut genug, sodass das Blut zu schnell wieder abfließt.",
+        ],
+      },
+      {
+        heading: "Welche Symptome hat ein venöses Leck?",
+        id: "symptome",
+        bullets: [
+          "Eine Erektion, die entsteht, aber nicht gehalten werden kann.",
+          "Mehr Stimulation nötig oder schneller Verlust der Erektion.",
+          "Schlechtes Ansprechen auf Tabletten.",
+          "Diese Muster sind nicht spezifisch: Durchblutungs-, Nerven-, Hormon- und psychische Ursachen können ähnlich aussehen.",
+        ],
+      },
+      {
+        heading: "Wie wird ein venöses Leck diagnostiziert?",
+        id: "diagnose",
+        paragraphs: [
+          `Die Penis-Doppler-Sonographie (Duplex-Ultraschall), meist nach einer Injektion, die eine Erektion auslöst, misst den Blutfluss in den Penis hinein und hinaus. Ein hoher Blutfluss am Ende der Herzaktion (enddiastolisch) kann auf ein venöses Leck hindeuten. Bei der UZ Clinic Antalya kostet die Untersuchung ${dopplerEur}.`,
+        ],
+      },
+      {
+        heading: "Welche Behandlungsmöglichkeiten gibt es?",
+        id: "behandlung",
+        bullets: [
+          "Risikofaktoren behandeln und Tabletten richtig einsetzen: Dosis und Einnahme, Diabetes, Blutdruck, Rauchen und Lebensstil.",
+          "Beckenbodentraining: Die Muskeln an der Peniswurzel helfen, das Blut im Penis zu halten.",
+          "Vakuumpumpe und Schwellkörper-Injektionen: bewährte Optionen, die unabhängig von der Ursache eine Erektion ermöglichen.",
+          "Stoßwellen- und regenerative Therapien: Die Studienlage bei gesichertem venösem Leck ist begrenzt. Sie werden nur besprochen, wenn sie sinnvoll sind, und nicht als Heilung dargestellt.",
+          "Penisprothese: bei schwerer Erektionsstörung, die auf andere Behandlungen nicht anspricht.",
+        ],
+      },
+      {
+        heading: "Ist ein venöses Leck heilbar?",
+        id: "heilbar",
+        paragraphs: [
+          "Keine Behandlung ist als Heilung belegt. Versprechen, dass ein Naturmittel, ein Nahrungsergänzungsmittel, PRP oder eine feste Zahl von Stoßwellen-Sitzungen das venöse Leck rückgängig macht, sind nicht durch gute Studien gestützt. Fragen Sie jeden Anbieter nach den Belegen für seine Empfehlung.",
+        ],
+      },
+      {
+        heading: "Abklärung in Antalya: so läuft es aus dem deutschsprachigen Raum",
+        id: "reise",
+        bullets: [
+          "Schicken Sie Ihre Vorgeschichte und vorhandene Doppler-Befunde für eine vertrauliche Einschätzung aus der Ferne.",
+          "Der Urologe beurteilt, ob eine neue Untersuchung nötig ist oder ein früherer Befund ausreicht.",
+          "Die Klinik liegt im Kanyon Plaza, Bülent-Ecevit-Boulevard, Muratpaşa, Antalya.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Kann ein venöses Leck plötzlich auftreten?", a: "Die Beschwerden entwickeln sich meist über Monate. Ein plötzlicher Beginn spricht eher für andere Ursachen, etwa Stress, Medikamente oder eine Verletzung, und sollte ärztlich abgeklärt werden." },
+      { q: "Kann ein venöses Leck auf natürliche Weise geheilt werden?", a: "Kein Naturmittel und kein Nahrungsergänzungsmittel heilt nachweislich ein venöses Leck. Gesunde Gewohnheiten und Beckenbodentraining können die Erektion unterstützen." },
+      { q: "Wie wird ein venöses Leck festgestellt?", a: "Mit einer Penis-Doppler-Sonographie, meist nach einer Injektion, die eine Erektion auslöst, zusammen mit Vorgeschichte und Untersuchung." },
+      { q: "Spricht die Klinik Deutsch?", a: "Die Kommunikation erfolgt auf Englisch oder Türkisch. Sie können Ihre Fragen auf Englisch per WhatsApp oder über das Formular senden." },
+    ],
+    sources: ["eau2026", "aua2018"],
+    faqHeading: "Häufige Fragen zum venösen Leck",
+    englishLink: "Venous leak: symptoms, diagnosis and treatment",
+    whatsappMessage: "Hello, I found you via the German page and I am interested in venous leak assessment. I would like a confidential assessment.",
+    modified: DATE,
+    ui: deUi,
+  },
+  {
+    lang: "sv",
+    path: "/sv/doppler-ultraljud-penis",
+    enPath: "/penile-doppler-ultrasound",
+    metaTitle: "Ultraljud av penis (Doppler): blodflöde vid erektionsproblem",
+    description: `Doppler-ultraljud av penis mäter blodflödet vid erektionsproblem. Så går undersökningen till, gör det ont och pris i Antalya (${dopplerEur}).`,
+    h1: "Ultraljud av penis (Doppler): blodflöde vid erektionsproblem",
+    breadcrumb: "Doppler-ultraljud av penis",
+    eyebrow: "Undersökning, guide på svenska",
+    evidenceLabel: "Etablerad undersökning",
+    answer: {
+      q: "Vad är ett Doppler-ultraljud av penis?",
+      a: "Ett Doppler-ultraljud av penis (duplexundersökning) mäter hur blodet strömmar in i och ut ur penis. Det hjälper urologen att avgöra om erektionsproblem beror på nedsatt blodtillförsel i artärerna eller på ett venöst läckage, och det kan påverka vilka behandlingar som är relevanta. Undersökningen används hos utvalda män, inte hos alla, och den behandlar inte erektionsproblem i sig.",
+    },
+    takeaways: [
+      "Visar hur bra blodet strömmar in i och stannar kvar i penis.",
+      "Kan skilja mellan nedsatt arteriell tillförsel och venöst läckage.",
+      `Pris hos UZ Clinic Antalya: ${dopplerEur}.`,
+    ],
+    sections: [
+      {
+        heading: "Hur går undersökningen till?",
+        id: "forlopp",
+        steps: [
+          { title: "Förberedelse", text: "Läkaren går igenom din sjukhistoria och förklarar undersökningen. Du får besked om någon medicin behöver justeras." },
+          { title: "Framkallad erektion", text: "Oftast injiceras en liten dos kärlvidgande läkemedel i penis för att framkalla en erektion." },
+          { title: "Ultraljud", text: "En ultraljudsgivare mäter blodets hastighet i penis artärer och bedömer om blodet hålls kvar." },
+          { title: "Tolkning", text: "Urologen bedömer resultaten tillsammans med din sjukhistoria och undersökning." },
+        ],
+      },
+      {
+        heading: "Undersökning av blodflödet i penis",
+        id: "blodflode",
+        paragraphs: [
+          "Vid erektionsproblem är Doppler-ultraljud den vanligaste undersökningen av blodflödet i penis. Den mäter hur snabbt blodet strömmar in och visar om blodet hålls kvar under erektionen. Det hjälper till att skilja mellan ett problem med tillförseln (artärerna) och ett venöst läckage, där blodet rinner ut för snabbt.",
+          "Ultraljudet kan samtidigt visa förkalkningar eller ett plack i penis, som vid Peyronies sjukdom (krokig penis).",
+        ],
+      },
+      {
+        heading: "Gör det ont, och vilka är riskerna?",
+        id: "risker",
+        bullets: [
+          "Injektionen kan ge ett kort obehag. Själva ultraljudet gör inte ont.",
+          "Läkemedlet kan i sällsynta fall ge en för långvarig erektion. Sök akut vård om en erektion varar längre än fyra timmar.",
+          "Nervositet under undersökningen kan begränsa erektionen och mätvärdena, vilket läkaren tar hänsyn till.",
+          "Många män behandlas utan Doppler-ultraljud. Det är mest användbart när man misstänker ett problem med blodflödet.",
+        ],
+      },
+      {
+        heading: "Vad kostar ett Doppler-ultraljud av penis i Turkiet?",
+        id: "pris",
+        paragraphs: [
+          `Hos UZ Clinic Antalya kostar ett Doppler-ultraljud av penis ${dopplerEur}. Tillsammans med ett omfattande blodprov kostar paketet ${bloodDopplerEur}. Samma priser gäller i Istanbul.`,
+          `Din skriftliga behandlingsplan bekräftar totalen innan du bokar. Belopp i euro bygger på fasta referenskurser från ${REFERENCE_RATES_DATE}.`,
+        ],
+      },
+      {
+        heading: "Undersökning i Antalya: så går det till från Sverige",
+        id: "resa",
+        bullets: [
+          "Börja med en konfidentiell bedömning på distans: skicka din historik, medicinering och eventuella tidigare ultraljudsrapporter.",
+          "Urologen bedömer om en ny undersökning behövs eller om en tidigare rapport räcker.",
+          "Undersökningen kan ingå i den personliga bedömningen i Antalya, så den kräver ingen extra resa.",
+          "Kliniken ligger i Kanyon Plaza, Bülent Ecevit Boulevard, Muratpaşa, Antalya. Det finns också en samarbetande klinik i Istanbul.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Gör ett Doppler-ultraljud av penis ont?", a: "Injektionen kan ge ett kort obehag. Själva ultraljudet gör inte ont. Upplevelsen varierar." },
+      { q: "Kan ultraljud visa ett plack i penis?", a: "Ja. Ultraljud kan visa ett plack eller en förkalkning i penis, som vid Peyronies sjukdom, och samtidigt mäta blodflödet." },
+      { q: "Vad kostar ett Doppler-ultraljud av penis i Antalya?", a: `Ett Doppler-ultraljud av penis kostar ${dopplerEur} hos UZ Clinic Antalya. Med ett omfattande blodprov kostar paketet ${bloodDopplerEur}.` },
+      { q: "Behöver jag ett Doppler-ultraljud före behandling?", a: "Inte alltid. Det är mest användbart när man misstänker ett problem med blodflödet eller före vissa behandlingar. Urologen avgör det." },
+      { q: "Talar kliniken svenska?", a: "Kommunikationen sker på engelska eller turkiska. Du kan skicka dina frågor på engelska via WhatsApp eller formuläret." },
+    ],
+    sources: ["eau2026", "aua2018"],
+    faqHeading: "Vanliga frågor om ultraljud av penis",
+    englishLink: "Penile Doppler ultrasound for erectile dysfunction",
+    whatsappMessage: "Hello, I found you via the Swedish page and I am interested in a penile Doppler ultrasound. I would like a confidential assessment.",
+    modified: DATE,
+    ui: svUi,
+  },
+  {
+    lang: "sv",
+    path: "/sv/p-shot",
+    enPath: "/p-shot",
+    metaTitle: "P-Shot (Priapus Shot) i Antalya: behandling, risker, pris",
+    description: `P-Shot (Priapus Shot, PRP) vid erektionsproblem: så går det till, risker, vad forskningen visar och pris i Antalya (${pshotEur}). Bedömning av urolog.`,
+    h1: "P-Shot (Priapus Shot) i Antalya, Turkiet: behandling, risker och pris",
+    breadcrumb: "P-Shot",
+    eyebrow: "Behandlingsguide på svenska",
+    evidenceLabel: "Evidensläge: experimentell",
+    answer: {
+      q: "Vad är P-Shot?",
+      a: "P-Shot, även kallad Priapus Shot eller PRP-behandling av penis, är en injektion av trombocytrik plasma (PRP) från ditt eget blod i penis vävnad. Vissa kliniker använder den som regenerativ behandling vid erektionsproblem. Behandlingen är experimentell: Europeiska urologföreningen (EAU) rekommenderar i sina riktlinjer från 2026 PRP vid erektionsproblem endast inom kliniska studier. Om den passar dig avgör urologen efter en bedömning.",
+    },
+    takeaways: [
+      "Ditt eget blod bereds till trombocytrik plasma och injiceras efter lokalbedövning. Du går hem samma dag.",
+      "Forskningen är splittrad och behandlingen är experimentell. Inget resultat garanteras.",
+      `Standard P-Shot hos UZ Clinic Antalya: ${gbp(itemPrice("pshot", "GBP"))} (ca ${pshotEur}).`,
+    ],
+    sections: [
+      {
+        heading: "Hur går en P-Shot-behandling till?",
+        id: "forlopp",
+        steps: [
+          { title: "Bedömning och samtycke", text: "Urologen går igenom dina besvär och din sjukhistoria, undersöker dig och förklarar evidens, risker och alternativ. Du ger skriftligt samtycke före behandlingen." },
+          { title: "Blodprov", text: "En liten mängd blod tas sterilt från armen." },
+          { title: "Beredning av PRP", text: "Blodet centrifugeras så att blodplättarna koncentreras till trombocytrik plasma." },
+          { title: "Bedövning och injektion", text: "Efter lokalbedövning injicerar läkaren PRP i penis vävnad. Behandlingen sker polikliniskt." },
+          { title: "Eftervård", text: "Du får skriftliga eftervårdsråd, varningstecken och en kontaktperson för frågor, även efter hemkomsten." },
+        ],
+      },
+      {
+        heading: "Vem kan den passa, och vem inte?",
+        id: "lamplighet",
+        bullets: [
+          "Möjligt: män med en fysisk orsak till erektionsproblem som förstår att behandlingen är experimentell och redan har diskuterat beprövade alternativ.",
+          "Beror på orsaken: vid svår nervskada eller långt gången kärlsjukdom kan effekten bli begränsad.",
+          "Troligen inte lämpligt: aktiv infektion, blodkoagulationsrubbning eller blodförtunnande, lågt antal blodplättar, cancerbehandling eller nedsatt immunförsvar.",
+          "Utred först: smärta, krökning eller en knöl i penis (möjlig Peyronies sjukdom) och obehandlad hjärtsjukdom eller diabetes.",
+        ],
+      },
+      {
+        heading: "Vad visar forskningen?",
+        id: "forskning",
+        paragraphs: [
+          "Några randomiserade studier rapporterar bättre resultat på erektionsformulär efter PRP än efter placebo. En randomiserad, placebokontrollerad studie från 2023 fann dock ingen skillnad och ingen förändring i Doppler-mätningar efter sex månader. Översiktsstudier ser lovande signaler men små och olikartade studier.",
+          "Därför diskuterar kliniken PRP endast som ett experimentellt alternativ efter bedömning. P-Shot förstorar inte penis och en bestående effekt kan inte utlovas.",
+        ],
+      },
+      {
+        heading: "Möjliga biverkningar",
+        id: "biverkningar",
+        bullets: [
+          "Vanligt: tillfällig smärta, ömhet, blåmärke, rodnad eller svullnad vid injektionsstället.",
+          "Blödning eller blåmärke, med högre risk vid blodförtunnande eller koagulationsrubbningar.",
+          "Infektion, som vid alla injektioner.",
+          "Sök vård direkt vid feber, spridande rodnad, var, svår eller tilltagande smärta, kraftig blödning, svårt att kissa eller en erektion som varar längre än fyra timmar.",
+        ],
+      },
+      {
+        heading: "Vad kostar en P-Shot i Turkiet?",
+        id: "pris",
+        paragraphs: [
+          `Hos UZ Clinic Antalya kostar standard P-Shot ${gbp(itemPrice("pshot", "GBP"))} (ca ${pshotEur}) och G-Cell Power P-Shot ${gbp(itemPrice("gcell", "GBP"))} (ca ${gcellEur}). Blodprov och Doppler-ultraljud av penis kostar tillsammans ${bloodDopplerEur}.`,
+          `Belopp i euro bygger på fasta referenskurser från ${REFERENCE_RATES_DATE}, inte dagsaktuella kurser. Din skriftliga behandlingsplan bekräftar totalen innan du bokar. Priset säger inget om resultatet.`,
+        ],
+      },
+      {
+        heading: "Behandling i Antalya: så går det till från Sverige",
+        id: "resa",
+        bullets: [
+          "Börja med en konfidentiell bedömning på distans: ålder, besvär, mediciner och eventuella provsvar.",
+          "Koordinatorn planerar resan först när urologen bedömer att en plan är rimlig. Det finns direktflyg till Antalya från Sverige.",
+          "Kliniken ligger i Kanyon Plaza, Bülent Ecevit Boulevard, Muratpaşa, Antalya. Det finns också en samarbetande klinik i Istanbul.",
+          "Efter hemkomsten har du fortsatt kontakt för frågor och eftervård.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Är P-Shot bevisat effektiv vid erektionsproblem?", a: "Nej. Vissa studier rapporterar förbättring, andra fann ingen skillnad mot placebo. EAU:s riktlinjer från 2026 rekommenderar PRP vid erektionsproblem endast inom kliniska studier." },
+      { q: "Vad är skillnaden mellan P-Shot, Priapus Shot och PRP?", a: "Det är samma typ av behandling. P-Shot och Priapus Shot är varumärkesliknande namn; den medicinska termen är en injektion av trombocytrik plasma (PRP) i penis." },
+      { q: "Gör P-Shot ont?", a: "Området bedövas lokalt först. Många män känner ett lätt obehag, men upplevelsen varierar." },
+      { q: "Förstorar P-Shot penis?", a: "Nej. Det är ingen penisförstoring och kliniken påstår inte det." },
+      { q: "Vad kostar en P-Shot i Antalya?", a: `Standard P-Shot kostar ${gbp(itemPrice("pshot", "GBP"))} (ca ${pshotEur}). Behandlingsplanen bekräftar totalen innan bokning.` },
+      { q: "Talar kliniken svenska?", a: "Kommunikationen sker på engelska eller turkiska. Du kan skicka dina frågor på engelska via WhatsApp eller formuläret." },
+    ],
+    sources: ["eau2026", "masterson2023"],
+    faqHeading: "Vanliga frågor om P-Shot",
+    englishLink: "P-Shot PRP treatment for erectile dysfunction",
+    whatsappMessage: "Hello, I found you via the Swedish page and I am interested in P-Shot. I would like a confidential assessment.",
+    modified: DATE,
+    ui: svUi,
+  },
 ];
 
 export const getLocalizedPage = (path: string) => localizedPages.find((p) => p.path === path);
@@ -449,13 +837,13 @@ export function hreflangFor(path: string): Record<string, string> | undefined {
 
 /** In-content links to the translated pages from closely related English pages (navigation only, not hreflang). */
 export const languageLinks: Record<string, { lang: Lang; label: string; path: string }[]> = {
-  "/p-shot": [{ lang: "nl", label: "Lees deze gids in het Nederlands", path: "/nl/priapus-shot" }],
-  "/price": [{ lang: "nl", label: "Priapus-shot prijs in het Nederlands", path: "/nl/priapus-shot" }],
-  "/p-shot-turkey": [{ lang: "nl", label: "Priapus-shot in Turkije (Nederlands)", path: "/nl/priapus-shot" }],
-  "/p-shot-antalya": [{ lang: "nl", label: "Priapus-shot in Antalya (Nederlands)", path: "/nl/priapus-shot" }],
-  "/penile-doppler-ultrasound": [{ lang: "da", label: "Læs denne guide på dansk", path: "/da/penil-doppler-ultralyd" }],
-  "/penile-doppler-antalya": [{ lang: "da", label: "Penil Doppler-ultralyd i Antalya (dansk)", path: "/da/penil-doppler-ultralyd" }],
-  "/venous-leak": [{ lang: "da", label: "Penil Doppler-ultralyd (dansk)", path: "/da/penil-doppler-ultralyd" }],
+  "/p-shot": [{ lang: "nl", label: "Lees deze gids in het Nederlands", path: "/nl/priapus-shot" }, { lang: "de", label: "Diesen Ratgeber auf Deutsch lesen", path: "/de/priapus-shot" }, { lang: "sv", label: "Läs guiden på svenska", path: "/sv/p-shot" }],
+  "/price": [{ lang: "nl", label: "Priapus-shot prijs in het Nederlands", path: "/nl/priapus-shot" }, { lang: "de", label: "Priapus-Shot Kosten (Deutsch)", path: "/de/priapus-shot" }, { lang: "sv", label: "P-Shot pris (svenska)", path: "/sv/p-shot" }],
+  "/p-shot-turkey": [{ lang: "nl", label: "Priapus-shot in Turkije (Nederlands)", path: "/nl/priapus-shot" }, { lang: "de", label: "Priapus-Shot in der Türkei (Deutsch)", path: "/de/priapus-shot" }, { lang: "sv", label: "P-Shot i Turkiet (svenska)", path: "/sv/p-shot" }],
+  "/p-shot-antalya": [{ lang: "nl", label: "Priapus-shot in Antalya (Nederlands)", path: "/nl/priapus-shot" }, { lang: "de", label: "Priapus-Shot in Antalya (Deutsch)", path: "/de/priapus-shot" }, { lang: "sv", label: "P-Shot i Antalya (svenska)", path: "/sv/p-shot" }],
+  "/penile-doppler-ultrasound": [{ lang: "da", label: "Læs denne guide på dansk", path: "/da/penil-doppler-ultralyd" }, { lang: "sv", label: "Läs guiden på svenska", path: "/sv/doppler-ultraljud-penis" }, { lang: "de", label: "Venöses Leck und Penis-Doppler (Deutsch)", path: "/de/venoeses-leck" }],
+  "/penile-doppler-antalya": [{ lang: "da", label: "Penil Doppler-ultralyd i Antalya (dansk)", path: "/da/penil-doppler-ultralyd" }, { lang: "sv", label: "Doppler-ultraljud av penis i Antalya (svenska)", path: "/sv/doppler-ultraljud-penis" }],
+  "/venous-leak": [{ lang: "da", label: "Penil Doppler-ultralyd (dansk)", path: "/da/penil-doppler-ultralyd" }, { lang: "de", label: "Diesen Ratgeber auf Deutsch lesen", path: "/de/venoeses-leck" }, { lang: "sv", label: "Doppler-ultraljud av penis (svenska)", path: "/sv/doppler-ultraljud-penis" }],
   "/peyronies-disease": [{ lang: "da", label: "Læs denne guide på dansk", path: "/da/peyronies-sygdom" }],
   "/penile-implant": [
     { lang: "da", label: "Peyronies sygdom (dansk)", path: "/da/peyronies-sygdom" },

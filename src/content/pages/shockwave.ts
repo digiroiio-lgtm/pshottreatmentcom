@@ -189,6 +189,7 @@ export const shockwavePages: PageDef[] = [
       { q: "Can I do pelvic floor exercises at home?", a: "Yes, once you have learned to contract the right muscles. A first supervised session helps you avoid using the wrong muscles." },
       { q: "Is pelvic floor therapy painful or risky?", a: "No needles or medicines are involved. Some men feel muscle tiredness at first. Tell the doctor if you have pelvic pain, because over-tight muscles need a different approach." },
       { q: "Can pelvic floor therapy be combined with shockwave therapy?", a: "Yes. They work in different ways, and the clinic may combine them in selected men after assessment." },
+      { q: "How much does pelvic floor therapy cost?", a: `At UZ Clinic Antalya, a pelvic floor therapy session is ${priceText("pelvicFloor")}. The number of sessions depends on your plan. ${PRICE_NOTE}` },
     ],
     sources: ["eau2026"],
     related: ["/shockwave-therapy-ed", "/diabetes-erectile-dysfunction", "/venous-leak", "/penile-rehabilitation", "/erectile-dysfunction-after-prostate-surgery", "/erectile-dysfunction-assessment"],

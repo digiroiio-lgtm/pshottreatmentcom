@@ -91,3 +91,14 @@ GSC 23 Nov–22 Dec 2026: the Danish Doppler page had 326 impressions at positio
 | umbilical cord exosomes ED, are exosomes from embryos | /exosome-therapy-erectile-dysfunction, /exosome-therapy-turkey | Source section (lab-produced from donated umbilical cord MSCs, cell-free), FAQs |
 | adipose stem cell ED, fat-derived stem cells erectile dysfunction | /stem-cell-therapy-erectile-dysfunction, /stem-cell-treatment-ed-turkey | Adipose-derived source section, PRP/exosome/stem cell source comparison |
 | ed cures for men (Google "People also ask", Dec 2026): fix ED fast, best ED treatment, is ED 100% curable, vitamins/B12, natural Viagra, semi-hard, ED with age/75, partner questions | /ed-cures-for-men (new) | 26 question-led H2s (Dec 2026 update: + "People also search for": main cause, medicine permanently, without side effects, beyond pills, latest treatment, natural drink) with direct answers; skipped off-topic PAA items (e.g. "72 hour rule", "can girls tell") |
+
+## German and Swedish pages (2026-12-24)
+
+GSC Aug–Dec 2026: Germany 48 impressions, all English queries (price, "uz clinic", venous leak, p-shot); Sweden 2 impressions incl. "ultraljud penis blodflöde". Pages opened on user request as a test market.
+
+| Page | English source | Target |
+| --- | --- | --- |
+| /de/priapus-shot | /p-shot | Priapus-Shot Kosten, P-Shot Türkei/Antalya |
+| /de/venoeses-leck | /venous-leak | venöses Leck, venöse Insuffizienz |
+| /sv/doppler-ultraljud-penis | /penile-doppler-ultrasound | ultraljud penis blodflöde |
+| /sv/p-shot | /p-shot | P-Shot / Priapus Shot pris, Turkiet |
