@@ -39,6 +39,7 @@ export const breadcrumbLabels: Record<string, string> = {
   "/dr-niyazi-umut-ozdemir": "Dr. Niyazi Umut Özdemir",
   "/about": "About the clinic",
   "/press": "Press and media",
+  "/medical-disclaimer": "Medical disclaimer",
   "/international-patients": "International patients",
   "/patient-experiences": "Patient experiences",
   "/price": "P-Shot price",

@@ -131,7 +131,7 @@ for (const [from, html] of pageHtml) {
   }
 }
 for (const [to, sources] of inbound) {
-  if (["/", "/privacy", "/editorial-policy", "/evidence-methodology"].includes(to)) continue;
+  if (["/", "/privacy", "/editorial-policy", "/evidence-methodology", "/medical-disclaimer"].includes(to)) continue;
   if (sources.size < 3) fail(`${to} has only ${sources.size} inbound internal links from page content (want 3 or more)`);
 }
 
