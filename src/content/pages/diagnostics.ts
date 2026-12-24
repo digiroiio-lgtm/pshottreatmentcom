@@ -77,7 +77,7 @@ export const diagnosticPages: PageDef[] = [
     blocks: [
       {
         type: "steps",
-        heading: "What the test involves",
+        heading: "How is a penile Doppler ultrasound done? Procedure step by step",
         id: "procedure",
         steps: [
           { title: "Preparation", text: "The doctor reviews your history and explains the test. You are told whether to adjust any medicines." },
@@ -125,7 +125,7 @@ export const diagnosticPages: PageDef[] = [
       { q: "Can I send an old Doppler report?", a: "Yes. Send it with your case, and the doctor will review it." },
     ],
     sources: ["eau2026", "aua2018"],
-    related: ["/penile-doppler-antalya", "/vasculogenic-erectile-dysfunction", "/venous-leak", "/shockwave-therapy-ed", "/erectile-dysfunction-assessment", "/edswt", "/ed-glossary"],
+    related: ["/peyronies-disease", "/penile-doppler-antalya", "/vasculogenic-erectile-dysfunction", "/venous-leak", "/shockwave-therapy-ed", "/erectile-dysfunction-assessment", "/edswt", "/ed-glossary"],
   },
   {
     path: "/penile-doppler-antalya",

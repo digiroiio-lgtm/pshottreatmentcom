@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import type { LocalizedPage } from "@/content/localized";
+import { localizedPages, type LocalizedPage } from "@/content/localized";
 import { getPage } from "@/content";
 import { clinicPhotos } from "@/content/images";
 import { CLINIC, DOCTOR } from "@/lib/clinic";
@@ -62,6 +62,7 @@ function schema(page: LocalizedPage) {
 export default function LocalizedPageView({ page }: { page: LocalizedPage }) {
   const english = getPage(page.enPath);
   const related = (english?.related ?? []).slice(0, 4).map((p) => getPage(p)).filter(Boolean);
+  const siblings = localizedPages.filter((p) => p.lang === page.lang && p.path !== page.path);
   return (
     <div lang={page.lang} data-page-kind="localized" className="pb-20">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema(page)).replace(/</g, "\\u003c") }} />
@@ -82,7 +83,7 @@ export default function LocalizedPageView({ page }: { page: LocalizedPage }) {
         <p className="text-sm text-slate-600 mt-4">{page.ui.confidential}</p>
         <p className="text-sm text-slate-600 mt-2">
           {page.ui.englishVersion}{" "}
-          <Link href={page.enPath} hrefLang="en" className="font-semibold text-teal-800 underline underline-offset-2">{page.ui.englishLink}</Link>
+          <Link href={page.enPath} hrefLang="en" className="font-semibold text-teal-800 underline underline-offset-2">{page.englishLink ?? page.ui.englishLink}</Link>
         </p>
       </header>
 
@@ -134,7 +135,7 @@ export default function LocalizedPageView({ page }: { page: LocalizedPage }) {
         </div>
 
         <section aria-labelledby="faq-heading" data-faq>
-          <h2 id="faq-heading" className="text-2xl font-bold text-heading mb-4">{page.ui.faq}</h2>
+          <h2 id="faq-heading" className="text-2xl font-bold text-heading mb-4">{page.faqHeading ?? page.ui.faq}</h2>
           <div className="space-y-4">
             {page.faqs.map((item) => (
               <div key={item.q} className="rounded-xl border border-slate-200 bg-surface p-5">
@@ -153,6 +154,17 @@ export default function LocalizedPageView({ page }: { page: LocalizedPage }) {
             <ul className="grid sm:grid-cols-2 gap-3">
               {related.map((p) => (
                 <li key={p!.path}><Link href={p!.path} hrefLang="en" className="block rounded-xl border border-slate-200 bg-surface p-4 font-semibold text-slate-900 hover:border-teal-600">{p!.h1} →</Link></li>
+              ))}
+            </ul>
+          </section>
+        )}
+
+        {siblings.length > 0 && (
+          <section aria-labelledby="more-lang-heading">
+            <h2 id="more-lang-heading" className="text-xl font-bold text-heading mb-4">{page.ui.moreInLanguage}</h2>
+            <ul className="grid sm:grid-cols-2 gap-3">
+              {siblings.map((p) => (
+                <li key={p.path}><Link href={p.path} hrefLang={p.lang} className="block rounded-xl border border-teal-700/40 bg-surface p-4 font-semibold text-slate-900 hover:border-teal-600">{p.h1} →</Link></li>
               ))}
             </ul>
           </section>

@@ -27,6 +27,9 @@ export type LocalizedPage = {
   sections: LocalizedSection[];
   faqs: FaqItem[];
   sources: string[];
+  /** Per-page overrides of the shared language UI text. */
+  faqHeading?: string;
+  englishLink?: string;
   whatsappMessage: string;
   modified: string;
   ui: {
@@ -44,6 +47,8 @@ export type LocalizedPage = {
     doctorText: string;
     disclaimer: string;
     related: string;
+    /** Heading of the list of other pages in the same language. */
+    moreInLanguage: string;
   };
 };
 
@@ -65,6 +70,7 @@ const nlUi: LocalizedPage["ui"] = {
   doctorText: "Uroloog en urologisch chirurg in Antalya, oprichter van UZ Clinic. Opleiding geneeskunde aan de Ege Universiteit en registratie als uroloog bij de Turkse Vereniging voor Urologie. Focus: erectiestoornissen, penile revalidatie en mannelijke seksuele gezondheid.",
   disclaimer: "Deze pagina geeft algemene informatie en stelt geen diagnose. Geschiktheid en verwacht resultaat verschillen per patiënt en worden pas na medische beoordeling bepaald. Zoek dringend medische hulp bij pijn op de borst, plotselinge neurologische klachten, letsel aan de penis of een erectie die langer dan vier uur duurt.",
   related: "Meer informatie (Engels)",
+  moreInLanguage: "Meer in het Nederlands",
 };
 
 const daUi: LocalizedPage["ui"] = {
@@ -82,6 +88,7 @@ const daUi: LocalizedPage["ui"] = {
   doctorText: "Urolog og urologisk kirurg i Antalya og grundlægger af UZ Clinic. Medicinsk uddannelse fra Ege Universitet og speciallæge i urologi godkendt af Det Tyrkiske Urologiske Selskab. Fokus: rejsningsproblemer, penil rehabilitering og mænds seksuelle sundhed.",
   disclaimer: "Denne side giver generel information og stiller ikke en diagnose. Egnethed og forventet udbytte varierer og afgøres først efter en lægelig vurdering. Søg akut lægehjælp ved brystsmerter, pludselige neurologiske symptomer, skade på penis eller en rejsning, der varer mere end fire timer.",
   related: "Læs mere (på engelsk)",
+  moreInLanguage: "Flere sider på dansk",
 };
 
 const pshotEur = eur(itemPrice("pshot", "EUR"));
@@ -185,14 +192,14 @@ export const localizedPages: LocalizedPage[] = [
     lang: "da",
     path: "/da/penil-doppler-ultralyd",
     enPath: "/penile-doppler-ultrasound",
-    metaTitle: "Penil Doppler-ultralyd ved rejsningsproblemer | Antalya",
-    description: `Penil Doppler-ultralyd måler blodgennemstrømningen i penis ved rejsningsproblemer. Hvad scanningen viser, risici og pris i Antalya (${dopplerEur}).`,
-    h1: "Penil Doppler-ultralyd ved rejsningsproblemer",
+    metaTitle: "Ultralydsscanning af penis (Doppler) ved rejsningsproblemer",
+    description: `Doppler-scanning ved rejsningsproblemer: ultralyd undersøger blodflow og blodtilførsel til penis. Sådan foregår det, gør det ondt, og pris (${dopplerEur}).`,
+    h1: "Ultralydsscanning af penis (Doppler) ved rejsningsproblemer",
     breadcrumb: "Penil Doppler-ultralyd",
     eyebrow: "Undersøgelse, guide på dansk",
     evidenceLabel: "Etableret undersøgelse",
     answer: {
-      q: "Hvad er en penil Doppler-ultralydsscanning?",
+      q: "Hvad er en Doppler-ultralydsscanning af penis?",
       a: "En penil Doppler-ultralyd (duplex-scanning) måler, hvordan blodet strømmer ind i og ud af penis. Den hjælper urologen med at afgøre, om rejsningsproblemer skyldes nedsat blodtilførsel i arterierne eller et venøst læk, og det kan påvirke, hvilke behandlinger der er relevante. Scanningen bruges hos udvalgte mænd, ikke hos alle, og den behandler ikke i sig selv rejsningsproblemer.",
     },
     takeaways: [
@@ -209,6 +216,14 @@ export const localizedPages: LocalizedPage[] = [
           { title: "Fremkaldt rejsning", text: "Som regel injiceres en lille dosis karudvidende medicin i penis for at fremkalde en rejsning." },
           { title: "Scanning", text: "En ultralydsprobe måler blodets hastighed i penis' arterier og vurderer, om blodet holdes tilbage." },
           { title: "Fortolkning", text: "Urologen vurderer resultaterne sammen med din sygehistorie og undersøgelse." },
+        ],
+      },
+      {
+        heading: "Undersøgelse af blodtilførsel og blodflow til penis",
+        id: "blodflow",
+        paragraphs: [
+          "Ved rejsningsproblemer er Doppler-ultralyd den mest brugte undersøgelse af blodtilførslen til penis. Scanningen måler blodflowet i arterierne, når blodet strømmer ind, og viser, om blodet holdes tilbage under rejsningen. Det hjælper med at skelne mellem et problem med tilførslen (arterierne) og et venøst læk, hvor blodet løber for hurtigt ud igen.",
+          "Ultralyden kan samtidig vise forkalkninger eller en plaque i penis, som ses ved Peyronies sygdom (skæv penis).",
         ],
       },
       {
@@ -249,13 +264,173 @@ export const localizedPages: LocalizedPage[] = [
     ],
     faqs: [
       { q: "Gør en penil Doppler-scanning ondt?", a: "Injektionen kan give et kort ubehag. Selve scanningen gør ikke ondt. Oplevelsen varierer." },
+      { q: "Kan ultralyd vise en plaque i penis?", a: "Ja. Ultralyd kan vise en plaque eller forkalkning i penis, som ved Peyronies sygdom, og samtidig måle blodflowet, hvis der også er rejsningsproblemer." },
       { q: "Hvad koster en penil Doppler-ultralyd i Antalya?", a: `En penil Doppler-ultralyd koster ${dopplerEur} hos UZ Clinic Antalya. Med en omfattende blodprøve koster pakken ${bloodDopplerEur}.` },
       { q: "Har jeg brug for en Doppler-scanning før behandling?", a: "Ikke altid. Scanningen er mest nyttig, når der mistænkes et problem med blodgennemstrømningen eller før visse behandlinger. Urologen afgør det." },
       { q: "Kan jeg sende en gammel Doppler-rapport?", a: "Ja. Send den med din sag, så vurderer urologen, om den er tilstrækkelig, eller om en ny scanning vil give mere information." },
       { q: "Taler klinikken dansk?", a: "Kommunikation foregår på engelsk eller tyrkisk. Du kan sende dine spørgsmål på engelsk via WhatsApp eller formularen." },
     ],
     sources: ["eau2026", "aua2018"],
+    faqHeading: "Ofte stillede spørgsmål om ultralydsscanning af penis",
     whatsappMessage: "Hello, I found you via the Danish page and I am interested in a penile Doppler ultrasound. I would like a confidential assessment.",
+    modified: DATE,
+    ui: daUi,
+  },
+  {
+    lang: "da",
+    path: "/da/peyronies-sygdom",
+    enPath: "/peyronies-disease",
+    metaTitle: "Peyronies sygdom (skæv penis): årsager og behandling",
+    description: "Peyronies sygdom giver en plaque og en skæv penis, nogle gange smerter eller rejsningsproblemer. Faser, ultralyd og behandlingsmuligheder hos en urolog.",
+    h1: "Peyronies sygdom (skæv penis): årsager, undersøgelse og behandling",
+    breadcrumb: "Peyronies sygdom",
+    eyebrow: "Sygdom, guide på dansk",
+    evidenceLabel: "Individuel behandling",
+    answer: {
+      q: "Hvad er Peyronies sygdom?",
+      a: "Peyronies sygdom er en tilstand, hvor der dannes arvæv, en såkaldt plaque, i den stramme hinde omkring svamplegemerne i penis. Det kan give en skæv eller krum penis under rejsning, en knude, en indsnævring eller forkortelse, smerter i den tidlige fase og nogle gange rejsningsproblemer. Sygdommen har typisk en aktiv fase og derefter en stabil fase. En urolog stiller diagnosen ud fra sygehistorie, undersøgelse og ofte ultralyd, og behandlingen afhænger af fasen, og af hvor meget krumningen generer.",
+    },
+    takeaways: [
+      "En plaque i penis giver krumningen. Det er ikke kræft og ikke smitsomt.",
+      "Behandlingen afhænger af fasen: aktiv (krumningen ændrer sig, smerter) eller stabil (uændret i ca. 3 måneder eller mere).",
+      "Operation overvejes kun i den stabile fase. Tabletter og kosttilskud som E-vitamin anbefales ikke til at rette penis ud.",
+    ],
+    sections: [
+      {
+        heading: "Hvad er symptomerne på Peyronies sygdom?",
+        id: "symptomer",
+        bullets: [
+          "En krum eller skæv penis under rejsning, opad, nedad eller til siden.",
+          "En hård knude eller streng, som kan mærkes under huden (plaque i penis).",
+          "Smerter ved rejsning, især i den tidlige, aktive fase.",
+          "En timeglasform, indsnævring eller kortere penis.",
+          "Besvær med samleje eller rejsningsproblemer.",
+        ],
+      },
+      {
+        heading: "Aktiv og stabil fase: derfor betyder timingen noget",
+        id: "faser",
+        paragraphs: [
+          "I den aktive fase kan krumningen stadig ændre sig, og rejsninger kan gøre ondt. Den varer ofte omkring 6 til 18 måneder. Her handler behandlingen om smerter og kontrol, og der opereres ikke.",
+          "I den stabile fase har krumningen og smerterne været uændrede i ca. 3 måneder eller mere. Først da kan urologen planlægge en endelig behandling, også operation, hvis det er nødvendigt.",
+        ],
+      },
+      {
+        heading: "Hvordan undersøges Peyronies sygdom?",
+        id: "undersoegelse",
+        paragraphs: [
+          "Diagnosen stilles ud fra sygehistorien og en undersøgelse af penis. Billeder af den rejste penis taget derhjemme hjælper urologen med at måle krumningen. En ultralydsscanning, nogle gange en Doppler-ultralyd efter en injektion, der giver rejsning, kan vise plaquen, måle krumningen og undersøge blodflowet. Det er vigtigt, hvis operation eller en penisprotese overvejes.",
+        ],
+      },
+      {
+        heading: "Hvilke behandlinger findes der for Peyronies sygdom?",
+        id: "behandling",
+        bullets: [
+          "Kontrol og smertebehandling i den aktive fase. En let krumning, der ikke generer samlejet, kræver ofte ingen behandling.",
+          "Trækbehandling: en strækanordning, der bæres dagligt i måneder, kan hos nogle mænd mindske krumningen lidt eller begrænse forkortelse.",
+          "Injektioner i plaquen kan mindske krumningen hos udvalgte mænd i den stabile fase. Hvilke midler der kan bruges, varierer fra land til land.",
+          "Lavintensiv shockwave-behandling kan lindre smerter i den aktive fase, men anbefales ikke til at rette krumningen ud.",
+          "Operation i den stabile fase: penis rettes ud ved at afkorte den lange side (plikation) eller forlænge den korte side med et graft.",
+          "Penisprotese med udretning, hvis der også er rejsningsproblemer, som ikke kan behandles på anden måde.",
+        ],
+      },
+      {
+        heading: "Hvad anbefales ikke?",
+        id: "anbefales-ikke",
+        paragraphs: [
+          "Tabletter som E-vitamin, kaliumaminobenzoat eller tamoxifen anbefales ikke til behandling af krumningen, og PRP og andre regenerative injektioner mod Peyronies sygdom er stadig eksperimentelle. Vær forsigtig med klinikker, der lover en lige penis uden operation.",
+        ],
+      },
+      {
+        heading: "Behandling i Antalya: sådan foregår det fra Danmark",
+        id: "rejse",
+        bullets: [
+          "Start med en fortrolig vurdering på afstand: send din historik og, hvis du har det godt med det, en beskrivelse af krumningen.",
+          "Urologen vurderer, hvilken fase du er i, og hvilke behandlinger der passer, før du rejser.",
+          "Klinikken ligger i Kanyon Plaza, Bülent Ecevit Boulevard, Muratpaşa, Antalya. Der er også en samarbejdende klinik i Istanbul.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Kan Peyronies sygdom gå væk af sig selv?", a: "Smerterne aftager ofte, og nogle få mænd oplever en vis bedring, men krumningen forbliver som regel den samme eller bliver værre i den aktive fase. De fleste, der er generet af krumningen, har brug for behandling, når den er stabil." },
+      { q: "Er Peyronies sygdom kræft?", a: "Nej. Plaquen er arvæv og ikke kræft, og sygdommen smitter ikke. En ny knude bør dog altid undersøges af en læge." },
+      { q: "Hvornår kan man operere for skæv penis?", a: "Operation overvejes normalt først, når krumningen og smerterne har været stabile i ca. 3 måneder eller mere, typisk mindst et år efter de første symptomer." },
+      { q: "Retter shockwave-behandling penis ud?", a: "Nej. Lavintensiv shockwave kan hjælpe på smerter i den aktive fase, men anbefales ikke til at mindske krumningen." },
+      { q: "Taler klinikken dansk?", a: "Kommunikation foregår på engelsk eller tyrkisk. Du kan sende dine spørgsmål på engelsk via WhatsApp eller formularen." },
+    ],
+    sources: ["eau2026"],
+    faqHeading: "Ofte stillede spørgsmål om Peyronies sygdom",
+    englishLink: "Peyronie's disease: causes, diagnosis and treatment",
+    whatsappMessage: "Hello, I found you via the Danish page and I am interested in Peyronie's disease treatment. I would like a confidential assessment.",
+    modified: DATE,
+    ui: daUi,
+  },
+  {
+    lang: "da",
+    path: "/da/rejsning-efter-prostataoperation",
+    enPath: "/erectile-dysfunction-after-prostate-surgery",
+    metaTitle: "Rejsning efter prostataoperation: genoptræning og behandling",
+    description: "Rejsningsproblemer efter prostataoperation er almindelige. Hvad bedringen afhænger af, hvor lang tid det tager, og hvilke behandlinger en urolog kan tilbyde.",
+    h1: "Rejsningsproblemer efter prostataoperation",
+    breadcrumb: "Efter prostataoperation",
+    eyebrow: "Efter operation, guide på dansk",
+    evidenceLabel: "Etableret behandling",
+    answer: {
+      q: "Er rejsningsproblemer almindelige efter en prostataoperation?",
+      a: "Ja. En radikal prostatektomi kan påvirke de nerver og blodkar, der styrer rejsningen, også ved nervebesparende operation. Bedringen afhænger af rejsningsevnen før operationen, alder, operationen selv og tid, og den kan tage mange måneder, ofte op til to år. En plan for genoptræning hos en urolog kan give struktur, men resultatet kan ikke garanteres.",
+    },
+    takeaways: [
+      "Nerverne kan være mange måneder om at komme sig.",
+      "Tidlig og struktureret genoptræning er almindelig og tilpasses af lægen.",
+      "PRP er ikke dokumenteret godt nok til at erstatte den anbefalede behandling.",
+    ],
+    sections: [
+      {
+        heading: "Hvorfor er bedringen forskellig fra mand til mand?",
+        id: "hvorfor",
+        bullets: [
+          "Rejsningsevne før operationen, alder og hjerte-kar-sundhed har betydning.",
+          "Om en eller begge nervestrenge kunne skånes betyder noget, men nervebesparende operation garanterer ikke bevarede rejsninger.",
+          "Manglende spontane rejsninger i starten siger ikke i sig selv noget om det endelige resultat.",
+        ],
+      },
+      {
+        heading: "Genoptræning og behandling efter prostataoperation",
+        id: "behandling",
+        bullets: [
+          "PDE5-tabletter (som sildenafil eller tadalafil) kan bruges tidligt hos nogle mænd, hvis det er relevant.",
+          "Vakuumpumpe kan støtte blodtilførslen og vævet i penis.",
+          "Injektioner i penis giver rejsning og kan bruges, når tabletter ikke er nok.",
+          "Penisprotese er en operation, der kan overvejes, hvis andre behandlinger ikke virker.",
+        ],
+      },
+      {
+        heading: "Hvor passer shockwave og PRP ind?",
+        id: "regenerativ",
+        paragraphs: [
+          "Små studier har undersøgt genopbyggende behandlinger efter prostatektomi, men dokumentationen er ikke stærk nok til at kalde PRP nervegenopbygning eller en sikker vej til bedring. Den europæiske urologforening (EAU) anbefaler i sin retningslinje fra 2026 kun PRP ved rejsningsproblemer i forbindelse med kliniske forsøg.",
+        ],
+      },
+      {
+        heading: "Vurdering i Antalya: sådan foregår det fra Danmark",
+        id: "rejse",
+        bullets: [
+          "Send oplysninger om operationen, hvad du har prøvet, og eventuelle rapporter for en fortrolig vurdering på afstand.",
+          "Urologen vurderer, om en plan for genoptræning, en Doppler-ultralyd eller en anden behandling er relevant.",
+          "Klinikken ligger i Kanyon Plaza, Bülent Ecevit Boulevard, Muratpaşa, Antalya.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Kommer rejsningen tilbage efter prostataoperation?", a: "Det er forskelligt. Mange mænd får en vis rejsningsevne tilbage med tiden, men resultatet kan ikke forudsiges eller garanteres." },
+      { q: "Hvor lang tid tager det at få rejsning efter prostataoperation?", a: "Nerverne kan være mange måneder om at komme sig, ofte op til to år. Tidlig genoptræning bruges for at holde vævet i penis sundt i mellemtiden." },
+      { q: "Hvornår skal genoptræningen starte?", a: "Tidspunktet tilpasses den enkelte. Spørg din kirurg eller urolog, og send dine oplysninger til klinikken, hvis du vil have en second opinion." },
+      { q: "Taler klinikken dansk?", a: "Kommunikation foregår på engelsk eller tyrkisk. Du kan sende dine spørgsmål på engelsk via WhatsApp eller formularen." },
+    ],
+    sources: ["eau2026", "aua2018"],
+    faqHeading: "Ofte stillede spørgsmål om rejsning efter prostataoperation",
+    englishLink: "Erectile dysfunction after prostate surgery",
+    whatsappMessage: "Hello, I found you via the Danish page and I am interested in ED rehabilitation after prostate surgery. I would like a confidential assessment.",
     modified: DATE,
     ui: daUi,
   },
@@ -281,4 +456,11 @@ export const languageLinks: Record<string, { lang: Lang; label: string; path: st
   "/penile-doppler-ultrasound": [{ lang: "da", label: "Læs denne guide på dansk", path: "/da/penil-doppler-ultralyd" }],
   "/penile-doppler-antalya": [{ lang: "da", label: "Penil Doppler-ultralyd i Antalya (dansk)", path: "/da/penil-doppler-ultralyd" }],
   "/venous-leak": [{ lang: "da", label: "Penil Doppler-ultralyd (dansk)", path: "/da/penil-doppler-ultralyd" }],
+  "/peyronies-disease": [{ lang: "da", label: "Læs denne guide på dansk", path: "/da/peyronies-sygdom" }],
+  "/penile-implant": [
+    { lang: "da", label: "Peyronies sygdom (dansk)", path: "/da/peyronies-sygdom" },
+    { lang: "da", label: "Rejsning efter prostataoperation (dansk)", path: "/da/rejsning-efter-prostataoperation" },
+  ],
+  "/erectile-dysfunction-after-prostate-surgery": [{ lang: "da", label: "Læs denne guide på dansk", path: "/da/rejsning-efter-prostataoperation" }],
+  "/penile-rehabilitation": [{ lang: "da", label: "Rejsning efter prostataoperation (dansk)", path: "/da/rejsning-efter-prostataoperation" }],
 };

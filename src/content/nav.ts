@@ -7,6 +7,7 @@ export const navGroups = [
       ["/venous-leak", "Venous Leak"],
       ["/vasculogenic-erectile-dysfunction", "Vasculogenic ED"],
       ["/erectile-dysfunction-after-prostate-surgery", "Post-Prostate Surgery ED"],
+      ["/peyronies-disease", "Peyronie's Disease"],
     ],
   },
   {

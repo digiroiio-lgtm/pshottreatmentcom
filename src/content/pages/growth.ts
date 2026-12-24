@@ -1174,6 +1174,6 @@ export const growthPages: PageDef[] = [
       { type: "doctor" },
     ],
     sources: ["eau2026", "aua2018", "masterson2023", "panunzio2024"],
-    related: ["/ed-questions", "/erectile-dysfunction-treatment-turkey", "/international-patients", "/price", "/choose-an-ed-clinic-abroad", "/p-shot-turkey"],
+    related: ["/peyronies-disease", "/ed-questions", "/erectile-dysfunction-treatment-turkey", "/international-patients", "/price", "/choose-an-ed-clinic-abroad", "/p-shot-turkey"],
   },
 ];
