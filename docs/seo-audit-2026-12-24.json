@@ -6,7 +6,7 @@
   {
    "severity": "info",
    "area": "links",
-   "message": "19 external link(s) could not be reached from this network and are unchecked",
+   "message": "23 external link(s) could not be reached from this network and are unchecked",
    "urls": [
     "https://wa.me/905353998999?text=Hello%2C%20I%20would%20like%20a%20confidential%20assessment%20for%20erectile%20dysfunction.%20I%20am%20interested%20in%20Not%20Sure.",
     "https://www.google.com/maps/search/?api=1&query=Op.+Dr.+Niyazi+Umut+%C3%96zdemir+Kanyon+Plaza+Muratpa%C5%9Fa+Antalya",
@@ -26,7 +26,11 @@
     "https://wa.me/905353998999?text=Hello%2C%20I%20found%20you%20via%20the%20Dutch%20page%20and%20I%20am%20interested%20in%20P-Shot.%20I%20would%20like%20a%20confidential%20assessment.",
     "https://wa.me/905353998999?text=Hello%2C%20I%20found%20you%20via%20the%20Danish%20page%20and%20I%20am%20interested%20in%20a%20penile%20Doppler%20ultrasound.%20I%20would%20like%20a%20confidential%20assessment.",
     "https://wa.me/905353998999?text=Hello%2C%20I%20found%20you%20via%20the%20Danish%20page%20and%20I%20am%20interested%20in%20Peyronie's%20disease%20treatment.%20I%20would%20like%20a%20confidential%20assessment.",
-    "https://wa.me/905353998999?text=Hello%2C%20I%20found%20you%20via%20the%20Danish%20page%20and%20I%20am%20interested%20in%20ED%20rehabilitation%20after%20prostate%20surgery.%20I%20would%20like%20a%20confidential%20assessment."
+    "https://wa.me/905353998999?text=Hello%2C%20I%20found%20you%20via%20the%20Danish%20page%20and%20I%20am%20interested%20in%20ED%20rehabilitation%20after%20prostate%20surgery.%20I%20would%20like%20a%20confidential%20assessment.",
+    "https://wa.me/905353998999?text=Hello%2C%20I%20found%20you%20via%20the%20German%20page%20and%20I%20am%20interested%20in%20P-Shot.%20I%20would%20like%20a%20confidential%20assessment.",
+    "https://wa.me/905353998999?text=Hello%2C%20I%20found%20you%20via%20the%20German%20page%20and%20I%20am%20interested%20in%20venous%20leak%20assessment.%20I%20would%20like%20a%20confidential%20assessment.",
+    "https://wa.me/905353998999?text=Hello%2C%20I%20found%20you%20via%20the%20Swedish%20page%20and%20I%20am%20interested%20in%20a%20penile%20Doppler%20ultrasound.%20I%20would%20like%20a%20confidential%20assessment.",
+    "https://wa.me/905353998999?text=Hello%2C%20I%20found%20you%20via%20the%20Swedish%20page%20and%20I%20am%20interested%20in%20P-Shot.%20I%20would%20like%20a%20confidential%20assessment."
    ]
   }
  ],
@@ -274,7 +278,11 @@
     "/nl/priapus-shot",
     "/da/penil-doppler-ultralyd",
     "/da/peyronies-sygdom",
-    "/da/rejsning-efter-prostataoperation"
+    "/da/rejsning-efter-prostataoperation",
+    "/de/priapus-shot",
+    "/de/venoeses-leck",
+    "/sv/doppler-ultraljud-penis",
+    "/sv/p-shot"
    ]
   },
   {
@@ -404,7 +412,11 @@
     "/nl/priapus-shot",
     "/da/penil-doppler-ultralyd",
     "/da/peyronies-sygdom",
-    "/da/rejsning-efter-prostataoperation"
+    "/da/rejsning-efter-prostataoperation",
+    "/de/priapus-shot",
+    "/de/venoeses-leck",
+    "/sv/doppler-ultraljud-penis",
+    "/sv/p-shot"
    ]
   },
   {
@@ -452,7 +464,9 @@
     "/ed-treatment-turkey-questions",
     "/nl/priapus-shot",
     "/da/penil-doppler-ultralyd",
-    "/da/rejsning-efter-prostataoperation"
+    "/da/rejsning-efter-prostataoperation",
+    "/de/venoeses-leck",
+    "/sv/doppler-ultraljud-penis"
    ]
   },
   {
@@ -470,7 +484,8 @@
     "/price",
     "/side-effects",
     "/p-shot-vs-viagra",
-    "/p-shot-vs-penile-injections"
+    "/p-shot-vs-penile-injections",
+    "/sv/p-shot"
    ]
   },
   {
@@ -507,7 +522,9 @@
     "/p-shot-vs-penile-injections",
     "/ed-evidence-tracker",
     "/ed-treatment-turkey-questions",
-    "/nl/priapus-shot"
+    "/nl/priapus-shot",
+    "/de/priapus-shot",
+    "/sv/p-shot"
    ]
   },
   {
@@ -634,6 +651,42 @@
    "detail": "ENOTFOUND",
    "sources": [
     "/da/rejsning-efter-prostataoperation"
+   ]
+  },
+  {
+   "href": "https://wa.me/905353998999?text=Hello%2C%20I%20found%20you%20via%20the%20German%20page%20and%20I%20am%20interested%20in%20P-Shot.%20I%20would%20like%20a%20confidential%20assessment.",
+   "status": 0,
+   "state": "unchecked",
+   "detail": "ENOTFOUND",
+   "sources": [
+    "/de/priapus-shot"
+   ]
+  },
+  {
+   "href": "https://wa.me/905353998999?text=Hello%2C%20I%20found%20you%20via%20the%20German%20page%20and%20I%20am%20interested%20in%20venous%20leak%20assessment.%20I%20would%20like%20a%20confidential%20assessment.",
+   "status": 0,
+   "state": "unchecked",
+   "detail": "ENOTFOUND",
+   "sources": [
+    "/de/venoeses-leck"
+   ]
+  },
+  {
+   "href": "https://wa.me/905353998999?text=Hello%2C%20I%20found%20you%20via%20the%20Swedish%20page%20and%20I%20am%20interested%20in%20a%20penile%20Doppler%20ultrasound.%20I%20would%20like%20a%20confidential%20assessment.",
+   "status": 0,
+   "state": "unchecked",
+   "detail": "ENOTFOUND",
+   "sources": [
+    "/sv/doppler-ultraljud-penis"
+   ]
+  },
+  {
+   "href": "https://wa.me/905353998999?text=Hello%2C%20I%20found%20you%20via%20the%20Swedish%20page%20and%20I%20am%20interested%20in%20P-Shot.%20I%20would%20like%20a%20confidential%20assessment.",
+   "status": 0,
+   "state": "unchecked",
+   "detail": "ENOTFOUND",
+   "sources": [
+    "/sv/p-shot"
    ]
   }
  ],
@@ -3522,7 +3575,7 @@
     "h1": [
      "P-Shot (Priapus Shot): PRP Treatment for Erectile Dysfunction"
     ],
-    "words": 2184
+    "words": 2193
    },
    "schema": [
     {
@@ -4091,7 +4144,7 @@
     "h1": [
      "P-Shot in Turkey: Information for International Patients"
     ],
-    "words": 1249
+    "words": 1258
    },
    "schema": [
     {
@@ -4568,7 +4621,7 @@
     "h1": [
      "P-Shot at UZ Clinic Antalya"
     ],
-    "words": 1136
+    "words": 1144
    },
    "schema": [
     {
@@ -6052,7 +6105,7 @@
     "h1": [
      "Pelvic Floor Therapy for Erectile Dysfunction"
     ],
-    "words": 1085
+    "words": 1142
    },
    "schema": [
     {
@@ -6414,6 +6467,14 @@
        "acceptedAnswer": {
         "@type": "Answer",
         "text": "Yes. They work in different ways, and the clinic may combine them in selected men after assessment."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "How much does pelvic floor therapy cost?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "At UZ Clinic Antalya, a pelvic floor therapy session is £110 (about €135 / $145). The number of sessions depends on your plan. Euro and dollar amounts use fixed reference exchange rates from 22 November 2026, not live rates. Your written treatment plan confirms the total before you book."
        }
       }
      ]
@@ -9916,7 +9977,7 @@
     "h1": [
      "Venous Leak (Venogenic ED): Symptoms, Diagnosis and Treatment"
     ],
-    "words": 1499
+    "words": 1508
    },
    "schema": [
     {
@@ -12760,7 +12821,7 @@
     "h1": [
      "Penile Doppler Ultrasound for Erectile Dysfunction"
     ],
-    "words": 1169
+    "words": 1178
    },
    "schema": [
     {
@@ -13202,7 +13263,7 @@
     "h1": [
      "Penile Doppler Ultrasound in Antalya"
     ],
-    "words": 1405
+    "words": 1411
    },
    "schema": [
     {
@@ -17320,7 +17381,7 @@
     "h1": [
      "P-Shot Price UK vs Turkey: Cost in GBP"
     ],
-    "words": 1419
+    "words": 1425
    },
    "schema": [
     {
@@ -28627,6 +28688,1278 @@
        "acceptedAnswer": {
         "@type": "Answer",
         "text": "Kommunikation foregår på engelsk eller tyrkisk. Du kan sende dine spørgsmål på engelsk via WhatsApp eller formularen."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/de/priapus-shot",
+   "status": 200,
+   "score": 100,
+   "issues": [
+    "unresolved @id reference https://pshottreatment.com/p-shot#webpage"
+   ],
+   "metadata": {
+    "title": "Priapus-Shot (P-Shot) in Antalya: Ablauf, Risiken, Kosten",
+    "description": "Priapus-Shot (P-Shot, Eigenblut-PRP) bei Erektionsstörungen: Ablauf, Risiken, Studienlage und Kosten in Antalya (€360). Beurteilung durch einen Urologen.",
+    "canonical": "https://pshottreatment.com/de/priapus-shot",
+    "robots": "index, follow",
+    "h1": [
+     "Priapus-Shot (P-Shot) in Antalya, Türkei: Ablauf, Risiken und Kosten"
+    ],
+    "words": 984
+   },
+   "schema": [
+    {
+     "@type": [
+      "Organization",
+      "MedicalClinic"
+     ],
+     "@id": "https://pshottreatment.com/#organization",
+     "name": "UZ Clinic Antalya",
+     "alternateName": [
+      "UZ Clinic",
+      "UZ Klinik Antalya",
+      "UZ Clinic Antalya Urology"
+     ],
+     "url": "https://pshottreatment.com/",
+     "description": "A physician-led urology service in Antalya, Turkey, for erectile dysfunction assessment and penile rehabilitation, accepting international patients.",
+     "logo": {
+      "@type": "ImageObject",
+      "url": "https://pshottreatment.com/images/clinic/uz-clinic-logo.png",
+      "width": 180,
+      "height": 180
+     },
+     "image": [
+      {
+       "@type": "ImageObject",
+       "url": "https://pshottreatment.com/images/clinic/uz-clinic-antalya-reception.webp",
+       "caption": "Reception at UZ Clinic Antalya",
+       "width": 980,
+       "height": 980
+      },
+      {
+       "@type": "ImageObject",
+       "url": "https://pshottreatment.com/images/clinic/uz-clinic-antalya-building-kanyon-plaza.webp",
+       "caption": "Kanyon Plaza, Bülent Ecevit Blv., Muratpaşa, Antalya",
+       "width": 209,
+       "height": 278
+      },
+      {
+       "@type": "ImageObject",
+       "url": "https://pshottreatment.com/images/clinic/uz-clinic-antalya-team.webp",
+       "caption": "The UZ Clinic Antalya team",
+       "width": 399,
+       "height": 269
+      }
+     ],
+     "medicalSpecialty": "https://schema.org/Urologic",
+     "isAcceptingNewPatients": true,
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Muratpaşa",
+      "addressRegion": "Antalya",
+      "addressCountry": "TR",
+      "streetAddress": "Fener Mah., Bülent Ecevit Blv., Kanyon Plaza No:23, Kat:4, Daire:7",
+      "postalCode": "07160"
+     },
+     "hasMap": "https://www.google.com/maps/search/?api=1&query=Op.+Dr.+Niyazi+Umut+%C3%96zdemir+Kanyon+Plaza+Muratpa%C5%9Fa+Antalya",
+     "telephone": "+905353998999",
+     "email": "penilerehab@gmail.com",
+     "areaServed": [
+      {
+       "@type": "Country",
+       "name": "Turkey",
+       "alternateName": "Türkiye"
+      },
+      {
+       "@type": "Country",
+       "name": "United Kingdom"
+      },
+      {
+       "@type": "Country",
+       "name": "Ireland"
+      },
+      {
+       "@type": "Country",
+       "name": "United States"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "European Union"
+      }
+     ],
+     "availableLanguage": "English",
+     "availableService": [
+      {
+       "@type": "MedicalTherapy",
+       "name": "P-Shot (platelet-rich plasma injection)",
+       "relevantSpecialty": "https://schema.org/Urologic"
+      },
+      {
+       "@type": "MedicalTherapy",
+       "name": "Low-intensity shockwave therapy (EdSWT / Li-ESWT)",
+       "relevantSpecialty": "https://schema.org/Urologic"
+      },
+      {
+       "@type": "MedicalTherapy",
+       "name": "Stem cell therapy for erectile dysfunction",
+       "relevantSpecialty": "https://schema.org/Urologic"
+      },
+      {
+       "@type": "MedicalTherapy",
+       "name": "Penile rehabilitation",
+       "relevantSpecialty": "https://schema.org/Urologic"
+      }
+     ],
+     "physician": {
+      "@id": "https://pshottreatment.com/#physician"
+     },
+     "knowsAbout": [
+      "Erectile dysfunction",
+      "Penile rehabilitation",
+      "Vasculogenic erectile dysfunction",
+      "Shockwave therapy for erectile dysfunction"
+     ],
+     "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "patient enquiries",
+      "url": "https://wa.me/905353998999",
+      "availableLanguage": [
+       "English"
+      ]
+     }
+    },
+    {
+     "@type": "Physician",
+     "@id": "https://pshottreatment.com/#physician",
+     "name": "Dr. Niyazi Umut Özdemir",
+     "alternateName": [
+      "Op. Dr. Niyazi Umut Özdemir",
+      "Niyazi Umut Özdemir",
+      "Dr. Niyazi Umut Ozdemir"
+     ],
+     "jobTitle": "Urological Surgeon",
+     "url": "https://pshottreatment.com/dr-niyazi-umut-ozdemir",
+     "medicalSpecialty": "https://schema.org/Urologic",
+     "worksFor": {
+      "@id": "https://pshottreatment.com/#organization"
+     },
+     "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Ege University"
+     },
+     "memberOf": [
+      {
+       "@type": "Organization",
+       "name": "Turkish Urological Association"
+      },
+      {
+       "@type": "Organization",
+       "name": "Society of Urological Surgery (Ürolojik Cerrahi Derneği)"
+      },
+      {
+       "@type": "Organization",
+       "name": "European Association of Urology (EAU)"
+      },
+      {
+       "@type": "Organization",
+       "name": "Turkish Andrology Association"
+      },
+      {
+       "@type": "Organization",
+       "name": "Aegean Urological Association (Ege Üroloji Derneği)"
+      },
+      {
+       "@type": "Organization",
+       "name": "Ankara Urologists Association"
+      }
+     ],
+     "hasCredential": {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "Board certification",
+      "recognizedBy": {
+       "@type": "Organization",
+       "name": "Turkish Association of Urology"
+      }
+     },
+     "knowsAbout": [
+      "Erectile dysfunction assessment and treatment planning",
+      "Penile rehabilitation",
+      "Vasculogenic (blood-flow related) erectile dysfunction",
+      "Shockwave therapy, PRP and regenerative approaches"
+     ],
+     "sameAs": [
+      "https://www.doktorsitesi.com/op-dr-niyazi-umut-ozdemir/uroloji/antalya"
+     ],
+     "image": {
+      "@type": "ImageObject",
+      "url": "https://pshottreatment.com/images/clinic/dr-niyazi-umut-ozdemir-urologist-antalya.webp",
+      "caption": "Dr. Niyazi Umut Özdemir, Urological Surgeon"
+     },
+     "workLocation": {
+      "@type": "Place",
+      "address": {
+       "@type": "PostalAddress",
+       "addressLocality": "Muratpaşa",
+       "addressRegion": "Antalya",
+       "addressCountry": "TR"
+      }
+     }
+    },
+    {
+     "@type": "MedicalWebPage",
+     "@id": "https://pshottreatment.com/de/priapus-shot#webpage",
+     "url": "https://pshottreatment.com/de/priapus-shot",
+     "name": "Priapus-Shot (P-Shot) in Antalya: Ablauf, Risiken, Kosten",
+     "description": "Priapus-Shot (P-Shot, Eigenblut-PRP) bei Erektionsstörungen: Ablauf, Risiken, Studienlage und Kosten in Antalya (€360). Beurteilung durch einen Urologen.",
+     "inLanguage": "de",
+     "dateModified": "2026-11-22",
+     "isPartOf": {
+      "@type": "WebSite",
+      "@id": "https://pshottreatment.com/#website",
+      "name": "UZ Clinic Antalya",
+      "url": "https://pshottreatment.com/"
+     },
+     "publisher": {
+      "@id": "https://pshottreatment.com/#organization"
+     },
+     "reviewedBy": {
+      "@id": "https://pshottreatment.com/#physician"
+     },
+     "speakable": {
+      "@type": "SpeakableSpecification",
+      "cssSelector": [
+       "[data-direct-answer]"
+      ]
+     },
+     "breadcrumb": {
+      "@id": "https://pshottreatment.com/de/priapus-shot#breadcrumb"
+     },
+     "translationOfWork": {
+      "@id": "https://pshottreatment.com/p-shot#webpage"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://pshottreatment.com/de/priapus-shot#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Startseite",
+       "item": "https://pshottreatment.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Priapus-Shot",
+       "item": "https://pshottreatment.com/de/priapus-shot"
+      }
+     ]
+    },
+    {
+     "@type": "FAQPage",
+     "@id": "https://pshottreatment.com/de/priapus-shot#faq",
+     "url": "https://pshottreatment.com/de/priapus-shot",
+     "inLanguage": "de",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "Ist der Priapus-Shot bei Erektionsstörungen nachweislich wirksam?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nein. Manche Studien berichten Verbesserungen, andere fanden keinen Unterschied zu Placebo. Die EAU-Leitlinie von 2026 empfiehlt PRP bei Erektionsstörungen nur im Rahmen klinischer Studien."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Was ist der Unterschied zwischen Priapus-Shot, P-Shot und PRP?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Es handelt sich um dieselbe Art von Behandlung. Priapus-Shot und P-Shot sind markenähnliche Namen; medizinisch ist es eine Injektion von plättchenreichem Plasma (PRP) in den Penis."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Tut der Priapus-Shot weh?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Vorher wird örtlich betäubt. Viele Männer spüren ein leichtes Unbehagen, die Erfahrungen sind unterschiedlich."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Vergrößert der Priapus-Shot den Penis?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nein. Es ist keine Behandlung zur Penisvergrößerung, und die Klinik behauptet das auch nicht."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Was kostet ein Priapus-Shot in Antalya?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Der Standard-P-Shot kostet £300 (ca. €360). Der Behandlungsplan bestätigt die Gesamtsumme vor der Buchung."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Spricht die Klinik Deutsch?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Die Kommunikation erfolgt auf Englisch oder Türkisch. Sie können Ihre Fragen auf Englisch per WhatsApp oder über das Formular senden."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/de/venoeses-leck",
+   "status": 200,
+   "score": 100,
+   "issues": [
+    "unresolved @id reference https://pshottreatment.com/venous-leak#webpage"
+   ],
+   "metadata": {
+    "title": "Venöses Leck bei Erektionsstörungen: Symptome, Behandlung",
+    "description": "Venöses Leck (venöse Insuffizienz): Die Erektion lässt schnell nach. Symptome, Diagnose mit Penis-Doppler (€300) und Behandlungsmöglichkeiten.",
+    "canonical": "https://pshottreatment.com/de/venoeses-leck",
+    "robots": "index, follow",
+    "h1": [
+     "Venöses Leck (venogene Erektionsstörung): Symptome, Diagnose und Behandlung"
+    ],
+    "words": 763
+   },
+   "schema": [
+    {
+     "@type": [
+      "Organization",
+      "MedicalClinic"
+     ],
+     "@id": "https://pshottreatment.com/#organization",
+     "name": "UZ Clinic Antalya",
+     "alternateName": [
+      "UZ Clinic",
+      "UZ Klinik Antalya",
+      "UZ Clinic Antalya Urology"
+     ],
+     "url": "https://pshottreatment.com/",
+     "description": "A physician-led urology service in Antalya, Turkey, for erectile dysfunction assessment and penile rehabilitation, accepting international patients.",
+     "logo": {
+      "@type": "ImageObject",
+      "url": "https://pshottreatment.com/images/clinic/uz-clinic-logo.png",
+      "width": 180,
+      "height": 180
+     },
+     "image": [
+      {
+       "@type": "ImageObject",
+       "url": "https://pshottreatment.com/images/clinic/uz-clinic-antalya-reception.webp",
+       "caption": "Reception at UZ Clinic Antalya",
+       "width": 980,
+       "height": 980
+      },
+      {
+       "@type": "ImageObject",
+       "url": "https://pshottreatment.com/images/clinic/uz-clinic-antalya-building-kanyon-plaza.webp",
+       "caption": "Kanyon Plaza, Bülent Ecevit Blv., Muratpaşa, Antalya",
+       "width": 209,
+       "height": 278
+      },
+      {
+       "@type": "ImageObject",
+       "url": "https://pshottreatment.com/images/clinic/uz-clinic-antalya-team.webp",
+       "caption": "The UZ Clinic Antalya team",
+       "width": 399,
+       "height": 269
+      }
+     ],
+     "medicalSpecialty": "https://schema.org/Urologic",
+     "isAcceptingNewPatients": true,
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Muratpaşa",
+      "addressRegion": "Antalya",
+      "addressCountry": "TR",
+      "streetAddress": "Fener Mah., Bülent Ecevit Blv., Kanyon Plaza No:23, Kat:4, Daire:7",
+      "postalCode": "07160"
+     },
+     "hasMap": "https://www.google.com/maps/search/?api=1&query=Op.+Dr.+Niyazi+Umut+%C3%96zdemir+Kanyon+Plaza+Muratpa%C5%9Fa+Antalya",
+     "telephone": "+905353998999",
+     "email": "penilerehab@gmail.com",
+     "areaServed": [
+      {
+       "@type": "Country",
+       "name": "Turkey",
+       "alternateName": "Türkiye"
+      },
+      {
+       "@type": "Country",
+       "name": "United Kingdom"
+      },
+      {
+       "@type": "Country",
+       "name": "Ireland"
+      },
+      {
+       "@type": "Country",
+       "name": "United States"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "European Union"
+      }
+     ],
+     "availableLanguage": "English",
+     "availableService": [
+      {
+       "@type": "MedicalTherapy",
+       "name": "P-Shot (platelet-rich plasma injection)",
+       "relevantSpecialty": "https://schema.org/Urologic"
+      },
+      {
+       "@type": "MedicalTherapy",
+       "name": "Low-intensity shockwave therapy (EdSWT / Li-ESWT)",
+       "relevantSpecialty": "https://schema.org/Urologic"
+      },
+      {
+       "@type": "MedicalTherapy",
+       "name": "Stem cell therapy for erectile dysfunction",
+       "relevantSpecialty": "https://schema.org/Urologic"
+      },
+      {
+       "@type": "MedicalTherapy",
+       "name": "Penile rehabilitation",
+       "relevantSpecialty": "https://schema.org/Urologic"
+      }
+     ],
+     "physician": {
+      "@id": "https://pshottreatment.com/#physician"
+     },
+     "knowsAbout": [
+      "Erectile dysfunction",
+      "Penile rehabilitation",
+      "Vasculogenic erectile dysfunction",
+      "Shockwave therapy for erectile dysfunction"
+     ],
+     "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "patient enquiries",
+      "url": "https://wa.me/905353998999",
+      "availableLanguage": [
+       "English"
+      ]
+     }
+    },
+    {
+     "@type": "Physician",
+     "@id": "https://pshottreatment.com/#physician",
+     "name": "Dr. Niyazi Umut Özdemir",
+     "alternateName": [
+      "Op. Dr. Niyazi Umut Özdemir",
+      "Niyazi Umut Özdemir",
+      "Dr. Niyazi Umut Ozdemir"
+     ],
+     "jobTitle": "Urological Surgeon",
+     "url": "https://pshottreatment.com/dr-niyazi-umut-ozdemir",
+     "medicalSpecialty": "https://schema.org/Urologic",
+     "worksFor": {
+      "@id": "https://pshottreatment.com/#organization"
+     },
+     "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Ege University"
+     },
+     "memberOf": [
+      {
+       "@type": "Organization",
+       "name": "Turkish Urological Association"
+      },
+      {
+       "@type": "Organization",
+       "name": "Society of Urological Surgery (Ürolojik Cerrahi Derneği)"
+      },
+      {
+       "@type": "Organization",
+       "name": "European Association of Urology (EAU)"
+      },
+      {
+       "@type": "Organization",
+       "name": "Turkish Andrology Association"
+      },
+      {
+       "@type": "Organization",
+       "name": "Aegean Urological Association (Ege Üroloji Derneği)"
+      },
+      {
+       "@type": "Organization",
+       "name": "Ankara Urologists Association"
+      }
+     ],
+     "hasCredential": {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "Board certification",
+      "recognizedBy": {
+       "@type": "Organization",
+       "name": "Turkish Association of Urology"
+      }
+     },
+     "knowsAbout": [
+      "Erectile dysfunction assessment and treatment planning",
+      "Penile rehabilitation",
+      "Vasculogenic (blood-flow related) erectile dysfunction",
+      "Shockwave therapy, PRP and regenerative approaches"
+     ],
+     "sameAs": [
+      "https://www.doktorsitesi.com/op-dr-niyazi-umut-ozdemir/uroloji/antalya"
+     ],
+     "image": {
+      "@type": "ImageObject",
+      "url": "https://pshottreatment.com/images/clinic/dr-niyazi-umut-ozdemir-urologist-antalya.webp",
+      "caption": "Dr. Niyazi Umut Özdemir, Urological Surgeon"
+     },
+     "workLocation": {
+      "@type": "Place",
+      "address": {
+       "@type": "PostalAddress",
+       "addressLocality": "Muratpaşa",
+       "addressRegion": "Antalya",
+       "addressCountry": "TR"
+      }
+     }
+    },
+    {
+     "@type": "MedicalWebPage",
+     "@id": "https://pshottreatment.com/de/venoeses-leck#webpage",
+     "url": "https://pshottreatment.com/de/venoeses-leck",
+     "name": "Venöses Leck bei Erektionsstörungen: Symptome, Behandlung",
+     "description": "Venöses Leck (venöse Insuffizienz): Die Erektion lässt schnell nach. Symptome, Diagnose mit Penis-Doppler (€300) und Behandlungsmöglichkeiten.",
+     "inLanguage": "de",
+     "dateModified": "2026-11-22",
+     "isPartOf": {
+      "@type": "WebSite",
+      "@id": "https://pshottreatment.com/#website",
+      "name": "UZ Clinic Antalya",
+      "url": "https://pshottreatment.com/"
+     },
+     "publisher": {
+      "@id": "https://pshottreatment.com/#organization"
+     },
+     "reviewedBy": {
+      "@id": "https://pshottreatment.com/#physician"
+     },
+     "speakable": {
+      "@type": "SpeakableSpecification",
+      "cssSelector": [
+       "[data-direct-answer]"
+      ]
+     },
+     "breadcrumb": {
+      "@id": "https://pshottreatment.com/de/venoeses-leck#breadcrumb"
+     },
+     "translationOfWork": {
+      "@id": "https://pshottreatment.com/venous-leak#webpage"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://pshottreatment.com/de/venoeses-leck#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Startseite",
+       "item": "https://pshottreatment.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Venöses Leck",
+       "item": "https://pshottreatment.com/de/venoeses-leck"
+      }
+     ]
+    },
+    {
+     "@type": "FAQPage",
+     "@id": "https://pshottreatment.com/de/venoeses-leck#faq",
+     "url": "https://pshottreatment.com/de/venoeses-leck",
+     "inLanguage": "de",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "Kann ein venöses Leck plötzlich auftreten?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Die Beschwerden entwickeln sich meist über Monate. Ein plötzlicher Beginn spricht eher für andere Ursachen, etwa Stress, Medikamente oder eine Verletzung, und sollte ärztlich abgeklärt werden."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Kann ein venöses Leck auf natürliche Weise geheilt werden?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kein Naturmittel und kein Nahrungsergänzungsmittel heilt nachweislich ein venöses Leck. Gesunde Gewohnheiten und Beckenbodentraining können die Erektion unterstützen."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Wie wird ein venöses Leck festgestellt?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mit einer Penis-Doppler-Sonographie, meist nach einer Injektion, die eine Erektion auslöst, zusammen mit Vorgeschichte und Untersuchung."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Spricht die Klinik Deutsch?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Die Kommunikation erfolgt auf Englisch oder Türkisch. Sie können Ihre Fragen auf Englisch per WhatsApp oder über das Formular senden."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/sv/doppler-ultraljud-penis",
+   "status": 200,
+   "score": 100,
+   "issues": [
+    "unresolved @id reference https://pshottreatment.com/penile-doppler-ultrasound#webpage"
+   ],
+   "metadata": {
+    "title": "Ultraljud av penis (Doppler): blodflöde vid erektionsproblem",
+    "description": "Doppler-ultraljud av penis mäter blodflödet vid erektionsproblem. Så går undersökningen till, gör det ont och pris i Antalya (€300).",
+    "canonical": "https://pshottreatment.com/sv/doppler-ultraljud-penis",
+    "robots": "index, follow",
+    "h1": [
+     "Ultraljud av penis (Doppler): blodflöde vid erektionsproblem"
+    ],
+    "words": 790
+   },
+   "schema": [
+    {
+     "@type": [
+      "Organization",
+      "MedicalClinic"
+     ],
+     "@id": "https://pshottreatment.com/#organization",
+     "name": "UZ Clinic Antalya",
+     "alternateName": [
+      "UZ Clinic",
+      "UZ Klinik Antalya",
+      "UZ Clinic Antalya Urology"
+     ],
+     "url": "https://pshottreatment.com/",
+     "description": "A physician-led urology service in Antalya, Turkey, for erectile dysfunction assessment and penile rehabilitation, accepting international patients.",
+     "logo": {
+      "@type": "ImageObject",
+      "url": "https://pshottreatment.com/images/clinic/uz-clinic-logo.png",
+      "width": 180,
+      "height": 180
+     },
+     "image": [
+      {
+       "@type": "ImageObject",
+       "url": "https://pshottreatment.com/images/clinic/uz-clinic-antalya-reception.webp",
+       "caption": "Reception at UZ Clinic Antalya",
+       "width": 980,
+       "height": 980
+      },
+      {
+       "@type": "ImageObject",
+       "url": "https://pshottreatment.com/images/clinic/uz-clinic-antalya-building-kanyon-plaza.webp",
+       "caption": "Kanyon Plaza, Bülent Ecevit Blv., Muratpaşa, Antalya",
+       "width": 209,
+       "height": 278
+      },
+      {
+       "@type": "ImageObject",
+       "url": "https://pshottreatment.com/images/clinic/uz-clinic-antalya-team.webp",
+       "caption": "The UZ Clinic Antalya team",
+       "width": 399,
+       "height": 269
+      }
+     ],
+     "medicalSpecialty": "https://schema.org/Urologic",
+     "isAcceptingNewPatients": true,
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Muratpaşa",
+      "addressRegion": "Antalya",
+      "addressCountry": "TR",
+      "streetAddress": "Fener Mah., Bülent Ecevit Blv., Kanyon Plaza No:23, Kat:4, Daire:7",
+      "postalCode": "07160"
+     },
+     "hasMap": "https://www.google.com/maps/search/?api=1&query=Op.+Dr.+Niyazi+Umut+%C3%96zdemir+Kanyon+Plaza+Muratpa%C5%9Fa+Antalya",
+     "telephone": "+905353998999",
+     "email": "penilerehab@gmail.com",
+     "areaServed": [
+      {
+       "@type": "Country",
+       "name": "Turkey",
+       "alternateName": "Türkiye"
+      },
+      {
+       "@type": "Country",
+       "name": "United Kingdom"
+      },
+      {
+       "@type": "Country",
+       "name": "Ireland"
+      },
+      {
+       "@type": "Country",
+       "name": "United States"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "European Union"
+      }
+     ],
+     "availableLanguage": "English",
+     "availableService": [
+      {
+       "@type": "MedicalTherapy",
+       "name": "P-Shot (platelet-rich plasma injection)",
+       "relevantSpecialty": "https://schema.org/Urologic"
+      },
+      {
+       "@type": "MedicalTherapy",
+       "name": "Low-intensity shockwave therapy (EdSWT / Li-ESWT)",
+       "relevantSpecialty": "https://schema.org/Urologic"
+      },
+      {
+       "@type": "MedicalTherapy",
+       "name": "Stem cell therapy for erectile dysfunction",
+       "relevantSpecialty": "https://schema.org/Urologic"
+      },
+      {
+       "@type": "MedicalTherapy",
+       "name": "Penile rehabilitation",
+       "relevantSpecialty": "https://schema.org/Urologic"
+      }
+     ],
+     "physician": {
+      "@id": "https://pshottreatment.com/#physician"
+     },
+     "knowsAbout": [
+      "Erectile dysfunction",
+      "Penile rehabilitation",
+      "Vasculogenic erectile dysfunction",
+      "Shockwave therapy for erectile dysfunction"
+     ],
+     "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "patient enquiries",
+      "url": "https://wa.me/905353998999",
+      "availableLanguage": [
+       "English"
+      ]
+     }
+    },
+    {
+     "@type": "Physician",
+     "@id": "https://pshottreatment.com/#physician",
+     "name": "Dr. Niyazi Umut Özdemir",
+     "alternateName": [
+      "Op. Dr. Niyazi Umut Özdemir",
+      "Niyazi Umut Özdemir",
+      "Dr. Niyazi Umut Ozdemir"
+     ],
+     "jobTitle": "Urological Surgeon",
+     "url": "https://pshottreatment.com/dr-niyazi-umut-ozdemir",
+     "medicalSpecialty": "https://schema.org/Urologic",
+     "worksFor": {
+      "@id": "https://pshottreatment.com/#organization"
+     },
+     "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Ege University"
+     },
+     "memberOf": [
+      {
+       "@type": "Organization",
+       "name": "Turkish Urological Association"
+      },
+      {
+       "@type": "Organization",
+       "name": "Society of Urological Surgery (Ürolojik Cerrahi Derneği)"
+      },
+      {
+       "@type": "Organization",
+       "name": "European Association of Urology (EAU)"
+      },
+      {
+       "@type": "Organization",
+       "name": "Turkish Andrology Association"
+      },
+      {
+       "@type": "Organization",
+       "name": "Aegean Urological Association (Ege Üroloji Derneği)"
+      },
+      {
+       "@type": "Organization",
+       "name": "Ankara Urologists Association"
+      }
+     ],
+     "hasCredential": {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "Board certification",
+      "recognizedBy": {
+       "@type": "Organization",
+       "name": "Turkish Association of Urology"
+      }
+     },
+     "knowsAbout": [
+      "Erectile dysfunction assessment and treatment planning",
+      "Penile rehabilitation",
+      "Vasculogenic (blood-flow related) erectile dysfunction",
+      "Shockwave therapy, PRP and regenerative approaches"
+     ],
+     "sameAs": [
+      "https://www.doktorsitesi.com/op-dr-niyazi-umut-ozdemir/uroloji/antalya"
+     ],
+     "image": {
+      "@type": "ImageObject",
+      "url": "https://pshottreatment.com/images/clinic/dr-niyazi-umut-ozdemir-urologist-antalya.webp",
+      "caption": "Dr. Niyazi Umut Özdemir, Urological Surgeon"
+     },
+     "workLocation": {
+      "@type": "Place",
+      "address": {
+       "@type": "PostalAddress",
+       "addressLocality": "Muratpaşa",
+       "addressRegion": "Antalya",
+       "addressCountry": "TR"
+      }
+     }
+    },
+    {
+     "@type": "MedicalWebPage",
+     "@id": "https://pshottreatment.com/sv/doppler-ultraljud-penis#webpage",
+     "url": "https://pshottreatment.com/sv/doppler-ultraljud-penis",
+     "name": "Ultraljud av penis (Doppler): blodflöde vid erektionsproblem",
+     "description": "Doppler-ultraljud av penis mäter blodflödet vid erektionsproblem. Så går undersökningen till, gör det ont och pris i Antalya (€300).",
+     "inLanguage": "sv",
+     "dateModified": "2026-11-22",
+     "isPartOf": {
+      "@type": "WebSite",
+      "@id": "https://pshottreatment.com/#website",
+      "name": "UZ Clinic Antalya",
+      "url": "https://pshottreatment.com/"
+     },
+     "publisher": {
+      "@id": "https://pshottreatment.com/#organization"
+     },
+     "reviewedBy": {
+      "@id": "https://pshottreatment.com/#physician"
+     },
+     "speakable": {
+      "@type": "SpeakableSpecification",
+      "cssSelector": [
+       "[data-direct-answer]"
+      ]
+     },
+     "breadcrumb": {
+      "@id": "https://pshottreatment.com/sv/doppler-ultraljud-penis#breadcrumb"
+     },
+     "translationOfWork": {
+      "@id": "https://pshottreatment.com/penile-doppler-ultrasound#webpage"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://pshottreatment.com/sv/doppler-ultraljud-penis#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Startsida",
+       "item": "https://pshottreatment.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Doppler-ultraljud av penis",
+       "item": "https://pshottreatment.com/sv/doppler-ultraljud-penis"
+      }
+     ]
+    },
+    {
+     "@type": "FAQPage",
+     "@id": "https://pshottreatment.com/sv/doppler-ultraljud-penis#faq",
+     "url": "https://pshottreatment.com/sv/doppler-ultraljud-penis",
+     "inLanguage": "sv",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "Gör ett Doppler-ultraljud av penis ont?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Injektionen kan ge ett kort obehag. Själva ultraljudet gör inte ont. Upplevelsen varierar."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Kan ultraljud visa ett plack i penis?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. Ultraljud kan visa ett plack eller en förkalkning i penis, som vid Peyronies sjukdom, och samtidigt mäta blodflödet."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Vad kostar ett Doppler-ultraljud av penis i Antalya?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ett Doppler-ultraljud av penis kostar €300 hos UZ Clinic Antalya. Med ett omfattande blodprov kostar paketet €410."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Behöver jag ett Doppler-ultraljud före behandling?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Inte alltid. Det är mest användbart när man misstänker ett problem med blodflödet eller före vissa behandlingar. Urologen avgör det."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Talar kliniken svenska?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kommunikationen sker på engelska eller turkiska. Du kan skicka dina frågor på engelska via WhatsApp eller formuläret."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/sv/p-shot",
+   "status": 200,
+   "score": 100,
+   "issues": [
+    "unresolved @id reference https://pshottreatment.com/p-shot#webpage"
+   ],
+   "metadata": {
+    "title": "P-Shot (Priapus Shot) i Antalya: behandling, risker, pris",
+    "description": "P-Shot (Priapus Shot, PRP) vid erektionsproblem: så går det till, risker, vad forskningen visar och pris i Antalya (€360). Bedömning av urolog.",
+    "canonical": "https://pshottreatment.com/sv/p-shot",
+    "robots": "index, follow",
+    "h1": [
+     "P-Shot (Priapus Shot) i Antalya, Turkiet: behandling, risker och pris"
+    ],
+    "words": 899
+   },
+   "schema": [
+    {
+     "@type": [
+      "Organization",
+      "MedicalClinic"
+     ],
+     "@id": "https://pshottreatment.com/#organization",
+     "name": "UZ Clinic Antalya",
+     "alternateName": [
+      "UZ Clinic",
+      "UZ Klinik Antalya",
+      "UZ Clinic Antalya Urology"
+     ],
+     "url": "https://pshottreatment.com/",
+     "description": "A physician-led urology service in Antalya, Turkey, for erectile dysfunction assessment and penile rehabilitation, accepting international patients.",
+     "logo": {
+      "@type": "ImageObject",
+      "url": "https://pshottreatment.com/images/clinic/uz-clinic-logo.png",
+      "width": 180,
+      "height": 180
+     },
+     "image": [
+      {
+       "@type": "ImageObject",
+       "url": "https://pshottreatment.com/images/clinic/uz-clinic-antalya-reception.webp",
+       "caption": "Reception at UZ Clinic Antalya",
+       "width": 980,
+       "height": 980
+      },
+      {
+       "@type": "ImageObject",
+       "url": "https://pshottreatment.com/images/clinic/uz-clinic-antalya-building-kanyon-plaza.webp",
+       "caption": "Kanyon Plaza, Bülent Ecevit Blv., Muratpaşa, Antalya",
+       "width": 209,
+       "height": 278
+      },
+      {
+       "@type": "ImageObject",
+       "url": "https://pshottreatment.com/images/clinic/uz-clinic-antalya-team.webp",
+       "caption": "The UZ Clinic Antalya team",
+       "width": 399,
+       "height": 269
+      }
+     ],
+     "medicalSpecialty": "https://schema.org/Urologic",
+     "isAcceptingNewPatients": true,
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Muratpaşa",
+      "addressRegion": "Antalya",
+      "addressCountry": "TR",
+      "streetAddress": "Fener Mah., Bülent Ecevit Blv., Kanyon Plaza No:23, Kat:4, Daire:7",
+      "postalCode": "07160"
+     },
+     "hasMap": "https://www.google.com/maps/search/?api=1&query=Op.+Dr.+Niyazi+Umut+%C3%96zdemir+Kanyon+Plaza+Muratpa%C5%9Fa+Antalya",
+     "telephone": "+905353998999",
+     "email": "penilerehab@gmail.com",
+     "areaServed": [
+      {
+       "@type": "Country",
+       "name": "Turkey",
+       "alternateName": "Türkiye"
+      },
+      {
+       "@type": "Country",
+       "name": "United Kingdom"
+      },
+      {
+       "@type": "Country",
+       "name": "Ireland"
+      },
+      {
+       "@type": "Country",
+       "name": "United States"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "European Union"
+      }
+     ],
+     "availableLanguage": "English",
+     "availableService": [
+      {
+       "@type": "MedicalTherapy",
+       "name": "P-Shot (platelet-rich plasma injection)",
+       "relevantSpecialty": "https://schema.org/Urologic"
+      },
+      {
+       "@type": "MedicalTherapy",
+       "name": "Low-intensity shockwave therapy (EdSWT / Li-ESWT)",
+       "relevantSpecialty": "https://schema.org/Urologic"
+      },
+      {
+       "@type": "MedicalTherapy",
+       "name": "Stem cell therapy for erectile dysfunction",
+       "relevantSpecialty": "https://schema.org/Urologic"
+      },
+      {
+       "@type": "MedicalTherapy",
+       "name": "Penile rehabilitation",
+       "relevantSpecialty": "https://schema.org/Urologic"
+      }
+     ],
+     "physician": {
+      "@id": "https://pshottreatment.com/#physician"
+     },
+     "knowsAbout": [
+      "Erectile dysfunction",
+      "Penile rehabilitation",
+      "Vasculogenic erectile dysfunction",
+      "Shockwave therapy for erectile dysfunction"
+     ],
+     "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "patient enquiries",
+      "url": "https://wa.me/905353998999",
+      "availableLanguage": [
+       "English"
+      ]
+     }
+    },
+    {
+     "@type": "Physician",
+     "@id": "https://pshottreatment.com/#physician",
+     "name": "Dr. Niyazi Umut Özdemir",
+     "alternateName": [
+      "Op. Dr. Niyazi Umut Özdemir",
+      "Niyazi Umut Özdemir",
+      "Dr. Niyazi Umut Ozdemir"
+     ],
+     "jobTitle": "Urological Surgeon",
+     "url": "https://pshottreatment.com/dr-niyazi-umut-ozdemir",
+     "medicalSpecialty": "https://schema.org/Urologic",
+     "worksFor": {
+      "@id": "https://pshottreatment.com/#organization"
+     },
+     "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Ege University"
+     },
+     "memberOf": [
+      {
+       "@type": "Organization",
+       "name": "Turkish Urological Association"
+      },
+      {
+       "@type": "Organization",
+       "name": "Society of Urological Surgery (Ürolojik Cerrahi Derneği)"
+      },
+      {
+       "@type": "Organization",
+       "name": "European Association of Urology (EAU)"
+      },
+      {
+       "@type": "Organization",
+       "name": "Turkish Andrology Association"
+      },
+      {
+       "@type": "Organization",
+       "name": "Aegean Urological Association (Ege Üroloji Derneği)"
+      },
+      {
+       "@type": "Organization",
+       "name": "Ankara Urologists Association"
+      }
+     ],
+     "hasCredential": {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "Board certification",
+      "recognizedBy": {
+       "@type": "Organization",
+       "name": "Turkish Association of Urology"
+      }
+     },
+     "knowsAbout": [
+      "Erectile dysfunction assessment and treatment planning",
+      "Penile rehabilitation",
+      "Vasculogenic (blood-flow related) erectile dysfunction",
+      "Shockwave therapy, PRP and regenerative approaches"
+     ],
+     "sameAs": [
+      "https://www.doktorsitesi.com/op-dr-niyazi-umut-ozdemir/uroloji/antalya"
+     ],
+     "image": {
+      "@type": "ImageObject",
+      "url": "https://pshottreatment.com/images/clinic/dr-niyazi-umut-ozdemir-urologist-antalya.webp",
+      "caption": "Dr. Niyazi Umut Özdemir, Urological Surgeon"
+     },
+     "workLocation": {
+      "@type": "Place",
+      "address": {
+       "@type": "PostalAddress",
+       "addressLocality": "Muratpaşa",
+       "addressRegion": "Antalya",
+       "addressCountry": "TR"
+      }
+     }
+    },
+    {
+     "@type": "MedicalWebPage",
+     "@id": "https://pshottreatment.com/sv/p-shot#webpage",
+     "url": "https://pshottreatment.com/sv/p-shot",
+     "name": "P-Shot (Priapus Shot) i Antalya: behandling, risker, pris",
+     "description": "P-Shot (Priapus Shot, PRP) vid erektionsproblem: så går det till, risker, vad forskningen visar och pris i Antalya (€360). Bedömning av urolog.",
+     "inLanguage": "sv",
+     "dateModified": "2026-11-22",
+     "isPartOf": {
+      "@type": "WebSite",
+      "@id": "https://pshottreatment.com/#website",
+      "name": "UZ Clinic Antalya",
+      "url": "https://pshottreatment.com/"
+     },
+     "publisher": {
+      "@id": "https://pshottreatment.com/#organization"
+     },
+     "reviewedBy": {
+      "@id": "https://pshottreatment.com/#physician"
+     },
+     "speakable": {
+      "@type": "SpeakableSpecification",
+      "cssSelector": [
+       "[data-direct-answer]"
+      ]
+     },
+     "breadcrumb": {
+      "@id": "https://pshottreatment.com/sv/p-shot#breadcrumb"
+     },
+     "translationOfWork": {
+      "@id": "https://pshottreatment.com/p-shot#webpage"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://pshottreatment.com/sv/p-shot#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Startsida",
+       "item": "https://pshottreatment.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "P-Shot",
+       "item": "https://pshottreatment.com/sv/p-shot"
+      }
+     ]
+    },
+    {
+     "@type": "FAQPage",
+     "@id": "https://pshottreatment.com/sv/p-shot#faq",
+     "url": "https://pshottreatment.com/sv/p-shot",
+     "inLanguage": "sv",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "Är P-Shot bevisat effektiv vid erektionsproblem?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nej. Vissa studier rapporterar förbättring, andra fann ingen skillnad mot placebo. EAU:s riktlinjer från 2026 rekommenderar PRP vid erektionsproblem endast inom kliniska studier."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Vad är skillnaden mellan P-Shot, Priapus Shot och PRP?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Det är samma typ av behandling. P-Shot och Priapus Shot är varumärkesliknande namn; den medicinska termen är en injektion av trombocytrik plasma (PRP) i penis."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Gör P-Shot ont?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Området bedövas lokalt först. Många män känner ett lätt obehag, men upplevelsen varierar."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Förstorar P-Shot penis?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nej. Det är ingen penisförstoring och kliniken påstår inte det."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Vad kostar en P-Shot i Antalya?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Standard P-Shot kostar £300 (ca €360). Behandlingsplanen bekräftar totalen innan bokning."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Talar kliniken svenska?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kommunikationen sker på engelska eller turkiska. Du kan skicka dina frågor på engelska via WhatsApp eller formuläret."
        }
       }
      ]

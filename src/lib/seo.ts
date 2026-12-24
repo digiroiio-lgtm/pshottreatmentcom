@@ -29,7 +29,7 @@ export function buildMetadata(path: string): Metadata {
   };
 }
 
-const OG_LOCALE = { nl: "nl_NL", da: "da_DK" } as const;
+const OG_LOCALE = { nl: "nl_NL", da: "da_DK", de: "de_DE", sv: "sv_SE" } as const;
 
 /** hreflang alternates (absolute URLs) for pages that have translations. */
 function languagesFor(path: string) {
