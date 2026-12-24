@@ -36,8 +36,8 @@ export const corePages: PageDef[] = [
         intro: "These patterns can point towards different causes. Only an assessment can confirm which one applies to you.",
         cards: [
           { id: "difficulty-getting-an-erection", title: "Difficulty getting an erection", text: "Often linked to reduced blood inflow, nerve problems, hormones or anxiety. Morning or night erections can help show whether the cause is more physical or psychological." },
-          { id: "difficulty-maintaining-an-erection", title: "Difficulty keeping an erection", text: "An erection that starts but fades quickly can be related to the penis not holding blood effectively (venous leak) or to other blood-flow problems.", href: "/venous-leak" },
-          { id: "reduced-hardness", title: "Reduced hardness", text: "Less firm erections are often a blood-flow (vasculogenic) pattern, especially with diabetes, high blood pressure, smoking or high cholesterol.", href: "/vasculogenic-erectile-dysfunction" },
+          { id: "difficulty-maintaining-an-erection", title: "Difficulty keeping an erection", text: "An erection that starts but fades quickly can be related to the penis not holding blood effectively ([venous leak](/venous-leak)) or to other blood-flow problems.", href: "/venous-leak" },
+          { id: "reduced-hardness", title: "Reduced hardness", text: "Less firm erections are often a blood-flow (vasculogenic) pattern, especially with [diabetes](/diabetes-erectile-dysfunction), high blood pressure, smoking or high cholesterol.", href: "/vasculogenic-erectile-dysfunction" },
           { id: "reduced-sensitivity", title: "Reduced penile sensitivity", text: "Reduced feeling can point to nerve involvement, for example after pelvic surgery or with diabetic neuropathy. It deserves a proper medical review." },
           { id: "sudden-onset", title: "Sudden-onset ED", text: "ED that starts suddenly can follow a new medicine, stress, injury, a hormone problem or a health event. See a doctor promptly, particularly if you also have chest symptoms or neurological symptoms." },
           { id: "tablets-not-working", title: "ED despite Viagra or Cialis", text: "Tablets may not work well if the dose, timing or contraindications are wrong, or if the underlying cause needs a different approach.", href: "/ed-treatment-options" },
@@ -45,7 +45,7 @@ export const corePages: PageDef[] = [
       },
       {
         type: "cards",
-        heading: "Not all erectile dysfunction has the same cause",
+        heading: "What causes erectile dysfunction?",
         id: "causes",
         intro: "Many men have more than one contributing factor. Identifying the main one helps the doctor choose which options may be relevant.",
         cards: [
@@ -73,12 +73,12 @@ export const corePages: PageDef[] = [
       },
       {
         type: "steps",
-        heading: "How a specialist ED assessment works",
+        heading: "How does a specialist ED assessment work?",
         id: "assessment",
         steps: [
           { title: "History", text: "Your symptoms, medical conditions, medicines, surgeries, lifestyle and previous treatments." },
           { title: "Examination", text: "A focused physical examination, including blood pressure and genital examination where appropriate." },
-          { title: "Tests when useful", text: "Blood tests such as glucose or HbA1c, lipids and morning testosterone. Penile Doppler ultrasound can assess blood flow in selected men." },
+          { title: "Tests when useful", text: "Blood tests such as glucose or HbA1c, lipids and morning testosterone. [Penile Doppler ultrasound](/penile-doppler-ultrasound) can assess blood flow in selected men." },
           { title: "Cause-based plan", text: "The doctor explains which options may be relevant to the likely cause, including established treatments and any emerging therapies." },
         ],
       },

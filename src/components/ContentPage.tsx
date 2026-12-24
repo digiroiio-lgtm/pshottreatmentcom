@@ -25,6 +25,8 @@ import Faq from "./Faq";
 import InternationalPatientCTA from "./InternationalPatientCTA";
 import JsonLd from "./JsonLd";
 import KeyTakeaways from "./KeyTakeaways";
+import InlineText from "./InlineText";
+import { stripInline } from "@/lib/inline";
 import MedicalDisclaimer from "./MedicalDisclaimer";
 import MedicalReviewStatus from "./MedicalReviewStatus";
 import PatientStories from "./PatientStory";
@@ -78,15 +80,15 @@ function BlockView({ block, page, index }: { block: Block; page: PageDef; index:
         <section>
           {block.heading && <Heading id={block.id}>{block.heading}</Heading>}
           <div className="space-y-4 text-slate-700 leading-relaxed">
-            {block.paragraphs?.map((p) => <p key={p}>{p}</p>)}
+            {block.paragraphs?.map((p) => <p key={p}><InlineText text={p} /></p>)}
             {block.bullets && (
               <ul className="space-y-2.5">
                 {block.bullets.map((b) => (
-                  <li key={b} className="flex gap-3"><span aria-hidden="true" className="text-teal-700 font-bold">•</span><span>{b}</span></li>
+                  <li key={b} className="flex gap-3"><span aria-hidden="true" className="text-teal-700 font-bold">•</span><span><InlineText text={b} /></span></li>
                 ))}
               </ul>
             )}
-            {block.note && <p className="text-sm text-slate-600 border-l-4 border-teal-200 pl-4">{block.note}</p>}
+            {block.note && <p className="text-sm text-slate-600 border-l-4 border-teal-200 pl-4"><InlineText text={block.note} /></p>}
           </div>
         </section>
       );
@@ -94,13 +96,13 @@ function BlockView({ block, page, index }: { block: Block; page: PageDef; index:
       return (
         <section>
           <Heading id={block.id}>{block.heading}</Heading>
-          {block.intro && <p className="text-slate-700 mb-4">{block.intro}</p>}
+          {block.intro && <p className="text-slate-700 mb-4"><InlineText text={block.intro} /></p>}
           <div className={`grid gap-4 ${block.cols === 3 ? "sm:grid-cols-2 lg:grid-cols-3" : "sm:grid-cols-2"}`}>
             {block.cards.map((card) => {
               const body = (
                 <>
                   <h3 className="font-bold text-heading mb-1.5">{card.title}</h3>
-                  <p className="text-sm text-slate-700 leading-relaxed">{card.text}</p>
+                  <p className="text-sm text-slate-700 leading-relaxed">{card.href ? stripInline(card.text) : <InlineText text={card.text} />}</p>
                   {card.href && <span className="inline-block mt-3 text-sm font-semibold text-teal-800">Learn more →</span>}
                 </>
               );
@@ -117,7 +119,7 @@ function BlockView({ block, page, index }: { block: Block; page: PageDef; index:
       return (
         <section>
           <Heading id={block.id}>{block.heading}</Heading>
-          {block.intro && <p className="text-slate-700 mb-4">{block.intro}</p>}
+          {block.intro && <p className="text-slate-700 mb-4"><InlineText text={block.intro} /></p>}
           <div className="overflow-x-auto rounded-xl border border-slate-200">
             <table className="w-full text-left text-sm">
               <caption className="sr-only">{block.caption}</caption>
@@ -140,12 +142,12 @@ function BlockView({ block, page, index }: { block: Block; page: PageDef; index:
       return (
         <section>
           <Heading id={block.id}>{block.heading}</Heading>
-          {block.intro && <p className="text-slate-700 mb-4">{block.intro}</p>}
+          {block.intro && <p className="text-slate-700 mb-4"><InlineText text={block.intro} /></p>}
           <ol className="space-y-3">
             {block.steps.map((step, i) => (
               <li key={step.title} className="flex gap-4 rounded-xl border border-slate-200 bg-surface p-5">
                 <span aria-hidden="true" className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-teal-700 text-black font-bold">{i + 1}</span>
-                <div><h3 className="font-bold text-heading">{step.title}</h3><p className="text-sm text-slate-700 mt-1">{step.text}</p></div>
+                <div><h3 className="font-bold text-heading">{step.title}</h3><p className="text-sm text-slate-700 mt-1"><InlineText text={step.text} /></p></div>
               </li>
             ))}
           </ol>
@@ -156,7 +158,7 @@ function BlockView({ block, page, index }: { block: Block; page: PageDef; index:
       return (
         <aside className={`rounded-2xl border p-5 ${tone}`}>
           <p className="font-bold text-heading mb-1">{block.title}</p>
-          <p className="text-sm text-slate-800 leading-relaxed">{block.text}</p>
+          <p className="text-sm text-slate-800 leading-relaxed"><InlineText text={block.text} /></p>
         </aside>
       );
     }
@@ -261,13 +263,13 @@ export default function ContentPage({ page }: { page: PageDef }) {
 
       <div className="max-w-4xl mx-auto px-4 space-y-10">
         <MedicalReviewStatus modified={page.modified} />
-        {page.takeaways && <KeyTakeaways items={page.takeaways} />}
+        {page.takeaways && <KeyTakeaways items={page.takeaways} heading={`Key takeaways: ${faqTopic(page)}`} />}
         {page.blocks.map((block, index) => <BlockView key={index} block={block} page={page} index={index} />)}
         {page.faqs && <Faq items={page.faqs} heading={`Frequently asked questions about ${faqTopic(page)}`} />}
         {page.sources && <SourceList sources={getSources(page.sources)} />}
         {related.length > 0 && (
           <section aria-labelledby="related-heading">
-            <h2 id="related-heading" className="text-xl font-bold text-heading mb-4">Related guides</h2>
+            <h2 id="related-heading" className="text-xl font-bold text-heading mb-4">Related guides on {faqTopic(page)}</h2>
             <div className="grid sm:grid-cols-2 gap-3">
               {related.map((item) => (
                 <Link key={item.path} href={item.path} className="rounded-xl border border-slate-200 p-4 font-semibold text-teal-900 hover:border-teal-600">{item.h1} →</Link>

@@ -7,6 +7,7 @@ import { CLINIC, DOCTOR } from "./clinic";
 import { DATE } from "@/content/shared";
 import { getSources } from "./evidence";
 import { absoluteUrl, SITE_NAME, SITE_URL } from "./site-config";
+import { absoluteInline } from "./inline";
 
 const groups: { heading: string; kinds: PageDef["kind"][] }[] = [
   { heading: "Treatments and services", kinds: ["money"] },
@@ -126,7 +127,7 @@ export function buildLlmsFullTxt(): string {
     parts.push(lines.join("\n"));
   }
   parts.push(footer);
-  return parts.join("\n");
+  return absoluteInline(parts.join("\n"), SITE_URL);
 }
 
 export const llmsHeaders = {

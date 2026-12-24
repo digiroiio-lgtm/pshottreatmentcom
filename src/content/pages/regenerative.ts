@@ -103,7 +103,7 @@ export const regenerativePages: PageDef[] = [
       },
       {
         type: "steps",
-        heading: "Assessment, procedure and recovery",
+        heading: "How is stem cell treatment for ED done?",
         id: "process",
         intro: "Details depend on the protocol. The clinic explains its exact source, preparation and procedure at assessment, with written consent.",
         steps: [
@@ -119,7 +119,7 @@ export const regenerativePages: PageDef[] = [
         title: "Evidence and limitations",
         text: EAU_STEM + " Studies are small and heterogeneous, with few placebo-controlled trials. No success rate is claimed here. " + NO_GUARANTEE,
       },
-      { type: "comparison", heading: "How stem cells compare with other treatments", highlight: ["stem-cell", "p-shot", "exosome"] },
+      { type: "comparison", heading: "How do stem cells compare with other ED treatments?", highlight: ["stem-cell", "p-shot", "exosome"] },
       { type: "cta", title: "Speak to the Clinic About Regenerative Options", text: "Ask which regenerative options, if any, may be relevant to your case.", label: "Ask the Urologist", whatsapp: true },
       { type: "stories", heading: "Patient experiences" },
       { type: "doctor" },

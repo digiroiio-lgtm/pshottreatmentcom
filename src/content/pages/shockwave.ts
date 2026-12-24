@@ -34,19 +34,19 @@ export const shockwavePages: PageDef[] = [
     blocks: [
       {
         type: "cards",
-        heading: "Who shockwave therapy may help",
+        heading: "Who can shockwave therapy help?",
         id: "who-may-benefit",
         cols: 2,
         cards: [
           { title: "Vasculogenic ED", text: "ED mainly caused by reduced blood flow. This is the group studied most.", href: "/vasculogenic-erectile-dysfunction" },
-          { title: "Blood-flow related ED", text: "Men with risk factors such as diabetes, high blood pressure or high cholesterol, where assessment suggests a blood-flow pattern." },
+          { title: "Blood-flow related ED", text: "Men with risk factors such as [diabetes](/diabetes-erectile-dysfunction), high blood pressure or high cholesterol, where assessment suggests a blood-flow pattern." },
           { title: "Partial responders to tablets", text: "Men who respond only partly to PDE5 inhibitors (for example sildenafil or tadalafil). The doctor first checks that tablets were used correctly." },
           { title: "Men who prefer to avoid injections", text: "Some men want a non-invasive option. Guidelines refer to well-informed men who do not want or cannot take oral therapy." },
         ],
       },
       {
         type: "cards",
-        heading: "Who may be less suitable",
+        heading: "Who is shockwave therapy less suitable for?",
         id: "less-suitable",
         cols: 2,
         cards: [
@@ -62,7 +62,7 @@ export const shockwavePages: PageDef[] = [
         heading: "Diagnostic assessment and penile Doppler",
         id: "assessment",
         paragraphs: [
-          "Because shockwave therapy is aimed at blood-flow related ED, assessing blood flow is useful. Penile Doppler ultrasound can show how well blood enters and stays in the penis. The doctor decides whether you need it.",
+          "Because shockwave therapy is aimed at blood-flow related ED, assessing blood flow is useful. [Penile Doppler ultrasound](/penile-doppler-ultrasound) can show how well blood enters and stays in the penis. The doctor decides whether you need it.",
         ],
         note: "Doppler results can also show whether a venous leak is likely, which affects what is realistic.",
       },
@@ -80,7 +80,7 @@ export const shockwavePages: PageDef[] = [
       },
       {
         type: "text",
-        heading: "Clinical evidence",
+        heading: "Does shockwave therapy work for ED? What the evidence shows",
         id: "evidence",
         paragraphs: [
           EAU_SW + " Protocols and devices vary between studies, and long-term benefit is uncertain. Focused or linear low-intensity devices used in ED trials should not be confused with radial pressure-wave devices.",
@@ -93,7 +93,7 @@ export const shockwavePages: PageDef[] = [
         heading: "P-Shot vs shockwave, and combinations",
         id: "vs-and-combination",
         paragraphs: [
-          "Shockwave is non-invasive and mainly for vasculogenic ED. P-Shot is an injection and is experimental. Some clinics combine them, but there is not enough high-quality evidence to say a combination is better, so it is treated as investigational. The doctor discusses whether any combination is appropriate for you.",
+          "Shockwave is non-invasive and mainly for vasculogenic ED. [P-Shot](/p-shot) is an injection and is experimental. Some clinics combine them, but there is not enough high-quality evidence to say a combination is better, so it is treated as investigational. The doctor discusses whether any combination is appropriate for you.",
         ],
       },
       { type: "cta", title: "Compare Shockwave and P-Shot for Your Case", text: "Ask the urologist which option may be more relevant to your ED type.", label: "Ask the Urologist", whatsapp: true },

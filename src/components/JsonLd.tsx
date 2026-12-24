@@ -5,6 +5,7 @@ import type { PageDef } from "@/content/types";
 import { CURRENCIES, PACKAGE_DISCOUNT, PACKAGES, REFERENCE_RATES_DATE, itemPrice, packagePrice, publishedItems, type Currency } from "@/lib/pricing";
 import { glossary } from "@/content/glossary";
 import { CLINIC, CONTENT_REVIEW, DOCTOR } from "@/lib/clinic";
+import { stripInline } from "@/lib/inline";
 import { getSources } from "@/lib/evidence";
 import { absoluteUrl, ogImageUrl, SITE_LOCALE, SITE_NAME, SITE_URL } from "@/lib/site-config";
 
@@ -232,14 +233,24 @@ export default function JsonLd({ page, breadcrumbs }: { page: PageDef; breadcrum
     });
   }
 
-  if (page.faqs?.length) {
+  // Question-led guides (e.g. /ed-cures-for-men) have no separate FAQ list: their question headings and first paragraphs are the FAQ.
+  const faqItems = page.faqs?.length
+    ? page.faqs
+    : page.kind === "article"
+      ? page.blocks.flatMap((block) =>
+          block.type === "text" && block.heading?.trim().endsWith("?") && block.paragraphs?.length
+            ? [{ q: block.heading.replace(/^\d+\.\s*/, ""), a: stripInline(block.paragraphs[0]) }]
+            : [],
+        )
+      : [];
+  if (faqItems.length) {
     graph.push({
       "@type": "FAQPage",
       "@id": `${pageUrl}#faq`,
       url: pageUrl,
       isPartOf: { "@id": `${pageUrl}#webpage` },
       inLanguage: SITE_LOCALE,
-      mainEntity: page.faqs.map((faq) => ({ "@type": "Question", name: faq.q, acceptedAnswer: { "@type": "Answer", text: faq.a } })),
+      mainEntity: faqItems.map((faq) => ({ "@type": "Question", name: faq.q, acceptedAnswer: { "@type": "Answer", text: stripInline(faq.a) } })),
     });
   }
 

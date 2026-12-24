@@ -57,7 +57,7 @@ export const pshotPages: PageDef[] = [
       { type: "cta", title: "See Whether P-Shot Fits Your Case", text: "Tell us about your ED and what you have tried. The urologist can advise whether PRP may be relevant.", label: "Am I Suitable for P-Shot?" },
       {
         type: "cards",
-        heading: "Who may be suitable, and who may not",
+        heading: "Who is the P-Shot suitable for, and who is it not?",
         id: "suitability",
         cols: 2,
         cards: [
@@ -72,7 +72,7 @@ export const pshotPages: PageDef[] = [
         heading: "P-Shot for erectile dysfunction: what the research shows",
         id: "evidence",
         paragraphs: [
-          "Some randomised trials report better erectile-function questionnaire scores after PRP than after placebo. A 2023 randomised placebo-controlled trial found no efficacy difference and no change in penile Doppler measures over six months. Reviews describe encouraging signals but also big differences in preparation, dose and study quality.",
+          "Some randomised trials report better erectile-function questionnaire scores after PRP than after placebo. A 2023 randomised placebo-controlled trial found no efficacy difference and no change in [penile Doppler](/penile-doppler-ultrasound) measures over six months. Reviews describe encouraging signals but also big differences in preparation, dose and study quality.",
           EAU_PRP + " For that reason, the clinic discusses PRP as an experimental option and only after assessment.",
         ],
       },
@@ -84,21 +84,21 @@ export const pshotPages: PageDef[] = [
           "Men often ask whether PRP can improve hardness or help them keep an erection. In studies, such outcomes are measured with questionnaires and sometimes Doppler ultrasound. Results differ between studies. Suitability and expected benefit vary between patients and depend on the underlying cause.",
         ],
       },
-      { type: "comparison", heading: "P-Shot compared with other options", highlight: ["p-shot", "shockwave", "stem-cell"] },
+      { type: "comparison", heading: "How does the P-Shot compare with other ED treatments?", highlight: ["p-shot", "shockwave", "stem-cell"] },
       {
         type: "cards",
         heading: "P-Shot vs other regenerative approaches",
         id: "vs",
         cols: 2,
         cards: [
-          { title: "P-Shot vs Shockwave Therapy", text: "PRP is an injection of platelet concentrate. Shockwave is a non-invasive course of sessions, mainly for vasculogenic ED.", href: "/p-shot-vs-shockwave" },
-          { title: "P-Shot vs Stem Cell Therapy", text: "PRP uses platelets from your blood. Stem-cell approaches use cells and are less standardised.", href: "/p-shot-vs-stem-cell" },
+          { title: "P-Shot vs Shockwave Therapy", text: "PRP is an injection of platelet concentrate. [Shockwave therapy](/shockwave-therapy-ed) is a non-invasive course of sessions, mainly for vasculogenic ED.", href: "/p-shot-vs-shockwave" },
+          { title: "P-Shot vs Stem Cell Therapy", text: "PRP uses platelets from your blood. [Stem-cell approaches](/stem-cell-therapy-erectile-dysfunction) use cells and are less standardised.", href: "/p-shot-vs-stem-cell" },
         ],
       },
       { type: "cta", title: "Compare Your Options With the Urologist", text: "Not sure whether PRP, shockwave or another option fits your ED type? Send your case.", label: "Check Treatment Options", whatsapp: true },
       {
         type: "text",
-        heading: "Recovery and what to expect afterwards",
+        heading: "What is recovery like after a P-Shot?",
         id: "recovery",
         paragraphs: [
           "Most men go home the same day. Some tenderness, bruising or swelling in the first days is common. The doctor gives specific instructions on activity, including when to resume sexual activity.",
@@ -106,7 +106,7 @@ export const pshotPages: PageDef[] = [
       },
       {
         type: "cards",
-        heading: "Possible side effects",
+        heading: "What are the side effects of the P-Shot?",
         id: "side-effects",
         cols: 2,
         intro: "Reported adverse events in studies have generally been minor, but trials are too small to define uncommon risks. Using your own blood avoids rejection but does not make an injection risk-free.",

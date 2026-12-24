@@ -1068,7 +1068,7 @@
     "h1": [
      "Erectile Dysfunction: Causes, Types and Specialist Assessment"
     ],
-    "words": 1862
+    "words": 1864
    },
    "schema": [
     {
@@ -1464,7 +1464,7 @@
     {
      "@type": "ItemList",
      "@id": "https://pshottreatment.com/erectile-dysfunction#steps",
-     "name": "How a specialist ED assessment works",
+     "name": "How does a specialist ED assessment work?",
      "itemListOrder": "https://schema.org/ItemListOrderAscending",
      "itemListElement": [
       {
@@ -1483,7 +1483,7 @@
        "@type": "ListItem",
        "position": 3,
        "name": "Tests when useful",
-       "description": "Blood tests such as glucose or HbA1c, lipids and morning testosterone. Penile Doppler ultrasound can assess blood flow in selected men."
+       "description": "Blood tests such as glucose or HbA1c, lipids and morning testosterone. [Penile Doppler ultrasound](/penile-doppler-ultrasound) can assess blood flow in selected men."
       },
       {
        "@type": "ListItem",
@@ -1508,7 +1508,7 @@
     "h1": [
      "Erectile Dysfunction Treatment: A Cause-Based Plan"
     ],
-    "words": 1629
+    "words": 1634
    },
    "schema": [
     {
@@ -1952,7 +1952,7 @@
     "h1": [
      "ED Treatment Options Compared"
     ],
-    "words": 1396
+    "words": 1403
    },
    "schema": [
     {
@@ -2381,7 +2381,7 @@
     "h1": [
      "Erectile Dysfunction Treatment in Turkey"
     ],
-    "words": 1289
+    "words": 1298
    },
    "schema": [
     {
@@ -2767,7 +2767,7 @@
     "h1": [
      "Erectile Dysfunction Treatment in Istanbul"
     ],
-    "words": 1313
+    "words": 1322
    },
    "schema": [
     {
@@ -3189,7 +3189,7 @@
     "h1": [
      "Erectile Dysfunction Treatment in Antalya"
     ],
-    "words": 1172
+    "words": 1181
    },
    "schema": [
     {
@@ -3591,7 +3591,7 @@
     "h1": [
      "P-Shot (Priapus Shot): PRP Treatment for Erectile Dysfunction"
     ],
-    "words": 2203
+    "words": 2220
    },
    "schema": [
     {
@@ -4160,7 +4160,7 @@
     "h1": [
      "P-Shot in Turkey: Information for International Patients"
     ],
-    "words": 1258
+    "words": 1265
    },
    "schema": [
     {
@@ -4637,7 +4637,7 @@
     "h1": [
      "P-Shot at UZ Clinic Antalya"
     ],
-    "words": 1144
+    "words": 1148
    },
    "schema": [
     {
@@ -5158,7 +5158,7 @@
     "h1": [
      "PRP for Erectile Dysfunction: What the Evidence Shows"
     ],
-    "words": 1135
+    "words": 1142
    },
    "schema": [
     {
@@ -5643,7 +5643,7 @@
     "h1": [
      "Shockwave Therapy for Erectile Dysfunction (EdSWT)"
     ],
-    "words": 1701
+    "words": 1717
    },
    "schema": [
     {
@@ -6121,7 +6121,7 @@
     "h1": [
      "Pelvic Floor Therapy for Erectile Dysfunction"
     ],
-    "words": 1142
+    "words": 1149
    },
    "schema": [
     {
@@ -6559,7 +6559,7 @@
     "h1": [
      "EdSWT and Li-ESWT: Protocol, Device and Sessions"
     ],
-    "words": 854
+    "words": 857
    },
    "schema": [
     {
@@ -6956,7 +6956,7 @@
     "h1": [
      "Shockwave Therapy for Erectile Dysfunction in Turkey"
     ],
-    "words": 1005
+    "words": 1009
    },
    "schema": [
     {
@@ -7353,7 +7353,7 @@
     "h1": [
      "Stem Cell Therapy for Erectile Dysfunction"
     ],
-    "words": 1914
+    "words": 1927
    },
    "schema": [
     {
@@ -7820,7 +7820,7 @@
     {
      "@type": "ItemList",
      "@id": "https://pshottreatment.com/stem-cell-therapy-erectile-dysfunction#steps",
-     "name": "Assessment, procedure and recovery",
+     "name": "How is stem cell treatment for ED done?",
      "itemListOrder": "https://schema.org/ItemListOrderAscending",
      "itemListElement": [
       {
@@ -7864,7 +7864,7 @@
     "h1": [
      "Stem Cell Treatment for ED in Turkey: What to Know Before You Travel"
     ],
-    "words": 1096
+    "words": 1101
    },
    "schema": [
     {
@@ -8289,7 +8289,7 @@
     "h1": [
      "Exosome Therapy for Erectile Dysfunction"
     ],
-    "words": 1395
+    "words": 1400
    },
    "schema": [
     {
@@ -8740,7 +8740,7 @@
     "h1": [
      "Exosome Therapy for ED in Turkey"
     ],
-    "words": 906
+    "words": 910
    },
    "schema": [
     {
@@ -9145,7 +9145,7 @@
     "h1": [
      "Nano Therapy for Erectile Dysfunction"
     ],
-    "words": 1106
+    "words": 1111
    },
    "schema": [
     {
@@ -9583,7 +9583,7 @@
     "h1": [
      "Vasculogenic Erectile Dysfunction (Blood-Flow Related ED)"
     ],
-    "words": 1324
+    "words": 1329
    },
    "schema": [
     {
@@ -9993,7 +9993,7 @@
     "h1": [
      "Venous Leak (Venogenic ED): Symptoms, Diagnosis and Treatment"
     ],
-    "words": 1831
+    "words": 1848
    },
    "schema": [
     {
@@ -10462,7 +10462,7 @@
        "@type": "ListItem",
        "position": 3,
        "name": "Pelvic floor therapy",
-       "description": "Training the muscles that help keep blood in the penis (£110 (about €135 / $145) per session)."
+       "description": "[Training the muscles that help keep blood in the penis](/pelvic-floor-therapy-erectile-dysfunction) (£110 (about €135 / $145) per session)."
       },
       {
        "@type": "ListItem",
@@ -10480,7 +10480,7 @@
        "@type": "ListItem",
        "position": 6,
        "name": "Penile implant",
-       "description": "For severe venous leak that does not respond to other treatment."
+       "description": "For severe venous leak that does not respond to other treatment. See [penile implant prices and options](/penile-implant)."
       }
      ]
     }
@@ -10499,7 +10499,7 @@
     "h1": [
      "Peyronie's Disease (Curved Penis): Causes, Diagnosis and Treatment"
     ],
-    "words": 1279
+    "words": 1284
    },
    "schema": [
     {
@@ -10893,7 +10893,7 @@
     "h1": [
      "Erectile Dysfunction After Prostate Surgery"
     ],
-    "words": 812
+    "words": 828
    },
    "schema": [
     {
@@ -11283,7 +11283,7 @@
     "h1": [
      "Diabetes and Erectile Dysfunction: Type 1, Type 2 and Poor Sugar Control"
     ],
-    "words": 1129
+    "words": 1143
    },
    "schema": [
     {
@@ -11684,7 +11684,7 @@
        "@type": "ListItem",
        "position": 1,
        "name": "Assessment",
-       "description": "Diabetes history, HbA1c, medicines, hormones where indicated and, when it would change the plan, a penile Doppler ultrasound."
+       "description": "Diabetes history, HbA1c, medicines, hormones where indicated and, when it would change the plan, a [penile Doppler ultrasound](/penile-doppler-ultrasound)."
       },
       {
        "@type": "ListItem",
@@ -11702,13 +11702,13 @@
        "@type": "ListItem",
        "position": 4,
        "name": "Pelvic floor therapy",
-       "description": "Training the muscles that help keep blood in the penis, often combined with shockwave therapy."
+       "description": "[Training the muscles that help keep blood in the penis](/pelvic-floor-therapy-erectile-dysfunction), often combined with shockwave therapy."
       },
       {
        "@type": "ListItem",
        "position": 5,
        "name": "Regenerative options",
-       "description": "Exosome, stem cell or PRP treatment is experimental and discussed only after assessment, with informed consent."
+       "description": "[Exosome](/exosome-therapy-erectile-dysfunction), [stem cell](/stem-cell-therapy-erectile-dysfunction) or [PRP](/p-shot) treatment is experimental and discussed only after assessment, with informed consent."
       },
       {
        "@type": "ListItem",
@@ -11733,7 +11733,7 @@
     "h1": [
      "Erectile Dysfunction Over 50"
     ],
-    "words": 1031
+    "words": 1039
    },
    "schema": [
     {
@@ -12123,7 +12123,7 @@
     "h1": [
      "Erectile Dysfunction Over 60"
     ],
-    "words": 1033
+    "words": 1037
    },
    "schema": [
     {
@@ -12513,7 +12513,7 @@
     "h1": [
      "Confidential Erectile Dysfunction Assessment"
     ],
-    "words": 724
+    "words": 729
    },
    "schema": [
     {
@@ -12905,7 +12905,7 @@
     "h1": [
      "Penile Doppler Ultrasound for Erectile Dysfunction"
     ],
-    "words": 1182
+    "words": 1209
    },
    "schema": [
     {
@@ -13347,7 +13347,7 @@
     "h1": [
      "Penile Doppler Ultrasound in Antalya"
     ],
-    "words": 1417
+    "words": 1424
    },
    "schema": [
     {
@@ -13785,7 +13785,7 @@
     "h1": [
      "P-Shot vs Shockwave Therapy for Erectile Dysfunction"
     ],
-    "words": 976
+    "words": 980
    },
    "schema": [
     {
@@ -14195,7 +14195,7 @@
     "h1": [
      "P-Shot vs Stem Cell Therapy for Erectile Dysfunction"
     ],
-    "words": 854
+    "words": 859
    },
    "schema": [
     {
@@ -14597,7 +14597,7 @@
     "h1": [
      "Shockwave Therapy vs Stem Cell Therapy for Erectile Dysfunction"
     ],
-    "words": 829
+    "words": 834
    },
    "schema": [
     {
@@ -14979,7 +14979,7 @@
     "h1": [
      "Penile Rehabilitation Programme"
     ],
-    "words": 1041
+    "words": 1044
    },
    "schema": [
     {
@@ -15427,7 +15427,7 @@
     "h1": [
      "Penile Implant Surgery in Turkey: Options, Package and Prices"
     ],
-    "words": 1354
+    "words": 1365
    },
    "schema": [
     {
@@ -15863,7 +15863,7 @@
     "h1": [
      "Penis Enlargement in Turkey: Thickening Options, Risks and Prices"
     ],
-    "words": 1171
+    "words": 1176
    },
    "schema": [
     {
@@ -16249,7 +16249,7 @@
     "h1": [
      "Op. Dr. Niyazi Umut Özdemir, Urologist in Antalya"
     ],
-    "words": 706
+    "words": 711
    },
    "schema": [
     {
@@ -16567,7 +16567,7 @@
     "h1": [
      "Press and Media Enquiries"
     ],
-    "words": 811
+    "words": 818
    },
    "schema": [
     {
@@ -16877,7 +16877,7 @@
     "h1": [
      "About UZ Clinic Antalya"
     ],
-    "words": 924
+    "words": 928
    },
    "schema": [
     {
@@ -17189,7 +17189,7 @@
     "h1": [
      "Travelling to Antalya for ED Treatment"
     ],
-    "words": 1335
+    "words": 1338
    },
    "schema": [
     {
@@ -17587,7 +17587,7 @@
     "h1": [
      "Patient Experiences"
     ],
-    "words": 551
+    "words": 554
    },
    "schema": [
     {
@@ -17905,7 +17905,7 @@
     "h1": [
      "P-Shot Price UK vs Turkey: Cost in GBP"
     ],
-    "words": 1675
+    "words": 1681
    },
    "schema": [
     {
@@ -19090,7 +19090,7 @@
     "h1": [
      "P-Shot Side Effects and Risks"
     ],
-    "words": 804
+    "words": 808
    },
    "schema": [
     {
@@ -19494,7 +19494,7 @@
     "h1": [
      "Erectile Dysfunction Knowledge Hub"
     ],
-    "words": 759
+    "words": 763
    },
    "schema": [
     {
@@ -19963,7 +19963,7 @@
     "h1": [
      "Editorial Policy"
     ],
-    "words": 424
+    "words": 428
    },
    "schema": [
     {
@@ -20273,7 +20273,7 @@
     "h1": [
      "Evidence Methodology"
     ],
-    "words": 432
+    "words": 435
    },
    "schema": [
     {
@@ -20583,7 +20583,7 @@
     "h1": [
      "Privacy Notice"
     ],
-    "words": 909
+    "words": 911
    },
    "schema": [
     {
@@ -20860,7 +20860,7 @@
     "h1": [
      "TRT and Erectile Dysfunction: Does Testosterone Help ED?"
     ],
-    "words": 1111
+    "words": 1118
    },
    "schema": [
     {
@@ -21274,7 +21274,7 @@
     "h1": [
      "Finasteride and Persistent Sexual Symptoms"
     ],
-    "words": 920
+    "words": 927
    },
    "schema": [
     {
@@ -21672,7 +21672,7 @@
     "h1": [
      "P-Shot vs Viagra for Erectile Dysfunction"
     ],
-    "words": 905
+    "words": 912
    },
    "schema": [
     {
@@ -22082,7 +22082,7 @@
     "h1": [
      "When ED Tablets (Viagra, Cialis) Stop Working"
     ],
-    "words": 1539
+    "words": 1548
    },
    "schema": [
     {
@@ -22526,7 +22526,7 @@
     "h1": [
      "P-Shot vs Penile Injections (Alprostadil and Trimix)"
     ],
-    "words": 967
+    "words": 971
    },
    "schema": [
     {
@@ -22946,7 +22946,7 @@
     "h1": [
      "ED Treatment Evidence Tracker"
     ],
-    "words": 1023
+    "words": 1034
    },
    "schema": [
     {
@@ -23416,7 +23416,7 @@
     "h1": [
      "Erectile Dysfunction Glossary"
     ],
-    "words": 683
+    "words": 686
    },
    "schema": [
     {
@@ -23786,7 +23786,7 @@
     "h1": [
      "Erectile Dysfunction: Your Questions Answered"
     ],
-    "words": 1122
+    "words": 1125
    },
    "schema": [
     {
@@ -24362,7 +24362,7 @@
     "h1": [
      "Erectile Dysfunction Under 40"
     ],
-    "words": 1427
+    "words": 1434
    },
    "schema": [
     {
@@ -24768,7 +24768,7 @@
     "h1": [
      "Losing an Erection During Sex"
     ],
-    "words": 1324
+    "words": 1331
    },
    "schema": [
     {
@@ -25166,7 +25166,7 @@
     "h1": [
      "Erectile Dysfunction and Heart Disease"
     ],
-    "words": 1165
+    "words": 1174
    },
    "schema": [
     {
@@ -25564,7 +25564,7 @@
     "h1": [
      "Blood Pressure Medicines and Erectile Dysfunction"
     ],
-    "words": 1165
+    "words": 1172
    },
    "schema": [
     {
@@ -25962,7 +25962,7 @@
     "h1": [
      "Antidepressants and Erectile Dysfunction"
     ],
-    "words": 1064
+    "words": 1071
    },
    "schema": [
     {
@@ -26362,7 +26362,7 @@
     "h1": [
      "Anxiety and Erectile Dysfunction"
     ],
-    "words": 1039
+    "words": 1046
    },
    "schema": [
     {
@@ -26762,7 +26762,7 @@
     "h1": [
      "Lifestyle and Erectile Dysfunction"
     ],
-    "words": 1010
+    "words": 1017
    },
    "schema": [
     {
@@ -27160,7 +27160,7 @@
     "h1": [
      "How to Choose an ED Clinic Abroad"
     ],
-    "words": 1048
+    "words": 1057
    },
    "schema": [
     {
@@ -27584,7 +27584,7 @@
     "h1": [
      "ED Cures for Men: 26 Questions Answered by a Urologist"
     ],
-    "words": 2763
+    "words": 2772
    },
    "schema": [
     {
@@ -27923,6 +27923,225 @@
      "reviewedBy": {
       "@id": "https://pshottreatment.com/#physician"
      }
+    },
+    {
+     "@type": "FAQPage",
+     "@id": "https://pshottreatment.com/ed-cures-for-men#faq",
+     "url": "https://pshottreatment.com/ed-cures-for-men",
+     "isPartOf": {
+      "@id": "https://pshottreatment.com/ed-cures-for-men#webpage"
+     },
+     "inLanguage": "en-GB",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "How to fix ED in men fast?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The fastest reliable option for most men is a PDE5 tablet such as sildenafil (Viagra) or tadalafil (Cialis), prescribed after a doctor checks your heart health and medicines. Tablets work within about 30 to 60 minutes but do not treat the cause. Fast fixes sold online, such as \"herbal Viagra\", are risky: many have been found to contain hidden prescription drugs. A lasting plan starts with finding out why the problem started."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "What is the best ED treatment for men?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "There is no single best treatment for every man. The best one fits the cause: tablets for many men, shockwave therapy for selected men with a blood-flow problem, penile injections or a vacuum device when tablets fail, and a penile implant when other options do not work. Treating diabetes, blood pressure, smoking and low testosterone matters alongside any ED treatment."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "What do urologists recommend for ED?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Urologists follow guidelines such as those of the European Association of Urology: assess the cause and risk factors first, start with lifestyle changes and PDE5 tablets used correctly, then consider shockwave therapy in selected men, penile injections, vacuum devices and a penile implant. PRP (P-Shot), stem cell and exosome treatments are experimental and are discussed only after assessment."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Is erectile dysfunction 100% curable?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not always. ED can go away when the cause can be removed, for example a medicine, stress, low testosterone or early blood-flow problems improved by lifestyle change. When blood vessels or nerves are damaged, for example by long-standing diabetes or prostate surgery, ED can usually be treated well but not always cured. Be cautious of any clinic that promises a 100% cure."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Can a man come back from ED and regain full erectile strength?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Many men do. Results depend on the cause, age and general health. Men whose ED comes from stress, lifestyle, medicines or hormones often recover well once the cause is treated. When blood vessels or nerves are affected, a combination of treatment, exercise, pelvic floor training and control of risk factors can improve erections, but full strength cannot be promised."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "What is the safest ED drug for seniors?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No single tablet is safest for every older man. Sildenafil and tadalafil are both widely used in older men after a doctor checks the heart, blood pressure and other medicines. They must never be combined with nitrate medicines for chest pain, and care is needed with some blood pressure and prostate medicines. The doctor may start with a lower dose."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "What is 10 times more powerful than Viagra?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No safe tablet is 10 times more powerful than Viagra. Products advertised that way are often unlicensed and may contain hidden or high doses of prescription drugs. When tablets are not enough, urologists use treatments that work differently, such as penile injections, which act directly in the penis, or a penile implant."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "How to increase blood flow to the penis?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Regular aerobic exercise, stopping smoking, losing weight, good sleep and controlling blood sugar, blood pressure and cholesterol all support blood flow to the penis. Pelvic floor exercises help keep blood in the penis during an erection. Medical options include PDE5 tablets and, in selected men, low-intensity shockwave therapy. A penile Doppler ultrasound can show whether blood flow is actually reduced."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "What vitamin helps men get hard?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No vitamin works like an ED tablet. Low vitamin D has been linked with ED, and correcting a real deficiency is sensible, but taking extra vitamins when your levels are normal has not been shown to improve erections. A blood test can show whether you are deficient."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Does B12 help you get hard?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Only if you are deficient. Severe vitamin B12 deficiency can damage nerves, which may affect erections, and treating it helps the nerves. Extra B12 does not improve erections in men with normal levels."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Is there anything natural that works as good as Viagra?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No natural product has been shown to work as well as prescription ED tablets. Some supplements, such as L-arginine or red ginseng, have small studies with mixed results. Exercise, weight loss and stopping smoking have the best evidence among natural approaches. Supplements sold as natural Viagra are a risk, because some have been found to contain undeclared drugs."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "What do Chinese men use for erectile dysfunction?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Prescription PDE5 tablets are widely used in China, as elsewhere. Traditional Chinese medicine also uses herbs such as ginseng, and red ginseng has some small studies, but the evidence is weak and quality varies. Herbal products bought online may contain hidden prescription drugs, so tell your doctor before taking them."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Can Vicks VapoRub help with ED?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. There is no evidence that Vicks VapoRub improves erections, and applying it to the penis can irritate or burn the sensitive skin. Do not use it for ED."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Why am I only getting semi-hard, or never 100% hard?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Erections that are only partly firm are a common early sign of ED. Causes include reduced blood flow, a venous leak (blood leaving the penis too quickly), diabetes, low testosterone, medicines, alcohol, tiredness and anxiety. If it keeps happening, an assessment with blood tests and sometimes a penile Doppler ultrasound can find the cause."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Does ED get worse with age?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ED becomes more common with age, because blood vessels, nerves and hormones change and other health problems become more frequent. It is not inevitable, and treating risk factors early can slow it down. New ED can also be an early warning sign of heart disease or diabetes."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Can a 75-year-old man still get an erection?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Many men in their 70s and older have erections, with or without treatment. Tablets, injections, vacuum devices and a penile implant can all be used in older men, chosen after checking the heart and other medicines. Age alone does not rule out treatment."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Why is my husband suddenly not getting hard?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sudden ED can be caused by stress, relationship problems, tiredness, alcohol or a new medicine. It can also be a sign of diabetes, heart disease or low testosterone. ED that comes on suddenly but with normal morning erections often points to a psychological cause. A check-up with a doctor is worth it, because ED can be an early sign of other health problems."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "How can I please my partner if I have ED?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Intimacy is more than penetration. Touch, oral sex, toys and taking time can keep sex satisfying while you treat the ED. Talking openly reduces pressure, which often helps erections too. Many couples find that treatment works better when the partner is involved in the plan."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "How can a partner help a man with erectile dysfunction?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Reduce pressure rather than increase it: focus on closeness and touch, avoid blame and encourage a medical check-up. More direct physical stimulation often helps, especially in older men. Couples counselling or sex therapy can help when anxiety or relationship stress plays a part."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Can a relationship survive erectile dysfunction?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Many couples stay close and satisfied while ED is treated. What matters most is talking about it, keeping intimacy and getting help instead of avoiding the subject. ED is common and treatable in most men."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "What is the main cause of erectile dysfunction?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In men over 40, the most common cause is reduced blood flow to the penis, linked to the same risk factors as heart disease: diabetes, high blood pressure, high cholesterol, smoking and obesity. Other causes include nerve damage (for example after prostate surgery or from diabetes), low testosterone, medicines, alcohol, stress and anxiety. Often several causes act together, which is why an assessment comes before treatment."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "What is the best medicine for erectile dysfunction permanently?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No tablet cures ED permanently. Sildenafil (Viagra) and tadalafil (Cialis) work while they are in the body; tadalafil lasts up to about 36 hours and can be taken daily at a low dose for a steadier effect. A lasting improvement comes from treating the cause: blood sugar, blood pressure, weight, smoking, testosterone and, in selected men, shockwave therapy or pelvic floor training."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "What is the best medicine for erectile dysfunction without side effects?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No ED medicine is completely free of side effects. Common ones with tablets are headache, flushing, a blocked nose, indigestion and, with tadalafil, back or muscle ache; they are usually mild and short-lived. Switching tablet or dose often helps. Tablets must never be taken with nitrate medicines for chest pain. Supplements sold as side-effect-free alternatives are not safer and may contain hidden drugs."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "What are the treatment options for ED beyond pills?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "When tablets do not work or are not suitable, options include penile self-injection with alprostadil or a mixed injection, alprostadil cream or pellets placed in the urethra, a vacuum erection device, low-intensity shockwave therapy in selected men and, when other treatments fail, a penile implant. Injections work for most men who do not respond to tablets, and an implant has the highest satisfaction rates in long-term studies."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "What is the latest treatment for erectile dysfunction?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The newest approaches are low-intensity shockwave therapy, which has growing evidence in selected men with blood-flow problems, and regenerative treatments such as PRP (P-Shot), stem cells and exosomes, which are still experimental and recommended mainly within research. Newer does not mean better: established treatments still work for most men, and any new option should come with honest evidence and a clear plan."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "What is the best natural drink for erectile dysfunction?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No drink treats ED. Beetroot juice, watermelon and pomegranate juice contain substances linked to blood-vessel health, but studies on erections are small and inconclusive. Cutting down on alcohol and sugary drinks, drinking enough water and choosing a Mediterranean-style diet are more useful for long-term erectile health."
+       }
+      }
+     ]
     }
    ]
   },
@@ -27941,7 +28160,7 @@
     "h1": [
      "ED Treatment in Turkey: 25 Questions Patients Ask"
     ],
-    "words": 3181
+    "words": 3188
    },
    "schema": [
     {
@@ -28320,6 +28539,217 @@
      "reviewedBy": {
       "@id": "https://pshottreatment.com/#physician"
      }
+    },
+    {
+     "@type": "FAQPage",
+     "@id": "https://pshottreatment.com/ed-treatment-turkey-questions#faq",
+     "url": "https://pshottreatment.com/ed-treatment-turkey-questions",
+     "isPartOf": {
+      "@id": "https://pshottreatment.com/ed-treatment-turkey-questions#webpage"
+     },
+     "inLanguage": "en-GB",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "Where can I get a P-Shot (Priapus Shot) in Turkey?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "UZ Clinic Antalya offers the P-Shot (penile PRP, sometimes called the Priapus Shot) after assessment by a urological surgeon, Dr. Niyazi Umut Özdemir, and through its affiliated clinic in Istanbul. The Standard P-Shot is £300 (about €360 / $395). The 2026 European Association of Urology (EAU) guideline says intracavernosal PRP for erectile dysfunction should be used only in a clinical-trial setting. Whichever clinic you choose, ask who performs the injection, how the PRP is prepared and what follow-up is included."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "How do I choose a clinic for erectile dysfunction treatment in Antalya?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Look for a named urologist, a plan based on the cause of your ED (often with blood tests and, when useful, penile Doppler ultrasound), honest evidence labels, an itemised written quote and a follow-up plan after you go home. UZ Clinic Antalya is a urologist-led male sexual health clinic at Kanyon Plaza, Muratpaşa, rated 4.5 on Google (47 reviews, October 2026). No clinic should promise a guaranteed result."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Can I get ED treatment in Istanbul as an international patient?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. UZ Clinic Antalya works with an affiliated clinic in Istanbul that offers penile Doppler ultrasound, P-Shot, shockwave therapy and stem cell therapy after assessment, at the same published prices. The coordinator advises whether Istanbul or Antalya suits your plan. Ask who will treat you in Istanbul and for their qualifications before you decide."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Is exosome therapy for ED available and safe in Turkey?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Some clinics in Turkey advertise exosome therapy for erectile dysfunction, but it is investigational: the evidence is very limited, there is no established protocol, and products are not standardised. At UZ Clinic Antalya it is considered only after specialist assessment and detailed informed consent. Be cautious of any provider that presents exosomes as proven or promises results."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Is it safe to travel to Turkey for erectile dysfunction treatment?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It can be, if you choose a qualified urologist, have a proper assessment and know what happens after you go home. Most ED treatments, such as P-Shot and shockwave sessions, are outpatient procedures. Before booking, check the doctor's credentials, get written consent and an itemised quote, plan the timing of multi-session courses and agree who you contact if a problem appears at home."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "How much does a P-Shot cost in the UK compared with Turkey?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "UK prices vary widely between clinics and depend on what the quote includes, so compare itemised quotes rather than headline prices. At UZ Clinic Antalya the Standard P-Shot is £300 (about €360 / $395) and the G-Cell Power P-Shot is £350 (about €420 / $460). Packages are 5% less than the same items priced separately. Add travel and accommodation when you compare."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Where can I get shockwave therapy for ED in Turkey, and what does it cost?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "UZ Clinic Antalya offers low-intensity shockwave therapy (Li-ESWT, EdSWT) after assessment, mainly for blood-flow related (vasculogenic) ED. A session is £110 (about €135 / $145); 6 sessions are £630 (about €750 / $820). The 2026 EAU guideline reports a mild average improvement from low-intensity shockwave therapy and gives a weak recommendation for selected men with vasculogenic ED. Patient selection matters."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Is the P-Shot worth it for erectile dysfunction?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends on the cause of your ED and on your expectations. Some trials report better erection scores after PRP, while a 2023 placebo-controlled trial found no difference. Established options such as PDE5 tablets, vacuum devices and injections should be discussed first. The P-Shot may be considered as an experimental option for selected men who understand that benefit is uncertain and not permanent."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "How long do P-Shot results last?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No one can say, and no permanent effect can be promised. Studies followed men for weeks to months, often up to six months, and results varied: some men noticed improvement, others none. If there is a benefit, how long it lasts differs between patients. Be cautious of any clinic that quotes a fixed duration, such as one or two years."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "What are the side effects of the P-Shot?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Reported side effects have mostly been minor: temporary pain, tenderness, bruising, redness or swelling where the injection was given. Bleeding, a haematoma or infection are possible, and the risk of bleeding is higher with blood thinners. Studies are small, so rare or long-term effects are not well known. Using your own blood avoids rejection but does not make an injection risk-free."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Does shockwave therapy really work for erectile dysfunction?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It can help some men, mainly those with mild to moderate blood-flow related (vasculogenic) ED. The 2026 EAU guideline reports a mild average improvement from low-intensity shockwave therapy and gives a weak recommendation for selected men with vasculogenic ED. It is less likely to help ED caused by severe nerve damage, after prostate surgery or by advanced vascular disease. The clinic protocol is 12 sessions, and benefit is not guaranteed."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "P-Shot vs shockwave therapy: which is better for ED?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Neither is better for everyone. Shockwave therapy is a non-invasive course of sessions with more evidence, aimed mainly at vasculogenic ED, and is classed as emerging. The P-Shot is a single injection of platelet-rich plasma and remains experimental. The right choice depends on the cause of your ED, which is why assessment, sometimes with penile Doppler ultrasound, comes first."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Does stem cell therapy work for erectile dysfunction?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It is not an established treatment. Stem cells are being studied as a regenerative approach, but studies are small, methods vary and no success rate can be promised. The 2026 EAU guideline considers the evidence for stem-cell therapy in ED insufficient for routine clinical use. Any use should follow specialist assessment and detailed informed consent, ideally as part of a clinical study."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "When is a penile implant the right option for ED?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A penile implant is an established surgical treatment, usually considered for severe ED when tablets, injections or vacuum devices have not worked or are unsuitable. A device placed inside the penis allows an erection on demand. Satisfaction rates are generally high, but it is an operation with risks such as infection or device failure, and it permanently changes the erectile tissue."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "What can I do if Viagra or Cialis doesn't work for my ED?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "First check how the tablet is taken: it needs sexual stimulation, the right dose and timing, and several attempts. Apparent failure is often due to incorrect use, a counterfeit product, a drug interaction or an untreated cause such as low testosterone, diabetes or poor blood flow. A urologist can check these, then discuss options such as penile injections, vacuum devices, shockwave therapy or, for severe ED, an implant."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Can erectile dysfunction be cured permanently?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sometimes. ED caused by a reversible factor, such as a medicine, low testosterone, anxiety or lifestyle, can improve or resolve once that cause is treated. ED from long-standing blood-vessel or nerve damage is usually managed rather than cured, for example with tablets, injections or an implant. No regenerative treatment, including the P-Shot, is proven to cure ED permanently."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Why do I have erectile dysfunction in my 30s?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ED in younger men is more common than many expect. Common reasons include performance anxiety, stress, depression and some antidepressants, alcohol, smoking, poor sleep, low testosterone and, less often, early blood-vessel disease or diabetes. Because ED can be an early warning sign of heart or metabolic problems, a check-up with a doctor is worthwhile even when anxiety seems the likely cause."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Can venous leak be cured?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No treatment is established as a cure for venous leak (venogenic ED). Treatment aims to give a reliable erection: optimised PDE5 tablets, vacuum devices, penile injections and, for severe ED, a penile implant. Venous surgery is not routinely recommended, and claims that PRP, supplements or a set number of shockwave sessions reverse venous leak are not supported by good evidence."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Does TRT help erectile dysfunction?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Testosterone therapy (TRT) helps mainly when low testosterone is confirmed with symptoms and repeated morning blood tests. It can improve desire and sometimes the response to ED tablets, but it does not repair blood vessels or nerves, so many men still have ED on TRT. In that case a urologist looks for other causes, such as blood flow, medicines or diabetes."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "What helps erectile dysfunction after prostate surgery?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Recovery after prostatectomy varies and can take many months, even with nerve-sparing surgery. A rehabilitation plan from a urologist often combines PDE5 tablets, vacuum devices and, when needed, penile injections to keep the tissue healthy while nerves recover. If erections do not return, a penile implant is an established option. Shockwave and PRP have limited evidence in this group."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Can diabetes-related erectile dysfunction be treated?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, although it can be harder to treat because diabetes affects both blood vessels and nerves. Good blood sugar, blood pressure and cholesterol control help. Options include PDE5 tablets, penile injections, vacuum devices and, for severe ED, an implant. Shockwave therapy may be considered in selected men with blood-flow related ED. Men with diabetes and ED should also have a heart check."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "What tests do I need before ED treatment?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most men need a medical history, an examination and blood tests such as glucose or HbA1c, cholesterol and morning testosterone. A penile Doppler ultrasound is used in selected men to measure blood flow, for example before shockwave therapy or when venous leak is suspected. At UZ Clinic Antalya, blood tests are £110 (about €135 / $145), or £345 (about €410 / $450) together with a penile Doppler."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Where can I get a penile Doppler ultrasound in Antalya?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Penile Doppler ultrasound is performed at UZ Clinic Antalya (and at the affiliated clinic in Istanbul) when the urologist advises it. It is €300 (about £255 / $330), or £345 (about €410 / $450) together with comprehensive blood tests. The scan measures blood flow into and out of the penis and helps separate arterial problems from venous leak. Earlier reports can be sent for review first."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "How long do I need to stay in Antalya for ED treatment?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends on the plan. An assessment with blood tests and a penile Doppler ultrasound, or a P-Shot, can usually be done within a short stay of a few days, including the consultation and a check afterwards. A full shockwave course is 12 sessions given 2 to 3 times a week in two blocks of 6 with a 3-week gap, so it is often split over two trips. The coordinator plans timing after reviewing your case."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Who is Dr. Niyazi Umut Özdemir?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Op. Dr. Niyazi Umut Özdemir is a urologist and urological surgeon in Antalya, Turkey, and the founder of UZ Clinic Antalya. He studied medicine at Ege University, specialised in urology and holds Turkish Association of Urology board certification. His clinical focus is erectile dysfunction, penile rehabilitation and male sexual health. He is a member of the Turkish Urological Association and the European Association of Urology."
+       }
+      }
+     ]
     }
    ]
   },

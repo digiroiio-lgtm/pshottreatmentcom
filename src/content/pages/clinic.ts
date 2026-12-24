@@ -85,7 +85,7 @@ export const clinicPages: PageDef[] = [
     blocks: [
       {
         type: "text",
-        heading: "How an implant works",
+        heading: "How does a penile implant work?",
         id: "how",
         paragraphs: [
           "Implants are inflatable or malleable devices placed during an operation. They do not change sensation or desire, but allow an erection to be created when wanted.",
@@ -93,7 +93,7 @@ export const clinicPages: PageDef[] = [
       },
       {
         type: "text",
-        heading: "Who may be considered",
+        heading: "Who is a penile implant for?",
         id: "who",
         bullets: [
           "Men with severe ED who have not responded to, or cannot use, tablets, injections or devices.",
@@ -103,7 +103,7 @@ export const clinicPages: PageDef[] = [
       },
       {
         type: "table",
-        heading: "Penile implant prices in Turkey",
+        heading: "How much does a penile implant cost in Turkey?",
         id: "prices",
         intro: "3-piece inflatable implants, placed by a urological surgeon in Antalya or Istanbul. The surgeon recommends the device for your anatomy and history.",
         caption: "Penile implant surgery packages at UZ Clinic",
@@ -532,10 +532,10 @@ export const clinicPages: PageDef[] = [
       { type: "price" },
       {
         type: "text",
-        heading: "P Shot UK price vs Turkey: why quotes vary",
+        heading: "P Shot UK price vs Turkey: why do quotes vary?",
         id: "uk-price",
         paragraphs: [
-          "Searching for a P-Shot price in the UK usually returns a wide range of figures. This site does not publish other clinics' prices, because quotes change and are rarely like for like. What makes them differ is more useful to know.",
+          "Searching for a [P-Shot](/p-shot) price in the UK usually returns a wide range of figures. This site does not publish other clinics' prices, because quotes change and are rarely like for like. What makes them differ is more useful to know.",
         ],
         bullets: [
           "One session or a course: some quotes are per injection session, others cover several sessions.",
@@ -548,7 +548,7 @@ export const clinicPages: PageDef[] = [
       },
       {
         type: "text",
-        heading: "Questions to ask when comparing quotations",
+        heading: "What should I ask when comparing P-Shot quotes?",
         id: "compare",
         bullets: [
           "Is the quote for one session or a course?",
@@ -745,7 +745,7 @@ export const clinicPages: PageDef[] = [
         heading: "Our principles",
         bullets: [
           "Topic selection: we prioritise questions that affect diagnosis, treatment choice, safety, informed consent and cost.",
-          "Sources: guidelines and regulators first, then systematic reviews and controlled trials. Anonymous testimonials and forum posts are not medical evidence.",
+          "Sources: guidelines and regulators first, then systematic reviews and controlled trials. Anonymous testimonials and forum posts are not medical [evidence](/evidence-methodology).",
           "Claims: we distinguish proposed mechanisms from demonstrated patient outcomes.",
           "Medical review: pages show an update date. A page is described as medically reviewed only after the physician has actually reviewed it.",
           "Commercial separation: calls to action must not imply diagnosis, eligibility or guaranteed outcomes.",
