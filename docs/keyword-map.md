@@ -69,3 +69,15 @@ Türkiye and Turkey are the same country and share one set of pages (the term is
 | niyazi umut özdemir (15, pos 36) | /dr-niyazi-umut-ozdemir | H1/title "Op. Dr. Niyazi Umut Özdemir, Urologist in Antalya"; Physician.alternateName |
 | priapus-shot behandeling (49, Dutch) | /nl/priapus-shot | Dutch adaptation of /p-shot, hreflang en-GB ↔ nl |
 | doppler ultralyd penis, doppler scanning rejsningsproblemer (Danish, ~20) | /da/penil-doppler-ultralyd | Danish adaptation of /penile-doppler-ultrasound, hreflang en-GB ↔ da |
+
+## Danish cluster and Peyronie's (2026-12-24)
+
+GSC 23 Nov–22 Dec 2026: the Danish Doppler page had 326 impressions at position 17 and 0 clicks.
+
+| Query (impressions, position) | Page | Change |
+| --- | --- | --- |
+| doppler ultralyd penis (96, 21), doppler scanning rejsningsproblemer (79, 7.6), ultralydsscanning penis (52, 27), ultralyd rejsningsproblemer (35, 26), blodflow penis undersøgelse (26, 16), undersøgelse af blodtilførsel til penis (13, 29) | /da/penil-doppler-ultralyd | Title/H1 "Ultralydsscanning af penis (Doppler) ved rejsningsproblemer"; new "blodtilførsel og blodflow" section |
+| plaque penis ultralyd (13, 27) | /da/peyronies-sygdom (new) | Danish Peyronie's guide, hreflang ↔ /peyronies-disease |
+| rejsning efter prostataoperation (3, 10) | /da/rejsning-efter-prostataoperation (new) | hreflang ↔ /erectile-dysfunction-after-prostate-surgery |
+| Peyronie's disease, curved penis (clinic treats it) | /peyronies-disease (new) | English guide; in nav "ED Conditions" |
+| penile doppler ultrasound procedure (15, 84) | /penile-doppler-ultrasound | H2 "How is a penile Doppler ultrasound done? Procedure step by step" |
