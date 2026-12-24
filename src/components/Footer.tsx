@@ -38,6 +38,7 @@ export default function Footer() {
           <Link href="/editorial-policy" className="hover:text-white inline-block py-2">Editorial policy</Link>
           <Link href="/evidence-methodology" className="hover:text-white inline-block py-2">Evidence methodology</Link>
           <Link href="/privacy" className="hover:text-white inline-block py-2">Privacy</Link>
+          <Link href="/medical-disclaimer" className="hover:text-white inline-block py-2">Medical disclaimer</Link>
           <CookieSettingsButton />
         </p>
       </div>

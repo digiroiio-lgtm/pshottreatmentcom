@@ -757,7 +757,7 @@ export const clinicPages: PageDef[] = [
       { q: "Who writes the medical content on this site?", a: "The content is prepared for UZ Clinic Antalya and shows the date of its latest update. Pages are described as medically reviewed only when Dr. Niyazi Umut Özdemir has reviewed them." },
       { q: "How are experimental treatments described?", a: "Treatments are labelled as established, emerging or experimental, with their evidence status and limits stated next to the treatment, not hidden below it." },
     ],
-    related: ["/press", "/evidence-methodology", "/about", "/dr-niyazi-umut-ozdemir", "/ed-evidence-tracker"],
+    related: ["/medical-disclaimer", "/press", "/evidence-methodology", "/about", "/dr-niyazi-umut-ozdemir", "/ed-evidence-tracker"],
   },
   {
     path: "/evidence-methodology",
@@ -801,7 +801,70 @@ export const clinicPages: PageDef[] = [
       { q: "Which sources carry the most weight?", a: "Clinical guidelines and regulators come first, followed by systematic reviews and randomised controlled trials. Clinic observations and patient anecdotes cannot establish safety or effectiveness." },
       { q: "What happens when sources disagree?", a: "We report the disagreement and prioritise the current guideline position. For PRP and ED, positive trials exist alongside a negative placebo-controlled trial, so PRP is described as experimental." },
     ],
-    related: ["/editorial-policy", "/about", "/ed-evidence-tracker"],
+    related: ["/medical-disclaimer", "/editorial-policy", "/about", "/ed-evidence-tracker"],
+  },
+  {
+    path: "/medical-disclaimer",
+    metaTitle: "Medical Disclaimer | UZ Clinic Antalya",
+    description:
+      "What the medical information on this site can and cannot do: evidence labels, experimental treatments, no guaranteed results and when to seek urgent help.",
+    h1: "Medical Disclaimer",
+    eyebrow: "Legal",
+    kind: "legal",
+    medical: false,
+    answer: {
+      q: "Can I use this website to decide on treatment?",
+      a: "No. The information on this site is general and cannot replace an assessment by a doctor who knows your history. It helps you understand options and prepare questions. Whether a treatment is suitable for you, and what result is realistic, is decided only after a medical assessment.",
+    },
+    ctaLabel: "Ask the Urologist",
+    modified: DATE,
+    priority: 0.2,
+    blocks: [
+      {
+        type: "text",
+        heading: "General information, not a diagnosis",
+        id: "general",
+        paragraphs: [
+          "Pages on this site describe conditions, tests and treatments in general terms. They do not diagnose you, recommend a treatment for you or start a doctor-patient relationship. The assessment form is not a diagnosis.",
+        ],
+      },
+      {
+        type: "table",
+        heading: "How we label the evidence",
+        id: "labels",
+        caption: "Evidence labels used on treatment pages",
+        headers: ["Label", "Meaning"],
+        rows: [
+          ["Established", "Supported by clinical guidelines for appropriate patients, such as PDE5 tablets or penile Doppler ultrasound."],
+          ["Emerging", "Promising evidence with limits, such as low-intensity shockwave therapy for selected men."],
+          ["Experimental", "Not proven; guidelines advise use in research settings, such as PRP (P-Shot), stem cell or exosome therapy for ED."],
+          ["Individualised", "Depends on your situation; the doctor explains the options after assessment."],
+        ],
+      },
+      {
+        type: "text",
+        heading: "No guaranteed results",
+        id: "results",
+        paragraphs: [
+          "No treatment can be guaranteed to work for every man. Suitability and expected benefit vary between patients and depend on the cause of the problem. Patient experiences on this site are individual and do not predict your result. Photos marked illustrative are not of patients or the clinic.",
+        ],
+      },
+      {
+        type: "callout",
+        tone: "caution",
+        title: "When to seek urgent medical help",
+        text: "Do not use this site, the form or WhatsApp for emergencies. Seek urgent care for chest pain, sudden weakness or numbness, an erection lasting more than four hours, penile injury, heavy bleeding, fever or spreading redness after a procedure.",
+      },
+      {
+        type: "text",
+        heading: "Review and updates",
+        id: "review",
+        paragraphs: [
+          "Medical pages are written to the editorial policy and evidence methodology and reviewed by the clinic's urologist; the review date is shown on each page. Guidelines change, so check the date and ask the doctor about anything that affects you.",
+        ],
+      },
+    ],
+    related: ["/editorial-policy", "/evidence-methodology", "/ed-evidence-tracker", "/privacy"],
   },
   {
     path: "/privacy",
@@ -914,6 +977,6 @@ export const clinicPages: PageDef[] = [
         ],
       },
     ],
-    related: ["/erectile-dysfunction-assessment", "/about"],
+    related: ["/medical-disclaimer", "/erectile-dysfunction-assessment", "/about"],
   },
 ];
