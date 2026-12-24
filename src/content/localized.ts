@@ -6,7 +6,7 @@ import { formatPrice, itemPrice, packagePrice, REFERENCE_RATES_DATE } from "@/li
 import type { FaqItem } from "./types";
 import { DATE } from "./shared";
 
-export type Lang = "nl" | "da" | "de" | "sv";
+export type Lang = "nl" | "da" | "de" | "sv" | "ar";
 
 export type LocalizedSection = { heading: string; id: string; paragraphs?: string[]; bullets?: string[]; steps?: { title: string; text: string }[] };
 
@@ -88,6 +88,24 @@ const svUi: LocalizedPage["ui"] = {
   moreInLanguage: "Fler sidor på svenska",
 };
 
+const arUi: LocalizedPage["ui"] = {
+  home: "الرئيسية",
+  takeaways: "باختصار",
+  faq: "أسئلة شائعة",
+  sources: "المصادر",
+  cta: "اطلب تقييمًا سريًا",
+  ctaText: "أرسل تاريخك المرضي وأي تقارير سابقة عبر واتساب أو النموذج. يتواصل معك منسق المرضى، ويقيّم طبيب المسالك البولية ما إذا كان الفحص مناسبًا لك.",
+  whatsapp: "راسل العيادة على واتساب",
+  englishVersion: "هذه الصفحة ملخص باللغة العربية. الدليل الكامل باللغة الإنجليزية:",
+  englishLink: "Penile Doppler ultrasound for erectile dysfunction",
+  confidential: "خاص وسري. لا تحتاج إلى الاتصال هاتفيًا.",
+  doctorHeading: "من يقيّم حالتك: الدكتور نيازي أوموت أوزدمير",
+  doctorText: "طبيب وجرّاح مسالك بولية في أنطاليا ومؤسس عيادة UZ Clinic. درس الطب في جامعة إيجه، وهو اختصاصي مسالك بولية معتمد من الجمعية التركية لجراحة المسالك البولية. يركّز على ضعف الانتصاب وإعادة التأهيل القضيبي والصحة الجنسية للرجل.",
+  disclaimer: "تقدّم هذه الصفحة معلومات عامة ولا تضع تشخيصًا. تختلف الملاءمة والنتيجة المتوقعة من شخص لآخر ولا تُحدَّد إلا بعد تقييم طبي. اطلب المساعدة الطبية فورًا عند ألم الصدر أو أعراض عصبية مفاجئة أو إصابة في القضيب أو انتصاب يستمر أكثر من أربع ساعات.",
+  related: "اقرأ المزيد (باللغة الإنجليزية)",
+  moreInLanguage: "صفحات أخرى بالعربية",
+};
+
 const eur = (n: number) => formatPrice(n, "EUR");
 const gbp = (n: number) => formatPrice(n, "GBP");
 
@@ -131,6 +149,8 @@ const pshotEur = eur(itemPrice("pshot", "EUR"));
 const gcellEur = eur(itemPrice("gcell", "EUR"));
 const dopplerEur = eur(itemPrice("doppler", "EUR"));
 const bloodDopplerEur = eur(packagePrice("bloodDoppler", "EUR"));
+const dopplerUsd = formatPrice(itemPrice("doppler", "USD"), "USD");
+const bloodDopplerUsd = formatPrice(packagePrice("bloodDoppler", "USD"), "USD");
 
 export const localizedPages: LocalizedPage[] = [
   {
@@ -822,6 +842,85 @@ export const localizedPages: LocalizedPage[] = [
     modified: DATE,
     ui: svUi,
   },
+  {
+    lang: "ar",
+    path: "/ar/penile-doppler",
+    enPath: "/penile-doppler-ultrasound",
+    metaTitle: "فحص دوبلر القضيب لضعف الانتصاب في تركيا | أنطاليا",
+    description: `فحص دوبلر القضيب يقيس تدفق الدم لمعرفة سبب ضعف الانتصاب. كيف يُجرى الفحص، هل هو مؤلم، والسعر في أنطاليا (${dopplerUsd}).`,
+    h1: "فحص دوبلر القضيب لمعرفة سبب ضعف الانتصاب",
+    breadcrumb: "فحص دوبلر القضيب",
+    eyebrow: "فحص تشخيصي، دليل بالعربية",
+    evidenceLabel: "فحص معتمد",
+    answer: {
+      q: "ما هو فحص دوبلر القضيب؟",
+      a: "فحص دوبلر القضيب (الموجات فوق الصوتية الدوبلرية) يقيس كيف يتدفق الدم إلى القضيب ويخرج منه. يساعد طبيب المسالك البولية على معرفة ما إذا كان ضعف الانتصاب ناتجًا عن ضعف تدفق الدم في الشرايين أو عن تسرّب وريدي، وهذا قد يغيّر العلاج المناسب. يُستخدم الفحص لدى بعض الرجال وليس للجميع، ولا يعالج ضعف الانتصاب بحد ذاته.",
+    },
+    takeaways: [
+      "يُظهر مدى جودة تدفق الدم إلى القضيب وبقائه فيه أثناء الانتصاب.",
+      "يميّز بين ضعف التروية الشريانية والتسرّب الوريدي.",
+      `السعر في UZ Clinic أنطاليا: ${dopplerUsd} (حوالي ${dopplerEur}).`,
+    ],
+    sections: [
+      {
+        heading: "كيف يُجرى فحص دوبلر القضيب؟",
+        id: "procedure",
+        steps: [
+          { title: "التحضير", text: "يراجع الطبيب تاريخك المرضي ويشرح الفحص، ويخبرك إذا كان أي دواء يحتاج إلى تعديل." },
+          { title: "إحداث الانتصاب", text: "في الغالب تُحقن جرعة صغيرة من دواء موسّع للأوعية في القضيب لإحداث انتصاب." },
+          { title: "الفحص بالموجات فوق الصوتية", text: "يقيس المسبار سرعة تدفق الدم في شرايين القضيب ويقيّم ما إذا كان الدم يبقى داخله." },
+          { title: "تفسير النتائج", text: "يقيّم طبيب المسالك البولية النتائج مع تاريخك المرضي والفحص السريري." },
+        ],
+      },
+      {
+        heading: "ماذا تُظهر نتائج الفحص؟",
+        id: "results",
+        paragraphs: [
+          "ينظر الطبيب عادةً إلى سرعة دخول الدم إلى القضيب (السرعة الانقباضية القصوى) وإلى سرعة التدفق في المرحلة الانبساطية. انخفاض السرعة القصوى قد يشير إلى ضعف التروية الشريانية، بينما ارتفاع السرعة الانبساطية قد يشير إلى تسرّب وريدي. يمكن للفحص أيضًا أن يُظهر تكلّسات أو لويحة في القضيب كما في مرض بيروني (انحناء القضيب).",
+        ],
+      },
+      {
+        heading: "هل الفحص مؤلم؟ وما هي المخاطر؟",
+        id: "risks",
+        bullets: [
+          "قد تسبب الحقنة انزعاجًا قصيرًا، أما الفحص نفسه فلا يسبب ألمًا.",
+          "نادرًا ما يسبب الدواء انتصابًا يطول أكثر من اللازم. اطلب المساعدة الطبية فورًا إذا استمر الانتصاب أكثر من أربع ساعات.",
+          "التوتر أثناء الفحص قد يحدّ من الانتصاب ومن دقة القياسات، ويأخذ الطبيب ذلك في الاعتبار.",
+          "كثير من الرجال يُعالَجون دون فحص دوبلر. يكون الفحص أكثر فائدة عند الاشتباه بمشكلة في تدفق الدم.",
+        ],
+      },
+      {
+        heading: "كم سعر فحص دوبلر القضيب في تركيا؟",
+        id: "price",
+        paragraphs: [
+          `في UZ Clinic أنطاليا يبلغ سعر فحص دوبلر القضيب ${dopplerUsd} (حوالي ${dopplerEur}). ومع تحاليل الدم الشاملة يبلغ سعر الباقة ${bloodDopplerUsd} (حوالي ${bloodDopplerEur}). الأسعار نفسها في إسطنبول.`,
+          `تؤكد خطة العلاج المكتوبة المبلغ الإجمالي قبل الحجز. تعتمد الأسعار بالدولار واليورو على أسعار صرف مرجعية ثابتة بتاريخ ${REFERENCE_RATES_DATE}.`,
+        ],
+      },
+      {
+        heading: "الفحص في أنطاليا: كيف تتم الرحلة من دول الخليج",
+        id: "travel",
+        bullets: [
+          "ابدأ بتقييم سري عن بُعد: أرسل تاريخك المرضي وأدويتك وأي تقارير دوبلر سابقة.",
+          "يقرر الطبيب ما إذا كان فحص جديد ضروريًا أم أن تقريرًا سابقًا يكفي.",
+          "يمكن إجراء الفحص ضمن التقييم الشخصي في أنطاليا دون الحاجة إلى رحلة إضافية.",
+          "تقع العيادة في كانيون بلازا، شارع بولنت أجاويد، موراتباشا، أنطاليا، وهناك عيادة شريكة في إسطنبول. يمكن للمنسق ترتيب الفندق والتنقلات.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "هل فحص دوبلر القضيب مؤلم؟", a: "قد تسبب الحقنة انزعاجًا قصيرًا، أما الفحص نفسه فلا يسبب ألمًا. تختلف التجربة من شخص لآخر." },
+      { q: "كم سعر فحص دوبلر القضيب في أنطاليا؟", a: `يبلغ السعر ${dopplerUsd} (حوالي ${dopplerEur}) في UZ Clinic أنطاليا، ومع تحاليل الدم الشاملة ${bloodDopplerUsd}.` },
+      { q: "هل أحتاج إلى فحص دوبلر قبل العلاج؟", a: "ليس دائمًا. يكون الفحص أكثر فائدة عند الاشتباه بمشكلة في تدفق الدم أو قبل بعض العلاجات، ويقرر الطبيب ذلك." },
+      { q: "هل يمكنني إرسال تقرير دوبلر قديم؟", a: "نعم. أرسله مع حالتك وسيقيّم الطبيب ما إذا كان كافيًا أم أن فحصًا جديدًا سيعطي معلومات أكثر." },
+      { q: "هل تتحدث العيادة العربية؟", a: "يتم التواصل باللغة الإنجليزية أو التركية. يمكنك إرسال أسئلتك بالإنجليزية عبر واتساب أو النموذج." },
+    ],
+    sources: ["eau2026", "aua2018"],
+    faqHeading: "أسئلة شائعة عن فحص دوبلر القضيب",
+    whatsappMessage: "Hello, I found you via the Arabic page and I am interested in a penile Doppler ultrasound. I would like a confidential assessment.",
+    modified: DATE,
+    ui: arUi,
+  },
 ];
 
 export const getLocalizedPage = (path: string) => localizedPages.find((p) => p.path === path);
@@ -841,10 +940,10 @@ export const languageLinks: Record<string, { lang: Lang; label: string; path: st
   "/price": [{ lang: "nl", label: "Priapus-shot prijs in het Nederlands", path: "/nl/priapus-shot" }, { lang: "de", label: "Priapus-Shot Kosten (Deutsch)", path: "/de/priapus-shot" }, { lang: "sv", label: "P-Shot pris (svenska)", path: "/sv/p-shot" }],
   "/p-shot-turkey": [{ lang: "nl", label: "Priapus-shot in Turkije (Nederlands)", path: "/nl/priapus-shot" }, { lang: "de", label: "Priapus-Shot in der Türkei (Deutsch)", path: "/de/priapus-shot" }, { lang: "sv", label: "P-Shot i Turkiet (svenska)", path: "/sv/p-shot" }],
   "/p-shot-antalya": [{ lang: "nl", label: "Priapus-shot in Antalya (Nederlands)", path: "/nl/priapus-shot" }, { lang: "de", label: "Priapus-Shot in Antalya (Deutsch)", path: "/de/priapus-shot" }, { lang: "sv", label: "P-Shot i Antalya (svenska)", path: "/sv/p-shot" }],
-  "/penile-doppler-ultrasound": [{ lang: "da", label: "Læs denne guide på dansk", path: "/da/penil-doppler-ultralyd" }, { lang: "sv", label: "Läs guiden på svenska", path: "/sv/doppler-ultraljud-penis" }, { lang: "de", label: "Venöses Leck und Penis-Doppler (Deutsch)", path: "/de/venoeses-leck" }],
-  "/penile-doppler-antalya": [{ lang: "da", label: "Penil Doppler-ultralyd i Antalya (dansk)", path: "/da/penil-doppler-ultralyd" }, { lang: "sv", label: "Doppler-ultraljud av penis i Antalya (svenska)", path: "/sv/doppler-ultraljud-penis" }],
-  "/venous-leak": [{ lang: "da", label: "Penil Doppler-ultralyd (dansk)", path: "/da/penil-doppler-ultralyd" }, { lang: "de", label: "Diesen Ratgeber auf Deutsch lesen", path: "/de/venoeses-leck" }, { lang: "sv", label: "Doppler-ultraljud av penis (svenska)", path: "/sv/doppler-ultraljud-penis" }],
-  "/peyronies-disease": [{ lang: "da", label: "Læs denne guide på dansk", path: "/da/peyronies-sygdom" }],
+  "/penile-doppler-ultrasound": [{ lang: "da", label: "Læs denne guide på dansk", path: "/da/penil-doppler-ultralyd" }, { lang: "sv", label: "Läs guiden på svenska", path: "/sv/doppler-ultraljud-penis" }, { lang: "de", label: "Venöses Leck und Penis-Doppler (Deutsch)", path: "/de/venoeses-leck" }, { lang: "ar", label: "اقرأ هذا الدليل بالعربية", path: "/ar/penile-doppler" }],
+  "/penile-doppler-antalya": [{ lang: "da", label: "Penil Doppler-ultralyd i Antalya (dansk)", path: "/da/penil-doppler-ultralyd" }, { lang: "sv", label: "Doppler-ultraljud av penis i Antalya (svenska)", path: "/sv/doppler-ultraljud-penis" }, { lang: "ar", label: "فحص دوبلر القضيب في أنطاليا (بالعربية)", path: "/ar/penile-doppler" }],
+  "/venous-leak": [{ lang: "da", label: "Penil Doppler-ultralyd (dansk)", path: "/da/penil-doppler-ultralyd" }, { lang: "de", label: "Diesen Ratgeber auf Deutsch lesen", path: "/de/venoeses-leck" }, { lang: "sv", label: "Doppler-ultraljud av penis (svenska)", path: "/sv/doppler-ultraljud-penis" }, { lang: "ar", label: "فحص دوبلر القضيب (بالعربية)", path: "/ar/penile-doppler" }],
+  "/peyronies-disease": [{ lang: "da", label: "Læs denne guide på dansk", path: "/da/peyronies-sygdom" }, { lang: "ar", label: "فحص دوبلر القضيب (بالعربية)", path: "/ar/penile-doppler" }],
   "/penile-implant": [
     { lang: "da", label: "Peyronies sygdom (dansk)", path: "/da/peyronies-sygdom" },
     { lang: "da", label: "Rejsning efter prostataoperation (dansk)", path: "/da/rejsning-efter-prostataoperation" },

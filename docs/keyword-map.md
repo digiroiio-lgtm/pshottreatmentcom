@@ -102,3 +102,10 @@ GSC Aug–Dec 2026: Germany 48 impressions, all English queries (price, "uz clin
 | /de/venoeses-leck | /venous-leak | venöses Leck, venöse Insuffizienz |
 | /sv/doppler-ultraljud-penis | /penile-doppler-ultrasound | ultraljud penis blodflöde |
 | /sv/p-shot | /p-shot | P-Shot / Priapus Shot pris, Turkiet |
+
+## GSC review 2026-12-24: venous leak and Arabic
+
+| Query / signal | Page | Change |
+| --- | --- | --- |
+| venous leak specialist (7, pos 60); venous leak treatment (10, pos 75) | /venous-leak | Title "…Tests and Treatment by a Urologist"; 6-step specialist approach with central prices; 3 FAQs; more internal links |
+| فحص دوبلر للقضيب (1 click), فحص تدفق الدم للقضيب, فحص سبب ضعف الانتصاب بالدوبلر | /ar/penile-doppler (new, RTL) | Arabic Doppler guide, USD + EUR prices, hreflang ar ↔ /penile-doppler-ultrasound |
