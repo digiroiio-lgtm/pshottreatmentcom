@@ -20,6 +20,8 @@ export const breadcrumbLabels: Record<string, string> = {
   "/nano-therapy-erectile-dysfunction": "Nano therapy",
   "/vasculogenic-erectile-dysfunction": "Vasculogenic ED",
   "/venous-leak": "Venous leak",
+  "/ed-cures-for-men": "ED cures for men",
+  "/pelvic-floor-therapy-erectile-dysfunction": "Pelvic floor therapy",
   "/peyronies-disease": "Peyronie's disease",
   "/erectile-dysfunction-after-prostate-surgery": "ED after prostate surgery",
   "/diabetes-erectile-dysfunction": "Diabetes and ED",
