@@ -63,7 +63,7 @@ export const growthPages: PageDef[] = [
           "Adjusting the PDE5 inhibitor, dose or schedule under medical advice.",
           "Treating the underlying cause, such as blood sugar, blood pressure or testosterone deficiency.",
           "Vacuum erection devices and intracavernosal injections, which are established options when tablets are unsuitable or ineffective.",
-          "Low-intensity shockwave therapy for selected men with vasculogenic ED. The EAU recommendation is weak.",
+          "Low-intensity [shockwave therapy](/shockwave-therapy-ed) for selected men with vasculogenic ED. The EAU recommendation is weak.",
           "Experimental options such as PRP, stem cells and exosomes, discussed only after assessment. " + EAU_PRP,
           "A penile implant for severe ED that does not respond to other treatment.",
         ],
@@ -386,7 +386,7 @@ export const growthPages: PageDef[] = [
         bullets: [
           "Medical and sexual history, medicines, alcohol, tobacco and drug use.",
           "Blood pressure, blood sugar (glucose or HbA1c), cholesterol and, when indicated, morning testosterone.",
-          "Penile Doppler ultrasound only in selected men, for example if a blood-flow problem is suspected.",
+          "[Penile Doppler ultrasound](/penile-doppler-ultrasound) only in selected men, for example if a blood-flow problem is suspected.",
         ],
       },
       {
@@ -534,7 +534,7 @@ export const growthPages: PageDef[] = [
           "Blood pressure, pulse and general examination.",
           "Blood tests such as glucose or HbA1c and cholesterol; morning testosterone when indicated.",
           "A cardiovascular risk review, with referral to a GP or cardiologist when appropriate.",
-          "Penile Doppler ultrasound in selected men to assess blood flow.",
+          "[Penile Doppler ultrasound](/penile-doppler-ultrasound) in selected men to assess blood flow.",
         ],
       },
       {
@@ -665,7 +665,7 @@ export const growthPages: PageDef[] = [
         cards: [
           { title: "Do not stop abruptly", text: "Sudden discontinuation can cause withdrawal symptoms and a return of depression." },
           { title: "Tell the prescriber", text: "Dose, timing, switching or adding another medicine are options only the prescriber can weigh." },
-          { title: "Look for other causes", text: "Blood pressure, diabetes, testosterone, alcohol, sleep and relationship stress often contribute." },
+          { title: "Look for other causes", text: "Blood pressure, [diabetes](/diabetes-erectile-dysfunction), testosterone, alcohol, sleep and relationship stress often contribute." },
           { title: "Consider talking therapy", text: "Counselling or sex therapy can help alongside medical treatment." },
         ],
       },
@@ -791,7 +791,7 @@ export const growthPages: PageDef[] = [
         cards: [
           { title: "Smoking", text: "Damages the lining of blood vessels. Stopping can support vascular health, though recovery varies." },
           { title: "Alcohol", text: "Heavy drinking can impair erections and lower testosterone; moderation helps." },
-          { title: "Weight and activity", text: "Obesity and inactivity are linked to ED and to diabetes and heart disease. Regular exercise helps vessels and mood." },
+          { title: "Weight and activity", text: "Obesity and inactivity are linked to ED and to [diabetes](/diabetes-erectile-dysfunction) and [heart disease](/ed-and-heart-disease). Regular exercise helps vessels and mood." },
           { title: "Sleep and sleep apnoea", text: "Poor sleep and untreated sleep apnoea are linked to low energy, hormone changes and sexual problems. A doctor can arrange testing." },
         ],
       },
@@ -1270,7 +1270,7 @@ export const growthPages: PageDef[] = [
         heading: "7. Where can I get shockwave therapy for ED in Turkey, and what does it cost?",
         id: "shockwave",
         paragraphs: [
-          `UZ Clinic Antalya offers low-intensity shockwave therapy (Li-ESWT, EdSWT) after assessment, mainly for blood-flow related (vasculogenic) ED. A session is ${priceText("eswt")}; 6 sessions are ${packageText("eswt6")}. The 2026 EAU guideline reports a mild average improvement from low-intensity shockwave therapy and gives a weak recommendation for selected men with vasculogenic ED. Patient selection matters.`,
+          `UZ Clinic Antalya offers low-intensity shockwave therapy (Li-ESWT, EdSWT) after assessment, mainly for blood-flow related (vasculogenic) ED. A session is ${priceText("eswt")}; 6 sessions are ${packageText("eswt6")}. The 2026 EAU guideline reports a mild average improvement from low-intensity [shockwave therapy](/shockwave-therapy-ed) and gives a weak recommendation for selected men with vasculogenic ED. Patient selection matters.`,
         ],
       },
       {
@@ -1390,7 +1390,7 @@ export const growthPages: PageDef[] = [
         heading: "22. What tests do I need before ED treatment?",
         id: "tests",
         paragraphs: [
-          `Most men need a medical history, an examination and blood tests such as glucose or HbA1c, cholesterol and morning testosterone. A penile Doppler ultrasound is used in selected men to measure blood flow, for example before shockwave therapy or when venous leak is suspected. At UZ Clinic Antalya, blood tests are ${priceText("bloodTests")}, or ${packageText("bloodDoppler")} together with a penile Doppler.`,
+          `Most men need a medical history, an examination and blood tests such as glucose or HbA1c, cholesterol and morning testosterone. A penile Doppler ultrasound is used in selected men to measure blood flow, for example before shockwave therapy or when venous leak is suspected. At UZ Clinic Antalya, blood tests are ${priceText("bloodTests")}, or ${packageText("bloodDoppler")} together with a [penile Doppler](/penile-doppler-ultrasound).`,
         ],
       },
       {
@@ -1398,7 +1398,7 @@ export const growthPages: PageDef[] = [
         heading: "23. Where can I get a penile Doppler ultrasound in Antalya?",
         id: "doppler",
         paragraphs: [
-          `Penile Doppler ultrasound is performed at UZ Clinic Antalya (and at the affiliated clinic in Istanbul) when the urologist advises it. It is ${priceText("doppler")}, or ${packageText("bloodDoppler")} together with comprehensive blood tests. The scan measures blood flow into and out of the penis and helps separate arterial problems from venous leak. Earlier reports can be sent for review first.`,
+          `Penile Doppler ultrasound is performed at UZ Clinic Antalya (and at the affiliated clinic in Istanbul) when the urologist advises it. It is ${priceText("doppler")}, or ${packageText("bloodDoppler")} together with comprehensive blood tests. The scan measures blood flow into and out of the penis and helps separate arterial problems from [venous leak](/venous-leak). Earlier reports can be sent for review first.`,
         ],
       },
       {

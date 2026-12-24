@@ -64,7 +64,7 @@ export const pshotPages: PageDef[] = [
           { title: "May be considered", text: "Men with organic ED after assessment who understand that the treatment is experimental, have discussed established options and want to explore a regenerative approach." },
           { title: "Depends on the cause", text: "Benefit may vary with the cause of ED. Severe nerve damage or advanced vascular disease may limit any effect. The doctor explains this at assessment." },
           { title: "May not be suitable", text: "Active infection or skin lesions, bleeding disorders or blood-thinning medicines, low platelet count, current cancer treatment or a weakened immune system, or allergy to local anaesthetic." },
-          { title: "Needs review first", text: "Penile pain, curvature, a lump or suspected Peyronie's disease, and untreated heart disease, diabetes or hormonal problems should be assessed before any ED procedure." },
+          { title: "Needs review first", text: "Penile pain, curvature, a lump or suspected [Peyronie's disease](/peyronies-disease), and untreated [heart disease](/ed-and-heart-disease), [diabetes](/diabetes-erectile-dysfunction) or hormonal problems should be assessed before any ED procedure." },
         ],
       },
       {
@@ -182,8 +182,8 @@ export const pshotPages: PageDef[] = [
         bullets: [
           "Your age, how long you have had ED and what the main problem is.",
           "Medicines and any ED treatments tried, including tablets and how you used them.",
-          "Medical history: diabetes, blood pressure, heart disease, prostate or pelvic surgery, Peyronie's disease.",
-          "Recent blood tests or a penile Doppler ultrasound result, if you have them.",
+          "Medical history: diabetes, blood pressure, [heart disease](/ed-and-heart-disease), prostate or pelvic surgery, [Peyronie's disease](/peyronies-disease).",
+          "Recent blood tests or a [penile Doppler ultrasound](/penile-doppler-ultrasound) result, if you have them.",
         ],
       },
       { type: "cta", title: "Send Your Case for Review", text: "The clinic can tell you whether P-Shot may be relevant before you plan any travel.", label: "Send Your Case for P-Shot Review" },

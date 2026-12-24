@@ -170,7 +170,7 @@ export const conditionPages: PageDef[] = [
         intro: "Venous leak is assessed and treated by a urologist. At UZ Clinic Antalya, Op. Dr. Niyazi Umut Özdemir follows these steps, adapted to your results.",
         steps: [
           { title: "Confirm the cause", text: `History, examination, blood tests and a penile Doppler ultrasound (${priceText("doppler")}) to check whether a venous leak pattern is really present.` },
-          { title: "Tablets used correctly", text: "Right tablet, dose and timing, and treatment of diabetes, blood pressure, smoking or low testosterone." },
+          { title: "Tablets used correctly", text: "Right tablet, dose and timing, and treatment of diabetes, blood pressure, smoking or [low testosterone](/testosterone-ed)." },
           { title: "Pelvic floor therapy", text: `[Training the muscles that help keep blood in the penis](/pelvic-floor-therapy-erectile-dysfunction) (${priceText("pelvicFloor")} per session).` },
           { title: "Shockwave therapy in selected men", text: `Considered when blood flow into the penis is also reduced; 6 sessions cost ${packageText("eswt6")}. Not a cure for venous leak.` },
           { title: "Injections or a vacuum device", text: "Reliable options that work regardless of the cause when tablets are not enough." },
@@ -384,7 +384,7 @@ export const conditionPages: PageDef[] = [
         bullets: [
           "Long-term high blood sugar can damage small blood vessels and reduce endothelial function.",
           "Neuropathy can interfere with sexual sensation and nerve signalling.",
-          "Diabetes often coexists with high blood pressure, high cholesterol, obesity and heart disease.",
+          "Diabetes often coexists with high blood pressure, high cholesterol, obesity and [heart disease](/ed-and-heart-disease).",
           "Low testosterone, depression and medicines can also contribute.",
         ],
       },
@@ -515,7 +515,7 @@ export const conditionPages: PageDef[] = [
         id: "matters",
         bullets: [
           "Heart health, because sexual activity and some ED medicines need a safe cardiac profile.",
-          "Medicines: PDE5 tablets must not be combined with nitrates.",
+          "Medicines: [PDE5 tablets](/ed-tablets-not-working) must not be combined with nitrates.",
           "Prostate health and any previous surgery or radiotherapy.",
           "Diabetes, nerve health and testosterone.",
           "Realistic goals, discussed openly with your partner if you wish.",

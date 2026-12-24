@@ -36,7 +36,7 @@ export const diagnosticPages: PageDef[] = [
           "A private discussion of your symptoms, history, medicines and goals.",
           "A focused examination.",
           "Blood tests where useful, such as glucose or HbA1c, lipids and testosterone.",
-          "Penile Doppler ultrasound in selected men to assess blood flow.",
+          "[Penile Doppler ultrasound](/penile-doppler-ultrasound) in selected men to assess blood flow.",
         ],
         note: "The online form is not a diagnosis. " + NO_GUARANTEE,
       },
@@ -164,7 +164,7 @@ export const diagnosticPages: PageDef[] = [
           "ED that does not respond to tablets such as sildenafil or tadalafil.",
           "ED in younger men, or ED that started suddenly.",
           "Diabetes, high blood pressure or vascular disease alongside ED.",
-          "Planning treatment where blood-flow findings change the options, for example shockwave therapy.",
+          "Planning treatment where blood-flow findings change the options, for example [shockwave therapy](/shockwave-therapy-ed).",
         ],
       },
       {
